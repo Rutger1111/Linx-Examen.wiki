@@ -1,10 +1,10 @@
 Welcome to the Linx-Examen wiki!
 - PipeLine [Here](https://github.com/Rutger1111/Linx-Examen/wiki/PipeLine)
 - Documentations [Here](https://github.com/Rutger1111/Linx-Examen/wiki/Agile-Planning)
-- Functional Design
-- Techical Designs
-- Agile Planning
-- Code convention
-- Git flow
-- Notulen
-- Test footage
+- Functional Design [Here](https://github.com/Rutger1111/Linx-Examen/wiki/Functional-Design)
+- Techical Designs [Here](https://github.com/Rutger1111/Linx-Examen/wiki/Techical-Designs)
+- Agile Planning [Here](https://github.com/Rutger1111/Linx-Examen/wiki/Agile-Planning)
+- Code convention [Here](https://github.com/Rutger1111/Linx-Examen/wiki/Code-convention)
+- Git flow [Here](https://github.com/Rutger1111/Linx-Examen/wiki/Git-flow)
+- Notulen [Here](https://github.com/Rutger1111/Linx-Examen/wiki/Notulen)
+- Test footage [Here](https://github.com/Rutger1111/Linx-Examen/wiki/Test-footage)
