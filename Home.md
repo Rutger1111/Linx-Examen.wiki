@@ -3,6 +3,8 @@ Welcome to the Linx-Examen wiki!
 - Documentations
 - Functional Design
 - Techical Designs
--
--
--
+- Agile Planning
+- Code convention
+- Git flow
+- Notulen
+- Test footage
