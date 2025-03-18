@@ -50,9 +50,10 @@ At the end of the retrospective, we create the new sprint backlog based on:
 
 # Stand-up / Stand-down
 
-Stand-up: The morning check-in, where you explain what you plan to accomplish by the end of the day.
+* Stand-up: The morning check-in, where you explain what you plan to accomplish by the end of the day.
 
 Example: Piet says, "Today, I’m going to draw the bench for the title screen."
-Stand-down: The end-of-day update, where you summarize what you actually completed.
+
+* Stand-down: The end-of-day update, where you summarize what you actually completed.
 
 Example: Piet says, "Today, I finished the bench and the cat for the title screen.
