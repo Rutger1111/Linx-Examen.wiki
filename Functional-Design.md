@@ -6,6 +6,8 @@ clions come to you're shop to order flowers you need to pack the flowers, farm t
 
 WASD movement
 
-## Flower grow
+## Flower growth
 
 flowers grow over time and when fully grow you can harvest the flower
+
+
