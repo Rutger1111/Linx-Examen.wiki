@@ -14,7 +14,22 @@
 - Sea birds periodically come to distract player 1.
 - Player 1 has to shoo them away.
 
-
+## Fishes
+### Types
+- Predator: a fish that can hunt the player.
+- Scavenger: a fish that gets attracted by dead bait.
+- Prey: normal fish that sometimes goes to the player.
+### Fish behaviour 
+- All fish types avoid the bait
+- If any fish type gets close to player, it has a chance to bite. 
+- If any fish type  gets caught by the player, the player has to fulfill skill-checks and if the player fails, the fish will be released.
+### Predator hunt
+- If the predator is close enough, it has a chance to hunt the player.  
+- During the hunt, the predator fish will move towards the player.
+- If the predator touches the player, the player "dies".
+## Bait death
+- If the player has died during a predator hunt, a cut scene will happen that fishers pulls up an empty rope. "probally dreaming it"
+- After the cut scene, the player will be dropped on boat and the game continues
 ## Bait
 - Player 2 is in the water
 - Player 2 can move Left and right.
@@ -29,4 +44,3 @@
 - Scuba gear so that you drown slower
 ### Boat size
 - Bigger sea
-
