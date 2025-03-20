@@ -13,6 +13,7 @@ Never use capital letters in branch names.
 | fix | Used when fixing bugs |
 | hotfix | Used when just editing a few values |
 | test | Used when testing. This branch will not be merged |
+| art | Used when making art. This branch will be merged |
 
 ## Pull requests
 
