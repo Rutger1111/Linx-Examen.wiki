@@ -50,3 +50,11 @@
 - Scuba gear so that you drown slower
 ### Boat size
 - Bigger sea
+
+# Art concept
+## MoodBoards 
+### Character moodboard
+![Moodboard_Karakter](https://github.com/user-attachments/assets/ac07de4d-64df-45f8-8e49-074142f30905)
+### BackGround moodboard
+![Moodboard_Achtergrond](https://github.com/user-attachments/assets/eb7cc5cc-fe8a-4e9b-8146-480b1eac141d)
+
