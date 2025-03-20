@@ -2,10 +2,16 @@
 - The game is about two people working together to catch fish.
 - Player 1 is the fisher, meaning that he/she Controls the height of the bait.
 - Player 2 is the bait, meaning he/she attracts the fish to him/herself. When attracted said fish, he/she will try to grab and secure the fish to the boat. 
+## Game loop
+- Players gather in the lobby.
+- When the game is started they find themselves on the ocean with the lobby owners gear.
+- The game will take 5 minutes.
+- After each game the collected fish will be sold.
+- After each game you can upgrade your gear
 ## Fisher
 - Player 1 stands on the boat
 - Player 1 controls the height off the bait
-### FishingLine
+### Fishing line
 - The fishing line can go a certain dept.
 - The fishing line's decent will slow the the deeper it goes.
 - The fishing line can be upgraded in order to go deeper.
