@@ -51,4 +51,11 @@
 - Ly: de documentatie template gemaakt en wat schetsen
 - Eleonora : moodboard gemaakt en geschetst
 - Floor: sick
+## 20-3-2025:
+- Rutger: documentatie, flowchart voor de vis en begonnen met de vis structuur.
+- Ruben: gone and kinda forgotten 💀  (ziek)
+- Renzo: flowchart van vishengel gemaakt, trello mooi gemaakt, vishengel wat aangepast en documentatie.
+- Ly: water gemaakt in unity en een blockout voor de boot en een terrain gemaakt
+- Eleonora : gone but not forgotten 🪦  (playgrounds)
+- Floor: gone but not forgotten 🪦  (ziek)
 
