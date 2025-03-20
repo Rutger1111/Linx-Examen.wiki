@@ -21,6 +21,13 @@
 - Ly: Brainstormen
 - Eleonora : Brainstormen
 - Floor: sick
+## 20-3-2025:
+- Rutger: flowchart voor de vis ontwerp en maken in unity
+- Ruben: gone and kinda forgotten 💀  (ziek)
+- Renzo: flowchart van vishengel maken en trello mooi maken
+- Ly: water maken in unity en een blockout voor de boot
+- Eleonora : gone but not forgotten 🪦  (playgrounds)
+- Floor: gone but not forgotten 🪦  (ziek)
 
 # Standown:
 ## 17-3-2025:
