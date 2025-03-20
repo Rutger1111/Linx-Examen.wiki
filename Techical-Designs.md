@@ -10,5 +10,6 @@
 - if you press W the hook will move towards the fishing rod.
 - the closer you get to the maximum line length the slower you move.
 # Bait
+## swimming
 ![Player 2](https://github.com/user-attachments/assets/7a217ec4-f84d-459f-8faa-ec97a66244dd)
 - use a/d to move to the side's
