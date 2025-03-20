@@ -4,6 +4,7 @@
 - Every  fish script is for a different kind of script and inherits the Fish abstract class.
 - Every  fish has its own height, low, speed and states.
 
+# Reeling
 ![Linx-Examen](https://github.com/user-attachments/assets/8f4125b6-c907-467e-8611-f6a68f00d2a4)
 - the fishing line has a certain maximum length and is not able to move furter.
 - if you press W the hook will move towards the fishing rod.
