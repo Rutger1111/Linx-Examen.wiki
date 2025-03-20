@@ -1,13 +1,12 @@
-# Flower Store Game
+# PlanB
+The game is about two people working together to catch fish.
+Player 1 is the fisher, meaning that he/she Controls the height of the bait (player 2).
+Player 2 is the bait, meaning he/she attracts the fish to him/herself. When attracted said fish, he/she will try to grab and secure the fish to the boat. 
+## Fisher
+### FishingLine
+- Player 1 controls the height off the bait
 
-clions come to you're shop to order flowers you need to pack the flowers, farm the flowers, harvist the flowers, and sell the flowers. when a number of clints has been reached close for that day next day more clints show up. and when 3 days has been past money is due so the player needs to play money, split screen 3D world, player 2D and actions are 2D
 
-## movement
 
-WASD movement
-
-## Flower growth
-
-flowers grow over time and when fully grow you can harvest the flower
 
 
