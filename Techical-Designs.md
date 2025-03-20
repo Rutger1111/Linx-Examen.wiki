@@ -4,3 +4,4 @@
 - Every  fish script is for a different kind of script and inherits the Fish abstract class.
 - Every  fish has its own height, low, speed and states.
 
+[Linx-Examen.pdf](https://github.com/user-attachments/files/19368101/Linx-Examen.pdf)
