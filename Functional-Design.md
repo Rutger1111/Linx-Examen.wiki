@@ -5,12 +5,16 @@
 ## Fisher
 - Player 1 controls the height off the bait
 ### FishingLine
+- The fishing line can go a certain dept.
+- The fishing line's decent will slow the the deeper it goes.
+- The fishing line can be upgraded in order to go deeper.
+- The fishing line's max length is 332 meters long.
 
 ## Bait
 - Player 2 can move Left and right.
 - Player 2 to can be Killed by a predator fish.
 - Player 2 can drown.
-- Player 2 has to fulfill skill-checks in order to keep holding on to that juicy fish
+- Player 2 has to fulfill skill-checks in order to keep holding on to that juicy fish.
 
 
 
