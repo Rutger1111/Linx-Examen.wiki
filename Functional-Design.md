@@ -44,7 +44,12 @@
 - Player 2 can drown.
 ### Skill-checks
 - Player 2 has to fulfill skill-checks in order to keep holding on to that juicy fish.
-
+## Shop
+## DDR minigame
+- When you catch a fish, you get a ddr mini game skill check. if you fail, you lose the fish.
+## Fish index
+- fish swim in an aquarium on your choosing screen.
+- When clicked on aquarium, you go to the fish index.
 ## Upgrades
 ### Scuba gear
 - Scuba gear so that you drown slower
