@@ -65,4 +65,11 @@
 - Ly: water gemaakt in unity en een blockout voor de boot en een terrain gemaakt
 - Eleonora : gone but not forgotten 🪦  (playgrounds)
 - Floor: gone but not forgotten 🪦  (ziek)
+## 24-3-2025:
+- Rutger: vissen leren zwemmen
+- Ruben: Multiplayer fixen
+- Renzo: DDR game maken
+- Ly: block out environment, brainstormen
+- Eleonora : character, brainstormen
+- Floor: brainstormen
 
