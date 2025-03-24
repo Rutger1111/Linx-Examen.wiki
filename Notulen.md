@@ -28,6 +28,13 @@
 - Ly: water maken in unity en een blockout voor de boot
 - Eleonora : gone but not forgotten 🪦  (playgrounds)
 - Floor: gone but not forgotten 🪦  (ziek)
+## 24-3-2025:
+- Rutger: een vis leren zwemmen
+- Ruben: oplossing voor multiplayer
+- Renzo: vishengel maken
+- Ly: schetsen maken voor de enviroment
+- Eleonora : 1 character disign maken
+- Floor: gone but not forgotten 🪦  (te laat)
 
 # Standown:
 ## 17-3-2025:
