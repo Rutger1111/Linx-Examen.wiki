@@ -35,7 +35,7 @@
 - Ly: schetsen maken voor de enviroment
 - Eleonora : 1 character disign maken
 - Floor: gone but not forgotten 🪦  (te laat)
-## 24-3-2025:
+## 25-3-2025:
 - Rutger: een vis leren NAAR EEN AAS SWEMMEN
 - Ruben: oplossing voor multiplayer
 - Renzo: ziek
