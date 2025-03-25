@@ -21,7 +21,7 @@ Dutch
 The Code Convention can be found [here](https://github.com/Rutger1111/Linx-Examen/wiki/Code-convention).
 
 # Git Convention
-The Git Convention can be found [here]().
+The Git Convention can be found [here](https://github.com/Rutger1111/Linx-Examen/wiki/Git-flow).
 
 # Software
 An overview of all software used can be found [here]().
