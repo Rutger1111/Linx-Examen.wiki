@@ -18,7 +18,7 @@ Dutch
 * Discord.
 
 # Code Convention
-The Code Convention can be found [here]().
+The Code Convention can be found [here](https://github.com/Rutger1111/Linx-Examen/wiki/Code-convention).
 
 # Git Convention
 The Git Convention can be found [here]().
