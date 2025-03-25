@@ -79,4 +79,11 @@
 - Ly: block out environment, brainstormen
 - Eleonora : character, brainstormen
 - Floor: brainstormen
+## 25-3-2025:
+- Rutger: vissen leren zwemmen naar het aas toe, en bijten
+- Ruben: Multiplayer gefixed
+- Renzo: ziek
+- Ly: ziek
+- Eleonora : aan de character design gewerkt
+- Floor: Index ontwerp gemaakt, en ebzig gegaan met uitwerken
 
