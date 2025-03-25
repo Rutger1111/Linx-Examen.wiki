@@ -16,7 +16,7 @@
 - The fishing line's decent will slow the the deeper it goes.
 - The fishing line can be upgraded in order to go deeper.
 - The fishing line's max length is 332 meters long.
-### Birds
+### Birds (extra)
 - Sea birds periodically come to distract player 1.
 - Player 1 has to shoo them away.
 
@@ -28,25 +28,30 @@
 ### Fish behaviour 
 - All fish types avoid the bait
 - If any fish type gets close to player, it has a chance to bite. 
-- If any fish type  gets caught by the player, the player has to fulfill skill-checks and if the player fails, the fish will be released.
+- If any fish type  gets caught by the player, the player has to fulfill a DDR skillcheck, if the player fails the fish will be released.
 ### Predator hunt
 - If the predator is close enough, it has a chance to hunt the player.  
 - During the hunt, the predator fish will move towards the player.
 - If the predator touches the player, the player "dies".
 ## Bait death
-- If the player has died during a predator hunt, a cut scene will happen that fishers pulls up an empty rope. "probally dreaming it"
+- If the player has died during a predator hunt, a cut scene will happen that fishers pulls up an empty rope. "probably dreaming it"
 - After the cut scene, the player will be dropped on boat and the game continues
 ## Bait
-- Player 2 is in the water
+- Player 2 is in the water.
 - Player 2 can move Left and right.
+- Player 2 can only catch one fish.
 ### Dangers
 - Player 2 to can be Killed by a predator fish.
 - Player 2 can drown.
-### Skill-checks
-- Player 2 has to fulfill skill-checks in order to keep holding on to that juicy fish.
-## Shop
+## Islands
+### Map
+- You can open a map via the main menu.
+- When opened, you can choose where to go to. you can choose between a shop, the game or the lobby.
+### Shop
+### Lobby
+### Game
 ## DDR minigame
-- When you catch a fish, you get a ddr mini game skill check. if you fail, you lose the fish.
+- When you catch a fish, you get a DDR mini game skill check. if you fail, you lose the fish.
 ## Fish index
 - fish swim in an aquarium on your choosing screen.
 - When clicked on aquarium, you go to the fish index.
