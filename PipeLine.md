@@ -74,5 +74,6 @@ Unity canvas scalers are set to Scale With Screen Size and the reference resolut
 Artists implement their own work in Unity and GitHub.
 In the project, all the folders and file names are in English.
 In the project, folders and file names don't have whitespaces, we use UpperCamelCase instead.
-Pull requests
+
+# Pull requests
 The pull request agreements can be found [here](https://github.com/Rutger1111/Linx-Examen/pulls).
