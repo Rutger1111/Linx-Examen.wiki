@@ -29,19 +29,17 @@ An overview of all software used can be found [here]().
 # Communication
 We use Discord for our internal communication and sharing WIP screenshots/gifs.
 
-We use threads on Discord to discuss in subject categories. For example, a thread could be named Win Screen. In this thread we can send images and discuss this specific subject.
-
 # Trello
 We use Trello for project management.
 
-More information can be found [here]().
+More information can be found [here](https://github.com/Rutger1111/Linx-Examen/wiki/Agile-Planning).
 
 # Assets
-* All assets in the project should follow this [Asset Naming Convention](). 
-* should be ordered according to this [Folder Structure]().
+* All assets in the project should follow this [Asset Naming Convention](https://github.com/Rutger1111/Linx-Examen/wiki/Asset-Naming-Convention). 
+* should be ordered according to this [Folder Structure](https://github.com/Rutger1111/Linx-Examen/wiki/Folder-Structure).
 
 # Textures
-For creating textures, sprites and UI we use [Photoshop](https://github.com/lucasvdiepen/DerailedDeliveries/wiki/Software).
+
 
 # PNG file format.
 Maximum texture size is 1024px in width and 1024px in height.
@@ -77,4 +75,4 @@ Artists implement their own work in Unity and GitHub.
 In the project, all the folders and file names are in English.
 In the project, folders and file names don't have whitespaces, we use UpperCamelCase instead.
 Pull requests
-The pull request agreements can be found [here](https://github.com/lucasvdiepen/DerailedDeliveries/wiki/Git-Conventions#agreements).
+The pull request agreements can be found [here](https://github.com/Rutger1111/Linx-Examen/pulls).
