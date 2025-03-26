@@ -1,8 +1,14 @@
 # Fishes
+## Design
 ![FishUml drawio](https://github.com/user-attachments/assets/00d039b5-c077-4f0c-a870-a9695f9570ae)
-
+### Fish scripts
 - Every  fish script is for a different kind of script and inherits the Fish abstract class.
 - Every  fish has its own height, low, speed and states.
+- Every fish checks its state every second
+- Every Fish inherits the Base Fish script in order to make it easily editable and have standard variables
+- Every Fish calls the base.Update in its invoke to put the basic update in one place.
+### Commands
+- Every Command inherits ICommand Which is an abstract class, in order to make The commands draggable in the editor and make it easy to invoke it.
 ## EStates
 - EStates has all the states a fish can be in.
 ## Fish
@@ -19,6 +25,8 @@
 - In the roaming's Invoke function, is a check whether the fish has allready a waypoint, if it does not it gets a new one. Otherwise it calls the MoveToWaypoint function.
 - In ChooseWaypoint function it gets a new waypoint depending on the fishe's settings.
 - In MoveToWaypoint function it moves to the waypoint and gets the right rotation so it doesn't swim upside down.
+### Allured
+- In MoveToBait function it moves to the Bait's position and gets the right rotation so it doesn't swim upside down.
 # Reeling
 ![Linx-Examen](https://github.com/user-attachments/assets/8f4125b6-c907-467e-8611-f6a68f00d2a4)
 - the fishing line has a certain maximum length and is not able to move further.
