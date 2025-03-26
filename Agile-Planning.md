@@ -59,3 +59,7 @@ Example: Piet says, "Today, I’m going to draw the bench for the title screen."
 * Stand-down: The end-of-day update, where you summarize what you actually completed.
 
 Example: Piet says, "Today, I finished the bench and the cat for the title screen.
+# sprints
+## sprint 1
+- 
+- 
