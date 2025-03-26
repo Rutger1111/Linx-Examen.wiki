@@ -57,3 +57,34 @@ parent where the spawned fish should spawn under used to keep the hierarchy clea
 ![Screenshot 2025-03-26 142427](https://github.com/user-attachments/assets/e76b5bbf-ca90-43fa-91a7-0ebfad5a16e3)
 
 ## code explanation
+
+here is expain the code for a small bit link to code under
+
+[Here](https://github.com/Rutger1111/Linx-Examen/blob/main/Linx/Assets/_project/Scripts/FishSpawner/FishSpawnerManager.cs)
+
+### SpawnHandle
+
+handles the spawning of fish in the game so when you catch a fish they are removed from the list
+
+![Screenshot 2025-03-26 150155](https://github.com/user-attachments/assets/046b03f8-f481-43b3-bcac-2aeabb65f008)
+
+### StartSpawnHandle
+
+spawns all the fish at the start the game
+
+![Screenshot 2025-03-26 150048](https://github.com/user-attachments/assets/5cd050db-79fd-4221-9aab-bb0b98fb2652)
+
+
+### InitializeSpawning
+
+initialize spawning does the spawning, spawns the fish at the start and during the game it looks at the size of the spawning area before spawning and adds them to the hierachy when spawned under parent
+
+![Screenshot 2025-03-26 145821](https://github.com/user-attachments/assets/8d4c48ea-f376-4c8d-b036-7ad70ccb2853)
+
+### gizmos
+
+gizmos is to show the size of the spawn erea per spawnpoint
+
+![Screenshot 2025-03-26 150439](https://github.com/user-attachments/assets/b40f0eb9-1c9c-4fd8-af2b-75fe4e8b7d33)
+
+
