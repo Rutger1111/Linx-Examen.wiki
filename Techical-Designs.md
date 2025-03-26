@@ -3,10 +3,13 @@
 ![FishUml drawio](https://github.com/user-attachments/assets/00d039b5-c077-4f0c-a870-a9695f9570ae)
 ### Fish scripts
 - Every  fish script is for a different kind of script and inherits the Fish abstract class.
-- Every  fish has its own height, low, speed and states.
+- Every  fish has its own swimming area (height, low), speed and states.
 - Every fish checks its state every second
 - Every Fish inherits the Base Fish script in order to make it easily editable and have standard variables
-- Every Fish calls the base.Update in its invoke to put the basic update in one place.
+- Every Fish calls the base.Update in its invoke to put the basic update from the Fish class in one place.
+#### Why state check every second
+- The fish calls it every second so that we dont have to make it difficult with the chance
+- for example, we dont want the fish to switch states every frame. that would be very messy
 ### Commands
 - Every Command inherits ICommand Which is an abstract class, in order to make The commands draggable in the editor and make it easy to invoke it.
 ## EStates
