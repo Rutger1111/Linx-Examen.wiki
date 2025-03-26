@@ -42,7 +42,7 @@
 - Player 2 can only catch one fish.
 ### Dangers
 - Player 2 to can be Killed by a predator fish.
-- Player 2 can drown.
+- Player 2 has oxygen bar, if the bar is empty the player dies
 ## Islands
 ### Map
 - You can open a map via the main menu.
@@ -60,7 +60,13 @@
 - Scuba gear so that you drown slower
 ### Boat size
 - Bigger sea
-
+### Fish torpedo's
+- Can buy torpedo's in the shop
+- When used the torpedo counter goes down
+- When you catch a fish, an option will appear for torpedo
+- When attached to fish, fish will go to the boat.
+- Torpedo's can be attached to any fish
+- Should be made as funny as possible
 # Art concept
 ## Animations
 ### Fishers animations
