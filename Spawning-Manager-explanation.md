@@ -2,7 +2,7 @@
 
 The Spawning Manager is responsible for spawning enemies (fish) within a 2D vector space. It manages the number of fish that can be spawned per spawn position and ensures they remain within a designated area
 
-gif here of gameplay from spawner
+![ezgif com-crop](https://github.com/user-attachments/assets/8b2fb94e-27f6-4871-8101-dc0b63f24f55)
 
 ## Code Link
 
