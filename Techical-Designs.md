@@ -3,10 +3,25 @@
 
 - Every  fish script is for a different kind of script and inherits the Fish abstract class.
 - Every  fish has its own height, low, speed and states.
+## EStates
+- EStates has all the states a fish can be in.
+## Fish
+- Fish is an abstract class that is inherited by every fish script such as FPrey.
+- In the update it calls the CheckState function every second.
+- In the CheckState function it rolls to check what state the fish has to be in following the current circumstances.
 
+- In the Update is a switch case that checks what state a fish is in and calls the right command
+## FPrey
+- FPrey is the script for the prey fish.
+- FPrey only uses base.Update() in the Invoke(), base.Update() calls the update from the Fish class
+## Commands
+### Roaming
+- In the roaming's Invoke function, is a check whether the fish has allready a waypoint, if it does not it gets a new one. Otherwise it calls the MoveToWaypoint function.
+- In ChooseWaypoint function it gets a new waypoint depending on the fishe's settings.
+- In MoveToWaypoint function it moves to the waypoint and gets the right rotation so it doesn't swim upside down.
 # Reeling
 ![Linx-Examen](https://github.com/user-attachments/assets/8f4125b6-c907-467e-8611-f6a68f00d2a4)
-- the fishing line has a certain maximum length and is not able to move furter.
+- the fishing line has a certain maximum length and is not able to move further.
 - if you press W the hook will move towards the fishing rod.
 - the closer you get to the maximum line length the slower you move.
 # Bait
