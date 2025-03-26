@@ -38,10 +38,17 @@
 ## 25-3-2025:
 - Rutger: een vis leren NAAR EEN AAS SWEMMEN
 - Ruben: oplossing voor multiplayer
-- Renzo: ziek
-- Ly: ziek
+- Renzo: gone but not forgotten 🪦  (ziek)
+- Ly: gone but not forgotten 🪦  (ziek)
 - Eleonora : styleguide en man tekenen
 - Floor: schetsen van de ui
+## 26-3-2025:
+- Rutger: een vis leren NAAR EEN AAS SWEMMEN
+- Rubben: powerpoint voor nl maken, spawner voor vissen
+- Renzo: gone but not forgotten 🪦  (ziek)
+- Ly: gone but not forgotten 🪦  (ziek)
+- Eleonora : character designs gemaakt en nu werken aan vis schetsen
+- Floor: werken aan fish index page 1
 
 # Standown:
 ## 17-3-2025:
