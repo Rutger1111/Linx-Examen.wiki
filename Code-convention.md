@@ -93,10 +93,9 @@ public void ExampleFunction() => SecondExampleFunction();
 
 ### **Variables**
 
-**Serialized variables** are made using the `SerializeField` attribute on a variable, when declaring a variable as `SerializeField` it is always put on the line above the targeted value.
+**Serialized variables** are made using the `SerializeField` attribute on a variable, when declaring a variable as `SerializeField` it is always put on same line as the targeted value.
 ```cs
-[SerializeField]
-private int _exampleAmount = 10;
+[SerializeField] private int _exampleAmount = 10;
 ```
 
 As a general rule of thumb almost all variables are private and when access is needed use a `SerializeField` or a Getter & Setter.
