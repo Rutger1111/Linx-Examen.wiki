@@ -1,95 +1,95 @@
 ## Spawning Manager explanation
 
-spawner spawns enemys, fish in this game on a 2D vector manages how many fish can spawn per spawn position 
+The Spawning Manager is responsible for spawning enemies (fish) within a 2D vector space. It manages the number of fish that can be spawned per spawn position and ensures they remain within a designated area
 
 gif here of gameplay from spawner
 
-## Code link
-
-link to code under
+## Code Link
 
 [Here](https://github.com/Rutger1111/Linx-Examen/blob/main/Linx/Assets/_project/Scripts/FishSpawner/FishSpawnerManager.cs)
 
-## inspector explanation
-
-explanations what every part does what all the objects in the inspector does
+## Inspector Breakdown
 
 ### Spawnpoint
 
-spawnpoint is the postion where to spawn the fish in the erea around the spawnpoint 
+The position where fish spawn within a defined area around the spawn point.
 
 ![Screenshot 2025-03-26 142241](https://github.com/user-attachments/assets/2746280e-22be-49ac-9cae-7aec32ad6538)
 
 ### enemy prefab
 
-fish prefab to spawn
+The fish prefab that gets spawned by the spawner.
 
 ![Screenshot 2025-03-26 142258](https://github.com/user-attachments/assets/dfe4e068-16d0-4f64-8d07-60e195ac0545)
 
 ### spawn erea
 
-the size where the fish can spawn around the spawnpoint
+Defines the size of the area where fish can spawn around the spawn point.
 
 ![Screenshot 2025-03-26 142325](https://github.com/user-attachments/assets/99055ee7-b479-4255-9f81-419a034f6633)
 
 ### spawn cool down
 
-timer of when the fishes can spawn agian
+A timer that determines how often new fish can spawn.
 
 ![Screenshot 2025-03-26 142341](https://github.com/user-attachments/assets/203d1f3e-0339-4a71-a194-aa9f4f6228cc)
 
 ### spawn cool down reset
 
-timer reset time
+The time at which the spawn cooldown resets, allowing new fish to spawn.
 
 ![Screenshot 2025-03-26 142352](https://github.com/user-attachments/assets/29c8a1eb-073d-4fbc-bcb7-2c6b17a53956)
 
 ### enemies spawned
 
-enemies that spawned can be found back in this list
+A list that keeps track of all currently spawned fish.
 
 ![Screenshot 2025-03-26 142406](https://github.com/user-attachments/assets/dfd67efa-65db-4761-919b-44da8511538a)
 
 ### max enemies
 
-max enemies that can be spawned from this spawner if a fish is goate than a new fish can spawn
+The maximum number of fish that can be spawned by this spawner. Once a fish is removed (e.g., caught), a new one can spawn if there is room.
 
 ![Screenshot 2025-03-26 142416](https://github.com/user-attachments/assets/44647cac-500e-46e1-b8d3-6c470285db23)
 
 ### spawnparent
 
-parent where the spawned fish should spawn under used to keep the hierarchy clean
+The parent object under which all spawned fish are placed. This keeps the scene hierarchy organized.
 
 ![Screenshot 2025-03-26 142427](https://github.com/user-attachments/assets/e76b5bbf-ca90-43fa-91a7-0ebfad5a16e3)
 
-## code explanation
+## Code Explanation
 
-here is expain the code for a small bit link to code under
+### Code Link
 
 [Here](https://github.com/Rutger1111/Linx-Examen/blob/main/Linx/Assets/_project/Scripts/FishSpawner/FishSpawnerManager.cs)
 
 ### SpawnHandle
 
-handles the spawning of fish in the game so when you catch a fish they are removed from the list
+Handles fish spawning and removal. When a fish is caught, it is removed from the list, allowing a new fish to spawn.
 
 ![Screenshot 2025-03-26 150155](https://github.com/user-attachments/assets/046b03f8-f481-43b3-bcac-2aeabb65f008)
 
 ### StartSpawnHandle
 
-spawns all the fish at the start the game
+Spawns all fish at the beginning of the game.
 
 ![Screenshot 2025-03-26 150048](https://github.com/user-attachments/assets/5cd050db-79fd-4221-9aab-bb0b98fb2652)
 
 
 ### InitializeSpawning
 
-initialize spawning does the spawning, spawns the fish at the start and during the game it looks at the size of the spawning area before spawning and adds them to the hierachy when spawned under parent
+Manages the spawning process throughout the game.
+
+* Spawns fish at the start.
+* Continuously checks the spawn area size before spawning new fish.
+* Adds spawned fish to the scene hierarchy under the designated parent.
 
 ![Screenshot 2025-03-26 145821](https://github.com/user-attachments/assets/8d4c48ea-f376-4c8d-b036-7ad70ccb2853)
 
 ### gizmos
 
-gizmos is to show the size of the spawn erea per spawnpoint
+Visualizes the spawn area for each spawn point in the editor.
 
 ![Screenshot 2025-03-26 150439](https://github.com/user-attachments/assets/b40f0eb9-1c9c-4fd8-af2b-75fe4e8b7d33)
 
