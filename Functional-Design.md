@@ -2,6 +2,8 @@
 - The game is about two people working together to catch fish.
 - Player 1 is the fisher, meaning that he/she Controls the height of the bait.
 - Player 2 is the bait, meaning he/she attracts the fish to him/herself. When attracted said fish, he/she will try to grab and secure the fish to the boat. 
+- When Player 2 has caught a fish, a mini game will begin as a skill check
+- when you lose the mini game, the fish will be released but, if you won you get the fish. 
 ## Game loop
 - Players gather in the lobby.
 - When the game is started they find themselves on the ocean with the lobby owners gear.
