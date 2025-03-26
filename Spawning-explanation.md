@@ -4,6 +4,12 @@ spawner spawns enemys, fish in this game on a 2D vector manages how many fish ca
 
 gif here of gameplay from spawner
 
+## Code link
+
+link to code under
+
+[Here](https://github.com/Rutger1111/Linx-Examen/blob/main/Linx/Assets/_project/Scripts/FishSpawner/FishSpawnerManager.cs)
+
 ## inspector explanation
 
 explanations what every part does what all the objects in the inspector does
