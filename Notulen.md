@@ -1,5 +1,20 @@
 
-# STANDUP:
+# STANDUP# sprints
+## sprint 1
+### dev
+- game loop af met minimaal 1 minigame.
+- Zwemmen af
+- hengelen af
+- 1 minigame af
+- 1 build
+- goede presentatie
+### art
+- 2 characters
+- 5 verschillende vissen
+- fish index book
+- fatigue bar
+- play save en pijltjes
+-
 ## 17-3-2025:
 - Rutger: Brainstormen
 - Ruben: Brainstormen
