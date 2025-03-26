@@ -82,9 +82,16 @@
 - swimming fast
 - fish strangling
 - idle
+## Fish
+### Fish style 
+![Uploading Catfish_1.png…]()
+
 ## MoodBoards 
 ### Character moodboard
 ![Moodboard_Karakter](https://github.com/user-attachments/assets/ac07de4d-64df-45f8-8e49-074142f30905)
+### Character design
+![feedbackje](https://github.com/user-attachments/assets/667ac556-abc5-42d8-893b-da8168f6751c)
+
 ### BackGround moodboard
 ![Moodboard_Achtergrond](https://github.com/user-attachments/assets/eb7cc5cc-fe8a-4e9b-8146-480b1eac141d)
 
