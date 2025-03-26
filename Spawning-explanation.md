@@ -2,7 +2,7 @@
 
 spawner spawns enemys, fish in this game on a 2D vector manages how many fish can spawn per spawn position 
 
-video here
+gif here of gameplay from spawner
 
 ## inspector explanation
 
