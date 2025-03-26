@@ -62,6 +62,18 @@
 - Bigger sea
 
 # Art concept
+## Animations
+### Fishers animations
+#### hangler
+- struggling pulling fish hangler
+- pulling fish hangler
+- Loosing hangler
+- idle fish hangler
+#### dwarf
+- swimming slow
+- swimming fast
+- fish strangling
+- idle
 ## MoodBoards 
 ### Character moodboard
 ![Moodboard_Karakter](https://github.com/user-attachments/assets/ac07de4d-64df-45f8-8e49-074142f30905)
