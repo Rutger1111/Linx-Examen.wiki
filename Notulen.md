@@ -108,4 +108,10 @@
 - Ly: ziek
 - Eleonora : aan de character design gewerkt
 - Floor: Index ontwerp gemaakt, en ebzig gegaan met uitwerken
-
+## 26-3-2025:
+- Rutger: functioneel ontwerp afgemaakt en begonnen aan de predator fish.
+- Rubben: spawner manager gemaakt, nl powerpoint gemaakt
+- Renzo: gone but not forgotten 🪦  (ziek)
+- Ly: gone but not forgotten 🪦  (ziek)
+- Eleonora : character designs voor vis gemaakt en voor de sidekick
+- Floor: gewerkt aan fish index page 1
