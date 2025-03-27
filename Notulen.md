@@ -122,3 +122,10 @@
 - Ly: gone but not forgotten 🪦  (ziek)
 - Eleonora : character designs voor vis gemaakt en voor de sidekick
 - Floor: gewerkt aan fish index page 1
+## 27-3-2025:
+- Rutger: predator vis geleerd om te jagen en het functioneel ontwerp aangescherpt
+- Rubben: ?
+- Renzo: gone but not forgotten 🪦  (ziek)
+- Ly: gone but not forgotten 🪦  (ziek)
+- Eleonora : Ik heb the color palette van de karakters afgemaakt 😁
+- Floor: ?
