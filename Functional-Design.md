@@ -62,7 +62,7 @@
 - Oxygen tank so that you drown slower
 ### Flash light
 - flashlight gives more sight, so that you can see farther and more fish
-- see [concept art](https://github.com/Rutger1111/Linx-Examen/wiki/Functional-Design#oxygen-tank-1)
+- see [concept art](https://github.com/Rutger1111/Linx-Examen/wiki/Functional-Design#Flash-light)
 ### Fish torpedo's
 - Can buy torpedo's in the shop
 - When used the torpedo counter goes down
@@ -87,7 +87,7 @@
 ### Fish style 
 ![Uploading Catfish_1.png…]()
 ## Upgrades
-### Oxygen tank
+### Flash light
 ![Flashlight1](https://github.com/user-attachments/assets/8571fe8a-57f1-403c-8b84-02abefdef15c)
 ![Flashlight2](https://github.com/user-attachments/assets/c85e02dd-26e4-459b-b720-0e718086d6ba)
 ## MoodBoards 
