@@ -64,6 +64,13 @@
 - Ly: gone but not forgotten 🪦  (ziek)
 - Eleonora : character designs gemaakt en nu werken aan vis schetsen
 - Floor: werken aan fish index page 1
+## 27-3-2025:
+- Rutger: De predator fish afmaken en de documentatie afmaken
+- Rubben: Code documentatie, alle scripts aanpassen aan de codeconventies, de skill check user story uitwerken en De camera implementeren zodat deze de speler volgt.
+- Renzo: gone but not forgotten 🪦  (ziek)
+- Ly: gone but not forgotten 🪦  (ziek)
+- Eleonora : werken aan de kleur palette van alle karakters 😝
+- Floor: alle fishindex pagina’s af hebben
 
 # Standown:
 ## 17-3-2025:
