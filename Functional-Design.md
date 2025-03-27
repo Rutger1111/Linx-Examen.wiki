@@ -58,10 +58,11 @@
 - fish swim in an aquarium on your choosing screen.
 - When clicked on aquarium, you go to the fish index.
 ## Upgrades
-### Scuba gear
-- Scuba gear so that you drown slower
-### Boat size
-- Bigger sea
+### Oxygen tank
+- Oxygen tank so that you drown slower
+### Flash light
+- flashlight gives more sight, so that you can see farther and more fish
+- see [concept art](https://github.com/Rutger1111/Linx-Examen/wiki/Functional-Design/_edit#oxygen-tank-1)
 ### Fish torpedo's
 - Can buy torpedo's in the shop
 - When used the torpedo counter goes down
@@ -85,7 +86,10 @@
 ## Fish
 ### Fish style 
 ![Uploading Catfish_1.png…]()
-
+## Upgrades
+### Oxygen tank
+![Flashlight1](https://github.com/user-attachments/assets/8571fe8a-57f1-403c-8b84-02abefdef15c)
+![Flashlight2](https://github.com/user-attachments/assets/c85e02dd-26e4-459b-b720-0e718086d6ba)
 ## MoodBoards 
 ### Character moodboard
 ![Moodboard_Karakter](https://github.com/user-attachments/assets/ac07de4d-64df-45f8-8e49-074142f30905)
@@ -94,4 +98,3 @@
 
 ### BackGround moodboard
 ![Moodboard_Achtergrond](https://github.com/user-attachments/assets/eb7cc5cc-fe8a-4e9b-8146-480b1eac141d)
-
