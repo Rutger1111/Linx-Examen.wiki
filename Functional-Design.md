@@ -62,7 +62,7 @@
 - Oxygen tank so that you drown slower
 ### Flash light
 - flashlight gives more sight, so that you can see farther and more fish
-- see [concept art](https://github.com/Rutger1111/Linx-Examen/wiki/Functional-Design/_edit#oxygen-tank-1)
+- see [concept art](https://github.com/Rutger1111/Linx-Examen/wiki/Functional-Design#oxygen-tank-1)
 ### Fish torpedo's
 - Can buy torpedo's in the shop
 - When used the torpedo counter goes down
