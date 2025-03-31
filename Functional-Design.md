@@ -97,4 +97,4 @@
 <img src = "https://github.com/user-attachments/assets/22b1179f-aedc-4bef-bc8c-fbbf3e670ecb" width = "45%" height = "45%">
 
 ### BackGround moodboard
-![Moodboard_Achtergrond](https://github.com/user-attachments/assets/eb7cc5cc-fe8a-4e9b-8146-480b1eac141d)
+<img src = "https://github.com/user-attachments/assets/eb7cc5cc-fe8a-4e9b-8146-480b1eac141d" width = "90%" height = "90%">
