@@ -96,7 +96,7 @@
 <img src = "https://github.com/user-attachments/assets/ac07de4d-64df-45f8-8e49-074142f30905" width = "45%" height = "45%">
 ![Moodboard_Karakter](https://github.com/user-attachments/assets/ac07de4d-64df-45f8-8e49-074142f30905)
 ### Character design
-<img src = "https://cdn.discordapp.com/attachments/1351466788537372712/1354812831152869485/Colors_optie_1.png?ex=67eb4486&is=67e9f306&hm=0e596cfbee02935f8e4729495a80ac3eb8f12bc99a1b3481472ab472ec63c5b3&" width = "45%" height = "45%">
+<img src = "https://github.com/user-attachments/assets/22b1179f-aedc-4bef-bc8c-fbbf3e670ecb" width = "45%" height = "45%">
 
 ### BackGround moodboard
 ![Moodboard_Achtergrond](https://github.com/user-attachments/assets/eb7cc5cc-fe8a-4e9b-8146-480b1eac141d)
