@@ -49,6 +49,8 @@
 ## Bait
 <img style="float: right; " alt="" src="https://github.com/user-attachments/assets/875249e3-8a41-4238-b3e8-74a23d993d29" width = 22% height = 22%/>
 
+<img align="right" width="100" height="100" src="https://github.com/user-attachments/assets/875249e3-8a41-4238-b3e8-74a23d993d29">
+
 - Player 2 is in the water.
 - Player 2 can move Left and right.
 - Player 2 can only catch one fish.
