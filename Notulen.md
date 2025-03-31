@@ -71,6 +71,13 @@
 - Ly: gone but not forgotten 🪦  (ziek)
 - Eleonora : werken aan de kleur palette van alle karakters 😝
 - Floor: alle fishindex pagina’s af hebben
+## 31-3-2025:
+- Rutger: nederlands examen voorbereiden in overige tijd helpen
+- Rubben: alles multiplayer maken
+- Renzo: slider mini game afmaken
+- Ly: onderzoek doen naar opdracht gever en block out maken van environment
+- Eleonora : onderzoek maken over de opdracht en beginnen met animeren
+- Floor: index afmaken
 
 # Standown:
 ## 17-3-2025:
@@ -128,4 +135,4 @@
 - Renzo: gone but not forgotten 🪦  (ziek)
 - Ly: gone but not forgotten 🪦  (ziek)
 - Eleonora : Ik heb the color palette van de karakters afgemaakt 😁
-- Floor: ?
+- Floor: schetsen voor fish index en 3 pagina's af
