@@ -1,5 +1,5 @@
 # PlanB
-<img style="margin-right: 100px;" alt="" src="https://github.com/user-attachments/assets/4c1d0b92-72c1-4c05-95be-8cd577d9faa8" width = 45% height = 45%/>
+<img align="right" width="25%" height="25%" src="https://github.com/user-attachments/assets/4c1d0b92-72c1-4c05-95be-8cd577d9faa8">
 
 - The game is about two people working together to catch fish.
 - Player 1 is the fisher, meaning that he/she Controls the height of the bait.
@@ -14,7 +14,7 @@
 - After each game the collected fish will be sold.
 - After each game you can upgrade your gear
 ## Fisher
-<img style="float: right;" alt="" src="https://github.com/user-attachments/assets/548cf68b-be80-4b36-98e0-56d37da79bd3" width = 22% height = 22%/>
+<img align="right" width="15%" height="15%" src="https://github.com/user-attachments/assets/548cf68b-be80-4b36-98e0-56d37da79bd3">
 
 - Player 1 stands on the boat
 - Player 1 controls the height off the bait
@@ -29,7 +29,7 @@
 - Player 1 has to shoo them away.
 
 ## Fishes
-<img style="float: right;" alt="" src="https://github.com/user-attachments/assets/86efa886-67dd-4b8d-8825-c425efccc99e" width = 45% height = 45% />
+<img align="right" width="35%" height="35%" src="https://github.com/user-attachments/assets/86efa886-67dd-4b8d-8825-c425efccc99e">
 
 ### Types
 - Predator: a fish that can hunt the player. 
@@ -47,9 +47,7 @@
 - If the player has died during a predator hunt, a cut scene will happen that fishers pulls up an empty rope. "probably dreaming it"
 - After the cut scene, the player will be dropped on boat and the game continues
 ## Bait
-<img style="float: right; " alt="" src="https://github.com/user-attachments/assets/875249e3-8a41-4238-b3e8-74a23d993d29" width = 22% height = 22%/>
-
-<img align="right" width="100" height="100" src="https://github.com/user-attachments/assets/875249e3-8a41-4238-b3e8-74a23d993d29">
+<img align="right" width="22%" height="22%" src="https://github.com/user-attachments/assets/875249e3-8a41-4238-b3e8-74a23d993d29">
 
 - Player 2 is in the water.
 - Player 2 can move Left and right.
@@ -67,11 +65,16 @@
 ## DDR minigame
 - When you catch a fish, you get a DDR mini game skill check. if you fail, you lose the fish.
 ## Fish index
+<img align="right" width="23%" height="23%" src="https://github.com/user-attachments/assets/3592dddb-43e8-4978-ae34-da6640bb97b6">
+
 - fish swim in an aquarium on your choosing screen.
 - When clicked on aquarium, you go to the fish index.
-<img src = "https://github.com/user-attachments/assets/3592dddb-43e8-4978-ae34-da6640bb97b6" width = "45%" height = "45%">
+- in the fish index you can find the fishes that have been found
+- you can see all the info about the fishes
 
 ## Upgrades
+<img align="right" width="45%" height="45%" src="https://github.com/user-attachments/assets/ef57db23-839a-4cd1-9803-9591689e01b4">
+
 ### Oxygen tank
 - Oxygen tank so that you drown slower
 ### Flash light
@@ -98,7 +101,8 @@
 - fish strangling
 - idle
 ## Fish
-### Fish style 
+### Fish design
+
 
 ## Upgrades
 ### Flash light
