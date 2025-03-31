@@ -16,7 +16,7 @@
 - play save en pijltjes
 -
 
-| date:     | *name:*  | **stand-up**     | # stand-down   |
+| date:     | *name:*  | **stand-up**     | <h1> stand-down </h1>   |
 |-----------|--------|--------------|--------------|
 | 17-3-2025 | Rutger: <br>Ruben: <br>Renzo: <br>Ly: <br>Eleonora: <br>Floor: | - brainstormen <br>- brainstormen <br>- brainstormen <br>- brainstormen <br>- brainstormen <br>- brainstormen | - brainstormen <br>- brainstormen <br>- brainstormen <br>- brainstormen <br>- brainstormen <br>- brainstormen |
 | 17-3-2025 | Ruben  | ------------ | ------------ |
