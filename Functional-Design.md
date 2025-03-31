@@ -24,7 +24,8 @@
 
 ## Fishes
 ### Types
-<img style="float: right;" alt="" src="https://github.com/user-attachments/assets/8571fe8a-57f1-403c-8b84-02abefdef15c" />
+<img style="float: right;" alt="" src="https://github.com/user-attachments/assets/8571fe8a-57f1-403c-8b84-02abefdef15c" width = 45% height = 45% />
+
 - Predator: a fish that can hunt the player.
 - Scavenger: a fish that gets attracted by dead bait.
 - Prey: normal fish that sometimes goes to the player.
