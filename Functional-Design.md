@@ -1,5 +1,5 @@
 # PlanB
-<img style="float: right;" alt="" src="https://github.com/user-attachments/assets/4c1d0b92-72c1-4c05-95be-8cd577d9faa8" width = 45% height = 45%/>
+<img style="margin-right: 100px;" alt="" src="https://github.com/user-attachments/assets/4c1d0b92-72c1-4c05-95be-8cd577d9faa8" width = 45% height = 45%/>
 
 - The game is about two people working together to catch fish.
 - Player 1 is the fisher, meaning that he/she Controls the height of the bait.
