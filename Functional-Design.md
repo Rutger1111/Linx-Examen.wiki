@@ -103,6 +103,9 @@
 ## Fish
 ### Fish design
 
+<img width="30%" height="45%" src="https://github.com/user-attachments/assets/d049d193-a176-4872-b3c7-2069ebfc6706">
+<img width="30%" height="20%" src="https://github.com/user-attachments/assets/6a62e5fe-0115-46c5-8c1a-dddfe2afd624">
+<img width="30%" height="20%" src="https://github.com/user-attachments/assets/23f46aa8-fc6c-4217-a8f1-17d5e354ca17">
 
 ## Upgrades
 ### Flash light
