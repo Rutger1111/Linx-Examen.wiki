@@ -14,8 +14,12 @@
 - After each game the collected fish will be sold.
 - After each game you can upgrade your gear
 ## Fisher
+<img style="float: right;" alt="" src="https://github.com/user-attachments/assets/875249e3-8a41-4238-b3e8-74a23d993d29" width = 22% height = 22%/>
+<img style="float: right;" alt="" src="https://github.com/user-attachments/assets/548cf68b-be80-4b36-98e0-56d37da79bd3" width = 22% height = 22%/>
+
 - Player 1 stands on the boat
 - Player 1 controls the height off the bait
+
 ### Fishing line
 - The fishing line can go a certain dept.
 - The fishing line's decent will slow the the deeper it goes.
