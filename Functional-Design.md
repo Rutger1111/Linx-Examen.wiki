@@ -90,8 +90,6 @@
 ### Flash light
 <img src = "https://github.com/user-attachments/assets/8571fe8a-57f1-403c-8b84-02abefdef15c" width = "45%" height = "45%">
 <img src = "https://github.com/user-attachments/assets/c85e02dd-26e4-459b-b720-0e718086d6ba" width = "45%" height = "45%">
-![Flashlight1](https://github.com/user-attachments/assets/8571fe8a-57f1-403c-8b84-02abefdef15c)
-![Flashlight2](https://github.com/user-attachments/assets/c85e02dd-26e4-459b-b720-0e718086d6ba)
 ## MoodBoards 
 ### Character moodboard
 ![Moodboard_Karakter](https://github.com/user-attachments/assets/ac07de4d-64df-45f8-8e49-074142f30905)
