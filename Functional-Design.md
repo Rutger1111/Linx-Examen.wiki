@@ -92,10 +92,8 @@
 <img src = "https://github.com/user-attachments/assets/c85e02dd-26e4-459b-b720-0e718086d6ba" width = "45%" height = "45%">
 
 ## MoodBoards 
-### Character moodboard
-<img src = "https://github.com/user-attachments/assets/ac07de4d-64df-45f8-8e49-074142f30905" width = "45%" height = "45%">
-
 ### Character design
+<img src = "https://github.com/user-attachments/assets/ac07de4d-64df-45f8-8e49-074142f30905" width = "45%" height = "45%">
 <img src = "https://github.com/user-attachments/assets/22b1179f-aedc-4bef-bc8c-fbbf3e670ecb" width = "45%" height = "45%">
 
 ### BackGround moodboard
