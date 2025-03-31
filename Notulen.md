@@ -16,8 +16,8 @@
 - play save en pijltjes
 -
 
-| <h2> date: </h2>   | <h2> stand-up </h2>     | <h2> stand-down </h2>   |
-|--------------------|-------------------------|-------------------------|
+| <h2> date: </h2> | <h2> stand-up </h2>   | <h2> stand-down </h2> |
+|------------------|-----------------------|-----------------------|
 | <h3> 17-3-2025 </h3> | **Rutger:** brainstormen <br>**Ruben:** brainstormen <br>**Renzo:** brainstormen <br>**Ly:** brainstormen <br>**Eleonora:** brainstormen <br>**Floor:** brainstormen | **Rutger:** brainstormen <br>**Ruben:** brainstormen <br>**Renzo:** brainstormen <br>**Ly:** brainstormen <br>**Eleonora:** brainstormen <br>**Floor:** brainstormen |
 | <h3> 18-3-2025 </h3> | **Rutger:** brainstormen <br>**Ruben:** brainstormen <br>**Renzo:** brainstormen <br>**Ly:** brainstormen <br>**Eleonora:** brainstormen <br>**Floor:** brainstormen | **Rutger:** brainstormen <br>**Ruben:** brainstormen <br>**Renzo:** brainstormen <br>**Ly:** brainstormen <br>**Eleonora:** brainstormen <br>**Floor:** brainstormen |
 | <h3> 19-3-2025 </h3> | **Rutger:** brainstormen <br>**Ruben:** brainstormen <br>**Renzo:** brainstormen <br>**Ly:** brainstormen <br>**Eleonora:** brainstormen <br>**Floor:** sick | **Rutger:** github gamaakt & nadenken over hoe de vissen gemaakt kunnen worden <br>**Ruben:** multiplayer vanuit huis gemaakt <br>**Renzo:** de vishengel gemaakt en de de trello gemaakt <br>**Ly:** de documentatie template gemaakt en wat schetsen <br>**Eleonora:** moodboard gemaakt en geschetst <br>**Floor:** sick |
