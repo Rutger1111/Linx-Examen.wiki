@@ -18,7 +18,7 @@
 
 | date:     | name:  | stand-up     | stand-down   |
 |-----------|--------|--------------|--------------|
-| 17-3-2025 | Rutger | brainstormen | - brainstormen - stormbrain |
+| 17-3-2025 | Rutger | brainstormen | - brainstormen <br>- stormbrain |
 | 17-3-2025 | Ruben  | ------------ | ------------ |
 
 ## 17-3-2025:
