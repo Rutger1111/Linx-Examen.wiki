@@ -1,10 +1,11 @@
 # PlanB
+<img style="float: right;" alt="" src="https://github.com/user-attachments/assets/4c1d0b92-72c1-4c05-95be-8cd577d9faa8" width = 45% height = 45%/>
+
 - The game is about two people working together to catch fish.
 - Player 1 is the fisher, meaning that he/she Controls the height of the bait.
 - Player 2 is the bait, meaning he/she attracts the fish to him/herself. When attracted said fish, he/she will try to grab and secure the fish to the boat.
 - When Player 2 has caught a fish, a mini game will begin as a skill check
 - when you lose the mini game, the fish will be released but, if you won you get the fish. 
-<img style="float: right;" alt="" src="https://github.com/user-attachments/assets/4c1d0b92-72c1-4c05-95be-8cd577d9faa8" width = 45% height = 45%/>
 
 ## Game loop
 - Players gather in the lobby.
