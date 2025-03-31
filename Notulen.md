@@ -18,8 +18,8 @@
 
 | date:     | name:  | stand-up     | stand-down   |
 |-----------|--------|--------------|--------------|
-| 17-3-2025 | Rutger | brainstormen | brainstormen -  Code documentatie, alle scripts aanpassen aan de codeconventies, de skill check user story uitwerken en De camera implementeren zodat deze de speler volgt.||
-| 17-3-2025 | Ruben  | Code documentatie, alle scripts aanpassen aan de codeconventies, de skill check user story uitwerken en De camera implementeren zodat deze de speler volgt. |  Code documentatie, alle scripts aanpassen aan de codeconventies, de skill check user story uitwerken en De camera implementeren zodat deze de speler volgt.|
+| 17-3-2025 | Rutger | brainstormen | - brainstormen - stormbrain |
+| 17-3-2025 | Ruben  | ------------ | ------------ |
 
 ## 17-3-2025:
 - Rutger: Brainstormen
