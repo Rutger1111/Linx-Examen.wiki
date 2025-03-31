@@ -19,22 +19,9 @@
 | <h2> date: </h2>     | <h2> name: </h2>  | <h2> stand-up </h2>     | <h2> stand-down </h2>   |
 |-----------|--------|--------------|--------------|
 | <h3> 17-3-2025 </h3> | Rutger: <br>Ruben: <br>Renzo: <br>Ly: <br>Eleonora: <br>Floor: | - brainstormen <br>- brainstormen <br>- brainstormen <br>- brainstormen <br>- brainstormen <br>- brainstormen | - brainstormen <br>- brainstormen <br>- brainstormen <br>- brainstormen <br>- brainstormen <br>- brainstormen |
-| <h3> 18-3-2025 </h3> | Rutger: <br>Ruben: <br>Renzo: <br>Ly: <br>Eleonora: <br>Floor: | 
-                         - brainstormen <br>- brainstormen <br>- brainstormen <br>- brainstormen <br>- brainstormen <br>- brainstormen | 
-                         - brainstormen <br>- brainstormen <br>- brainstormen <br>- brainstormen <br>- brainstormen <br>- brainstormen |
-| <h3> 19-3-2025 </h3> | Rutger: <br>Ruben: <br>Renzo: <br>Ly: <br>Eleonora: <br>Floor: | 
-                         - brainstormen <br>- brainstormen <br>- brainstormen <br>- brainstormen <br>- brainstormen <br>- sick | 
-                         - github gamaakt & nadenken over hoe de vissen gemaakt kunnen worden <br>- multiplayer vanuit huis gemaakt <br>- de vishengel 
-                           gemaakt en de de trello gemaakt <br>- de documentatie template gemaakt en wat schetsen <br>- moodboard gemaakt en geschetst 
-                           <br>- sick |
-| <h3> 20-3-2025 </h3> | Rutger: <br>Ruben: <br>Renzo: <br>Ly: <br>Eleonora: <br>Floor: | 
-                         - flowchart voor de vis ontwerp en maken in unity <br>- gone and kinda forgotten 💀  (ziek) <br>- flowchart van vishengel maken 
-                           en trello mooi maken <br>- water maken in unity en een blockout voor de boot <br>- gone but not forgotten 🪦  (playgrounds) 
-                           <br>- gone but not forgotten 🪦  (ziek) |
-                         - documentatie, flowchart voor de vis en begonnen met de vis structuur. <br>- gone and kinda forgotten 💀  (ziek) <br>- 
-                           flowchart van vishengel gemaakt, trello mooi gemaakt, vishengel wat aangepast en documentatie. <br>- water gemaakt in unity en 
-                           een blockout voor de boot en een terrain gemaakt <br>- gone but not forgotten 🪦  (playgrounds) <br>- Floor: gone but not 
-                           forgotten 🪦  (ziek)|
+| <h3> 18-3-2025 </h3> | Rutger: <br>Ruben: <br>Renzo: <br>Ly: <br>Eleonora: <br>Floor: | - brainstormen <br>- brainstormen <br>- brainstormen <br>- brainstormen <br>- brainstormen <br>- brainstormen | - brainstormen <br>- brainstormen <br>- brainstormen <br>- brainstormen <br>- brainstormen <br>- brainstormen |
+| <h3> 19-3-2025 </h3> | Rutger: <br>Ruben: <br>Renzo: <br>Ly: <br>Eleonora: <br>Floor: | - brainstormen <br>- brainstormen <br>- brainstormen <br>- brainstormen <br>- brainstormen <br>- sick | - github gamaakt & nadenken over hoe de vissen gemaakt kunnen worden <br>- multiplayer vanuit huis gemaakt <br>- de vishengel gemaakt en de de trello gemaakt <br>- de documentatie template gemaakt en wat schetsen <br>- moodboard gemaakt en geschetst <br>- sick |
+| <h3> 20-3-2025 </h3> | Rutger: <br>Ruben: <br>Renzo: <br>Ly: <br>Eleonora: <br>Floor: | - flowchart voor de vis ontwerp en maken in unity <br>- gone and kinda forgotten 💀  (ziek) <br>- flowchart van vishengel maken en trello mooi maken <br>- water maken in unity en een blockout voor de boot <br>- gone but not forgotten 🪦  (playgrounds) <br>- gone but not forgotten 🪦  (ziek) | - documentatie, flowchart voor de vis en begonnen met de vis structuur. <br>- gone and kinda forgotten 💀  (ziek) <br>- flowchart van vishengel gemaakt, trello mooi gemaakt, vishengel wat aangepast en documentatie. <br>- water gemaakt in unity en een blockout voor de boot en een terrain gemaakt <br>- gone but not forgotten 🪦  (playgrounds) <br>- Floor: gone but not forgotten 🪦  (ziek)|
 | 24-3-2025 | Ruben  | ------------ | ------------ |
 
 
