@@ -15,6 +15,11 @@
 - fatigue bar
 - play save en pijltjes
 -
+
+| date:     | name:  | stand-up     | stand-down   |
+|-----------|--------|--------------|--------------|
+| 17-3-2025 | Rutger | brainstormen | brainstormen |
+
 ## 17-3-2025:
 - Rutger: Brainstormen
 - Ruben: Brainstormen
