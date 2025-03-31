@@ -88,6 +88,7 @@
 ![Uploading Catfish_1.png…]()
 ## Upgrades
 ### Flash light
+<img src = "https://github.com/user-attachments/assets/8571fe8a-57f1-403c-8b84-02abefdef15c" width = "200" height = "200">
 ![Flashlight1](https://github.com/user-attachments/assets/8571fe8a-57f1-403c-8b84-02abefdef15c)
 ![Flashlight2](https://github.com/user-attachments/assets/c85e02dd-26e4-459b-b720-0e718086d6ba)
 ## MoodBoards 
