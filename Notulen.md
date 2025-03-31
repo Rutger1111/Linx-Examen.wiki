@@ -18,7 +18,7 @@
 
 | <h2> date: </h2>     | <h2> name: </h2>  | <h2> stand-up </h2>     | <h2> stand-down </h2>   |
 |-----------|--------|--------------|--------------|
-| <h2> 17-3-2025 </h2> | Rutger: <br>Ruben: <br>Renzo: <br>Ly: <br>Eleonora: <br>Floor: | - brainstormen <br>- brainstormen <br>- brainstormen <br>- brainstormen <br>- brainstormen <br>- brainstormen | - brainstormen <br>- brainstormen <br>- brainstormen <br>- brainstormen <br>- brainstormen <br>- brainstormen |
+| <h3> 17-3-2025 </h3> | Rutger: <br>Ruben: <br>Renzo: <br>Ly: <br>Eleonora: <br>Floor: | - brainstormen <br>- brainstormen <br>- brainstormen <br>- brainstormen <br>- brainstormen <br>- brainstormen | - brainstormen <br>- brainstormen <br>- brainstormen <br>- brainstormen <br>- brainstormen <br>- brainstormen |
 | 17-3-2025 | Ruben  | ------------ | ------------ |
 
 ## 17-3-2025:
