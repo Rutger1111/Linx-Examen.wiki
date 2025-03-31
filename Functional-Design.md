@@ -59,6 +59,8 @@
 ## Fish index
 - fish swim in an aquarium on your choosing screen.
 - When clicked on aquarium, you go to the fish index.
+<img src = "https://github.com/user-attachments/assets/3592dddb-43e8-4978-ae34-da6640bb97b6" width = "45%" height = "45%">
+
 ## Upgrades
 ### Oxygen tank
 - Oxygen tank so that you drown slower
@@ -92,6 +94,9 @@
 ### Flash light
 <img src = "https://github.com/user-attachments/assets/8571fe8a-57f1-403c-8b84-02abefdef15c" width = "45%" height = "45%">
 <img src = "https://github.com/user-attachments/assets/c85e02dd-26e4-459b-b720-0e718086d6ba" width = "45%" height = "45%">
+
+## Fish index
+<img src = "https://github.com/user-attachments/assets/d3849033-d3c3-4238-8c92-3dc7ff356b86" width = "45%" height = "45%">
 
 ## MoodBoards 
 ### Character design
