@@ -17,7 +17,7 @@
 -
 
 | <h2> date: </h2>   | <h2> stand-up </h2>     | <h2> stand-down </h2>   |
-|-----------|--------|--------------|--------------|
+|--------------------|-------------------------|-------------------------|
 | <h3> 17-3-2025 </h3> | **Rutger:** brainstormen <br>**Ruben:** brainstormen <br>**Renzo:** brainstormen <br>**Ly:** brainstormen <br>**Eleonora:** brainstormen <br>**Floor:** brainstormen | - brainstormen <br>- brainstormen <br>- brainstormen <br>- brainstormen <br>- brainstormen <br>- brainstormen |
 | <h3> 18-3-2025 </h3> | Rutger: <br>Ruben: <br>Renzo: <br>Ly: <br>Eleonora: <br>Floor: | Rutger: brainstormen <br>Ruben brainstormen <br>Renzo brainstormen <br>- brainstormen <br>- brainstormen <br>- brainstormen | - brainstormen <br>- brainstormen <br>- brainstormen <br>- brainstormen <br>- brainstormen <br>- brainstormen |
 | <h3> 19-3-2025 </h3> | Rutger: <br>Ruben: <br>Renzo: <br>Ly: <br>Eleonora: <br>Floor: | - brainstormen <br>- brainstormen <br>- brainstormen <br>- brainstormen <br>- brainstormen <br>- sick | - github gamaakt & nadenken over hoe de vissen gemaakt kunnen worden <br>- multiplayer vanuit huis gemaakt <br>- de vishengel gemaakt en de de trello gemaakt <br>- de documentatie template gemaakt en wat schetsen <br>- moodboard gemaakt en geschetst <br>- sick |
