@@ -18,7 +18,7 @@
 
 | date:     | name:  | stand-up     | stand-down   |
 |-----------|--------|--------------|--------------|
-| 17-3-2025 | Rutger <br>Ruben <br>Renzo <br>Ly <br>Eleonora <br>Floor | brainstormen <br>brainstormen <br>brainstormen <br>brainstormen <br>brainstormen <br>brainstormen | brainstormen <br>brainstormen <br>brainstormen <br>brainstormen <br>brainstormen <br>brainstormen |
+| 17-3-2025 | Rutger: <br>Ruben: <br>Renzo: <br>Ly: <br>Eleonora: <br>Floor: | - brainstormen <br>- brainstormen <br>- brainstormen <br>- brainstormen <br>- brainstormen <br>- brainstormen | - brainstormen <br>- brainstormen <br>- brainstormen <br>- brainstormen <br>- brainstormen <br>- brainstormen |
 | 17-3-2025 | Ruben  | ------------ | ------------ |
 
 ## 17-3-2025:
