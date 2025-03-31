@@ -94,7 +94,7 @@
 ## MoodBoards 
 ### Character moodboard
 <img src = "https://github.com/user-attachments/assets/ac07de4d-64df-45f8-8e49-074142f30905" width = "45%" height = "45%">
-![Moodboard_Karakter](https://github.com/user-attachments/assets/ac07de4d-64df-45f8-8e49-074142f30905)
+
 ### Character design
 <img src = "https://github.com/user-attachments/assets/22b1179f-aedc-4bef-bc8c-fbbf3e670ecb" width = "45%" height = "45%">
 
