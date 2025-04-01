@@ -1,6 +1,7 @@
 # Fishes
 ## Design
-![FishUml drawio](https://github.com/user-attachments/assets/00d039b5-c077-4f0c-a870-a9695f9570ae)
+<img width="90%" height="90%" src="https://github.com/user-attachments/assets/00d039b5-c077-4f0c-a870-a9695f9570ae">
+
 ### Fish scripts
 - Every  fish script is for a different kind of script and inherits the Fish abstract class.
 - Every  fish has its own swimming area (height, low), speed and states.
@@ -31,11 +32,19 @@
 ### Allured
 - In MoveToBait function it moves to the Bait's position and gets the right rotation so it doesn't swim upside down.
 # Reeling
-![Linx-Examen](https://github.com/user-attachments/assets/8f4125b6-c907-467e-8611-f6a68f00d2a4)
+<img width="90%" height="90%" src="https://github.com/user-attachments/assets/8f4125b6-c907-467e-8611-f6a68f00d2a4">
+
 - the fishing line has a certain maximum length and is not able to move further.
 - if you press W the hook will move towards the fishing rod.
 - the closer you get to the maximum line length the slower you move.
 # Bait
 ## swimming
-![Player 2](https://github.com/user-attachments/assets/7a217ec4-f84d-459f-8faa-ec97a66244dd)
+<img width="90%" height="90%" src="https://github.com/user-attachments/assets/7a217ec4-f84d-459f-8faa-ec97a66244dd">
+
 - use a/d to move to the side's
+
+# Mini Games
+## SliderGame
+<img width="90%" height="90%" src="https://github.com/user-attachments/assets/09e3e2ec-9a31-4a5f-9e28-09ff449ad833">
+
+press "space" at the right moment to land the ball inside the green 
