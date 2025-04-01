@@ -102,11 +102,13 @@
 - idle
 ## Fish
 ### Fish design
-
+#### Designs
 <img width="30%" height="45%" src="https://github.com/user-attachments/assets/d049d193-a176-4872-b3c7-2069ebfc6706">
 <img width="30%" height="20%" src="https://github.com/user-attachments/assets/6a62e5fe-0115-46c5-8c1a-dddfe2afd624">
 <img width="30%" height="20%" src="https://github.com/user-attachments/assets/23f46aa8-fc6c-4217-a8f1-17d5e354ca17">
-
+#### Choice
+We had three style designs made for the fishes, we chose the first design (see above).
+The Reason
 ## Upgrades
 ### Flash light
 <img src = "https://github.com/user-attachments/assets/8571fe8a-57f1-403c-8b84-02abefdef15c" width = "45%" height = "45%">
@@ -116,7 +118,8 @@
 <img src = "https://github.com/user-attachments/assets/d3849033-d3c3-4238-8c92-3dc7ff356b86" width = "45%" height = "45%">
 
 ## StyleBoard
-<img src = "https://github.com/user-attachments/assets/5da1c20d-1d77-4e28-8429-ca36284cfb90" width = "90%" height = "90%">
+<img src = "https://github.com/user-attachments/assets/df0c0fc4-4b2a-4657-92a7-30ed77efae09" width = "90%" height = "90%">
+
 
 ## MoodBoards 
 ### Character design
