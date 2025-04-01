@@ -115,6 +115,9 @@
 ## Fish index
 <img src = "https://github.com/user-attachments/assets/d3849033-d3c3-4238-8c92-3dc7ff356b86" width = "45%" height = "45%">
 
+## StyleBoard
+<img src = "https://github.com/user-attachments/assets/12455a5d-6b16-48f9-be81-12bc5273dfad" width = "45%" height = "45%">
+
 ## MoodBoards 
 ### Character design
 <img src = "https://github.com/user-attachments/assets/ac07de4d-64df-45f8-8e49-074142f30905" width = "45%" height = "45%">
