@@ -116,12 +116,13 @@
 <img src = "https://github.com/user-attachments/assets/d3849033-d3c3-4238-8c92-3dc7ff356b86" width = "45%" height = "45%">
 
 ## StyleBoard
-<img src = "https://github.com/user-attachments/assets/12455a5d-6b16-48f9-be81-12bc5273dfad" width = "45%" height = "45%">
+<img src = "https://github.com/user-attachments/assets/5da1c20d-1d77-4e28-8429-ca36284cfb90" width = "90%" height = "90%">
 
 ## MoodBoards 
 ### Character design
 <img src = "https://github.com/user-attachments/assets/ac07de4d-64df-45f8-8e49-074142f30905" width = "45%" height = "45%">
 <img src = "https://github.com/user-attachments/assets/22b1179f-aedc-4bef-bc8c-fbbf3e670ecb" width = "45%" height = "45%">
+
 
 ### BackGround moodboard
 <img src = "https://github.com/user-attachments/assets/eb7cc5cc-fe8a-4e9b-8146-480b1eac141d" width = "90%" height = "90%">
