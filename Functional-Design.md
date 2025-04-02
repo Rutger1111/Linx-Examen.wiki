@@ -1,11 +1,9 @@
-# PlanB
+# Pirate bait
 <img align="right" width="25%" height="25%" src="https://github.com/user-attachments/assets/4c1d0b92-72c1-4c05-95be-8cd577d9faa8">
 
-- The game is about two people working together to catch fish.
-- Player 1 is the fisher, meaning that he/she Controls the height of the bait.
-- Player 2 is the bait, meaning he/she attracts the fish to him/herself. When attracted said fish, he/she will try to grab and secure the fish to the boat.
-- When Player 2 has caught a fish, a mini game will begin as a skill check
-- when you lose the mini game, the fish will be released but, if you won you get the fish. 
+<P>pirate bait, a game about two pirates that are fishing with their lives. <br> It is a  two player game about fishing, in the game you have communicate with each other in order to catch your fish. <br> Player 1 has to navigate the bait up and down in order to get closer to a fish or it's habitat. <br> Player 2 can navigate left and right to get closer to the fish. In order to catch the fish, the two players have to navigate close enough to the fish and catch it!</P>
+<P>after catching the fish with your hands, you get a mini-game as a skill-check. Again, you have to help each other to win/survive the minigame. <br> Failing the mini-game causes to to lose your fish, so do your best and catch it together. <br> But succeed, and you get rewarded with your fish</P>
+
 
 ## Game loop
 - Players gather in the lobby.
