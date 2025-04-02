@@ -51,6 +51,7 @@
 If the player has died during a predator hunt, a cut scene will happen that fishers pulls up an empty rope. "probably dreaming it"
 After the cut scene, the player will be dropped on boat and the game continues. 
 </P>
+
 ### Dangers
 - Player 2 to can be Killed by a predator fish.
 - Player 2 has oxygen bar, if the bar is empty the player dies
