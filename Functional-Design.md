@@ -4,7 +4,7 @@
 <P>Pirate bait, a game about two pirates that are fishing with their lives. <br> It is a  two player game about fishing, in the game you have communicate with each other in order to catch your fish. </P> 
 <P> Player 1 has to navigate the bait up and down in order to get closer to a fish or it's habitat. <br> Player 2 can navigate left and right to get closer to the fish. In order to catch the fish, the two players have to navigate close enough to the fish and catch it!</P>
 <P>After catching the fish with your hands, you get a mini-game as a skill-check. Again, you have to help each other to win/survive the minigame. Failing the mini-game causes to to lose your fish, so do your best and catch it together. <br> But succeed, and you get rewarded with your fish.</P>
-<P>After Catching that juicy fish, you have to bring it back to the surface. Or attach the fish to a torpedo to stay in the water and collect more.<br> After the game you can sell all of your fish and buy new upgrades for better exploration and catching experience.</p>
+<P>After Catching that juicy fish, you have to bring it back to the surface. Or attach the fish to a torpedo to stay in the water and collect more.<br><br> After the game you can sell all of your fish and buy new upgrades for better exploration and catching experience.</p>
 
 ## Game loop
 - Players gather in the lobby.
