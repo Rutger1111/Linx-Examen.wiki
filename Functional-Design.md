@@ -5,7 +5,6 @@
 <P> Player 1 has to navigate the bait up and down in order to get closer to a fish or it's habitat. <br> Player 2 can navigate left and right to get closer to the fish. In order to catch the fish, the two players have to navigate close enough to the fish and catch it!</P>
 <P>after catching the fish with your hands, you get a mini-game as a skill-check. Again, you have to help each other to win/survive the minigame. Failing the mini-game causes to to lose your fish, so do your best and catch it together. <br> But succeed, and you get rewarded with your fish</P>
 
-
 ## Game loop
 - Players gather in the lobby.
 - When the game is started they find themselves on the ocean with the lobby owners gear.
