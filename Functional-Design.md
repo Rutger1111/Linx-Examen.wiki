@@ -15,8 +15,7 @@
 ## Fisher
 <img align="right" width="15%" height="15%" src="https://github.com/user-attachments/assets/548cf68b-be80-4b36-98e0-56d37da79bd3">
 
-- Player 1 stands on the boat
-- Player 1 controls the height off the bait
+<P>Player 1 stands on the boat and controls the up and down movement.<br> Player 1 also has a radar to fish that player 2 doesn't see</P>
 
 ### Fishing line
 - The fishing line can go a certain dept.
@@ -42,15 +41,16 @@
 - If the predator is close enough, it has a chance to hunt the player.  
 - During the hunt, the predator fish will move towards the player.
 - If the predator touches the player, the player "dies".
-## Bait death
-- If the player has died during a predator hunt, a cut scene will happen that fishers pulls up an empty rope. "probably dreaming it"
-- After the cut scene, the player will be dropped on boat and the game continues
+
 ## Bait
 <img align="right" width="22%" height="22%" src="https://github.com/user-attachments/assets/875249e3-8a41-4238-b3e8-74a23d993d29">
+<P>Player 2 is in the water, can move Left and right and only Player 2 can catch fishes.</P>
 
-- Player 2 is in the water.
-- Player 2 can move Left and right.
-- Player 2 can only catch one fish.
+### Bait death
+<P>
+If the player has died during a predator hunt, a cut scene will happen that fishers pulls up an empty rope. "probably dreaming it"
+After the cut scene, the player will be dropped on boat and the game continues. 
+</P>
 ### Dangers
 - Player 2 to can be Killed by a predator fish.
 - Player 2 has oxygen bar, if the bar is empty the player dies
