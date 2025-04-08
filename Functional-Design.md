@@ -1,3 +1,11 @@
+# Crazy cranes
+<p>Crazy cranes, a game about two gingerbreads who need to build their gingerbread house. <br>It is a two player game where you and a friend control a crane and can pick up pieces of their house to place them in the correct place, as shown in the blueprint. you have to communicate so that you dont knock over the other pieces you already placed down, one slight touch and everything falls apart. You can grab the needed pieces with your crane and lift them up in the correct position and place. </p>
+
+## Game loop
+<P>You build your house and try to not knock the pieces down. </p>
+
+<h1 align="center">old game</h1>
+
 # Pirate bait
 <img align="right" width="25%" height="25%" src="https://github.com/user-attachments/assets/4c1d0b92-72c1-4c05-95be-8cd577d9faa8">
 
