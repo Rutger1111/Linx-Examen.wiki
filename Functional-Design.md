@@ -1,8 +1,92 @@
-# Crazy cranes
-<p>Crazy cranes, a game about two gingerbreads who need to build their gingerbread house. <br>It is a two player game where you and a friend control a crane and can pick up pieces of their house to place them in the correct place, as shown in the blueprint. you have to communicate so that you dont knock over the other pieces you already placed down, one slight touch and everything falls apart. You can grab the needed pieces with your crane and lift them up in the correct position and place. </p>
+<h1> 🎮 Crazy Cranes – Functional Design Document </h1>
+<h2> 📝 Game Overview</h2>
 
-## Game loop
-<P>You build your house and try to not knock the pieces down. </p>
+<img align="right" width="27%" height="27%" src="https://github.com/user-attachments/assets/4fb76dbf-1327-4393-be7e-7dc0bcb3518b">
+
+**Title:** Crazy Cranes <br>
+**Genre:** Cooperative Puzzle / Physics Simulation <br>
+**Players:** 2 (local or online multiplayer) <br>
+**Platform:** PC <br>
+**Objective:** Work together to construct a gingerbread house using cranes. Be careful—physics apply, and even the smallest bump can ruin the entire structure!
+
+<h2> 🕹️ Core Gameplay Loop</h2>
+
+1. Each player controls their crane to pick up and place building blocks.
+1. Players must communicate to avoid collisions or unstable placements.
+1. If the house is completed successfully, the level is won.
+1. If key pieces fall or the structure collapses, players must retry.
+
+<h2> 🧱 Game Elements</h2>
+
+<img align="right" width="18%" height="18%" src="https://github.com/user-attachments/assets/db2399ce-68e4-42aa-88a3-6eb677d52709">
+
+<h3> 🎮 Player Cranes</h3>
+
+Each player controls a crane with these features:
+
+- **Movement:**
+
+    - WASD for driving
+    - when turning only the wheels turn, you can only drive forward and backwards. It works the same as real caterpillar tracks.
+
+- **Crane Arm Control:**
+
+    - Rotate Arm: Left/Right Arrows
+    - Raise/Lower Arm: Up/Down Arrows
+
+<img align="right" width="18%" height="18%" src="https://github.com/user-attachments/assets/3bb2a0bf-a747-4ed0-bb8d-c55fc88000ff">
+
+<h3> 🏗️ Building Blocks</h3>
+
+- Types: Walls, Roofs, Chimneys, Windows, Doors
+- All pieces are physics-enabled (rigid bodies)
+- Shapes and sizes vary (adding difficulty)
+- blueprint outline helps guide correct placement
+- Snapping system snaps the building blocks to other building blocks that are already standing and to the ground
+
+<h3> 🧲 Crane Magnet</h3> 
+
+- Can only lift one piece at a time
+- Magnet attaches to designated magnetable points on blocks
+- Manual release: E
+
+<h2> 📐 Blueprint System</h2>
+
+<img align="right" width="10%" height="10%" src="https://github.com/user-attachments/assets/6c2c387f-89e4-40ea-b5c4-a3f676605968">
+
+- Transparent overlay shows the correct final structure.
+- Blocks must be placed close enough (within a tolerance) to the outlined position.
+- Feedback: Glow or sound when a block is placed correctly or wrong
+
+<h2> ⚙️ Game Mechanics</h2>
+
+<h3> 🧩 Physics</h3>
+
+- Unity Physics Engine (e.g., Rigidbody, Colliders)
+- All blocks respond to gravity and collisions
+- Bumps or misalignments can cause collapses
+- Collision detection between crane and blocks
+
+<h3> 🔄 Retry / Reset</h3>
+
+- If a block falls out of bounds
+- 3 lives everytime something falls you lose 1 live
+- 3 chances and everytime something falls the humans get slightly more awake.
+- no reset or lives
+
+<h2> 📊 UI / HUD</h2>
+
+- Blueprint overlay (toggle on/off)
+- Crane controls hint (on screen)
+- Restart / Quit / play buttons
+
+<h2> 🎨 Art & Sound (work in progress)</h2>
+
+- Gingerbread-themed blocks (candy canes, icing, chocolate roofs)
+- Stylized cranes (gingerbread + candy themed)
+- Jolly, festive background music
+- Comical crash and success sounds
+
 
 <h1 align="center">old game</h1>
 
