@@ -16,6 +16,31 @@
 - play save en pijltjes
 -
 
+<h2> 📃 Retro spective sprint 1</h2>
+
+<h3>Wat doen we goed?</h3>
+
+- [ ] werken
+- [ ] feedback ontvangen en geven
+
+<h3>wat kan beter</h3>
+
+1. de presentatie eerder maken en voorbereiden
+1. meer communicatie
+1. optijd komen
+1. game testen
+1. game concept
+1. style guide
+
+<h3>Hoe gaan we het oplossen?</h3>
+
+1. 3 dagen van tenvoren beginnen en meteen afmaken.
+1. je mening uiten en blijven luisteren
+1. je best doen?
+1. block out en schetsen in de game om te testen en mensen laten testen
+1. makkelijk compact design
+1. meer communiceren tijdens het maken van de styleguide
+
 | <h2> date: </h2> | <h2> stand-up </h2>   | <h2> stand-down </h2> |
 |------------------|-----------------------|-----------------------|
 | <h3> 17-3-2025 </h3> | **Rutger:** brainstormen <br>**Ruben:** brainstormen <br>**Renzo:** brainstormen <br>**Ly:** brainstormen <br>**Eleonora:** brainstormen <br>**Floor:** brainstormen | **Rutger:** brainstormen <br>**Ruben:** brainstormen <br>**Renzo:** brainstormen <br>**Ly:** brainstormen <br>**Eleonora:** brainstormen <br>**Floor:** brainstormen |
