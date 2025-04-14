@@ -41,7 +41,7 @@
 1. makkelijk compact design
 1. meer communiceren tijdens het maken van de styleguide
 
-| <h2> date: </h2> | <h2> stand-up </h2>   | <h2> stand-down </h2> |
+| <h2> date:📆 </h2> | <h2> stand-up🧍  </h2>   | <h2> stand-down🪑  </h2> |
 |------------------|-----------------------|-----------------------|
 | <h3> 17-3-2025 </h3> | **Rutger:** brainstormen <br>**Ruben:** brainstormen <br>**Renzo:** brainstormen <br>**Ly:** brainstormen <br>**Eleonora:** brainstormen <br>**Floor:** brainstormen | **Rutger:** brainstormen <br>**Ruben:** brainstormen <br>**Renzo:** brainstormen <br>**Ly:** brainstormen <br>**Eleonora:** brainstormen <br>**Floor:** brainstormen |
 | <h3> 18-3-2025 </h3> | **Rutger:** brainstormen <br>**Ruben:** brainstormen <br>**Renzo:** brainstormen <br>**Ly:** brainstormen <br>**Eleonora:** brainstormen <br>**Floor:** brainstormen | **Rutger:** brainstormen <br>**Ruben:** brainstormen <br>**Renzo:** brainstormen <br>**Ly:** brainstormen <br>**Eleonora:** brainstormen <br>**Floor:** brainstormen |
