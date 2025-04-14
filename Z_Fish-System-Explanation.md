@@ -6,7 +6,7 @@ gif here off gameplay
 
 ### Timer
 
-timer settings timer reset is for what the timer is after reset and timer is how long first check is
+timer settings timer reset is for what the timer is after reset and timer is how long first check is.
 <br>
 
 ![timer](https://github.com/user-attachments/assets/28e36aa8-5921-4a4f-ae7f-906a7f0e4f77)
@@ -14,13 +14,13 @@ timer settings timer reset is for what the timer is after reset and timer is how
 
 ### Fish Roaming settings
 
-settings for the swimming boundaries and speed <br>
+settings for the swimming boundaries height (fish Low, fish Height) and width bounderies (fishMaxRight, fishMaxLeft) and speed <br>
 
 ![fish roaming settings](https://github.com/user-attachments/assets/4be81a6a-7680-41f3-a846-35d3ce746cb1)
 
 ### Prey commands
 
-commands for the prey
+commands for the prey, commands are what the prey executes when in said state. For example if it is in Roaming state it calls the roamingCommand.
 
 ![commandsFprey](https://github.com/user-attachments/assets/e7482dec-c535-4180-80c8-39c5533e239e) <br>
 
