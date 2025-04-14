@@ -1,9 +1,9 @@
-<h1> 🎮 Crazy Cranes – Functional Design Document </h1>
+<h1> 🎮 Cookie construction – Functional Design Document </h1>
 <h2> 📝 Game Overview</h2>
 
 <img align="right" width="27%" height="27%" src="https://github.com/user-attachments/assets/4fb76dbf-1327-4393-be7e-7dc0bcb3518b">
 
-**Title:** Crazy Cranes <br>
+**Title:** Cookie construction <br>
 **Genre:** Cooperative Puzzle / Physics Simulation <br>
 **Players:** 2 (local or online multiplayer) <br>
 **Platform:** PC <br>
@@ -69,13 +69,14 @@ Each player controls a crane with these features:
 
 <h3> 🔄 Retry / Reset</h3>
 
-- If a block falls out of bounds
 - 3 lives everytime something falls you lose 1 live
-- 3 chances and everytime something falls the humans get slightly more awake.
-- no reset or lives
+- 3 chances and everytime something falls the humans get slightly more awake. (als er genoeg tijd is)
 
 <h2> 📊 UI / HUD</h2>
 
+- made of cookies
+- UI text is frosting
+- crunch sounds if clicked
 - Blueprint overlay (toggle on/off)
 - Crane controls hint (on screen)
 - Restart / Quit / play buttons
