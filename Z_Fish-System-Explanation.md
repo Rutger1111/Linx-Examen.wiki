@@ -30,4 +30,10 @@ Commands for the hunting fish <br>
 
 ![commands1](https://github.com/user-attachments/assets/5f9e1b7f-3c8a-4913-8735-139ab58b3d01) <br>
 
+### Behaviour settings
+
+The settings for the chances for each state and the required distance for allured <br>
+
+![behaviour](https://github.com/user-attachments/assets/29ded0c6-e3a4-45b1-989e-613c2feef41e) <br>
+
 ## code explanation
