@@ -1,5 +1,4 @@
-
-# STANDUP# sprints
+# STANDUP / SPRINTS
 ## sprint 1
 ### dev
 - game loop af met minimaal 1 minigame.
@@ -14,32 +13,82 @@
 - fish index book
 - fatigue bar
 - play save en pijltjes
--
+
+<h2> 📓🖊️ Sprint Review 1 </h2>
+<h3> Feedback </h3>
+
+1. Besteed tijd aan het uitwerken van wat voor game je aan het bouwen bent, hoe het spelverloop eruitziet en hoe je communiceert.
+1. User testing.
+1. "Boven water" is niet de leukste speler (moet meer kunnen doen).
+1. Werk het concept verder uit.
+1. Een simpel concept is prima; het is al moeilijk genoeg om leuk te maken.
+1. Kijk of de playtesters het leuk vinden.
+1. Zou ik deze game zelf spelen?
+1. De art ziet er leuk uit.
+1. De UI is verder uitgewerkt dan het character.
+1. Maak de art meer consistent.
+1. Besteed geen tijd aan de fish index, dat is niet het belangrijkste.
+1. Zorg dat mensen via de microfoon gaan schreeuwen.
+1. Speler 1 laten bewegen (links/rechts) werkt misschien beter dan speler 2.
+1. Werk de mechanics beter uit.
+1. Laat zien wat je allemaal kunt doen.
+1. Leuk concept, maar nog niks bewezen.
+1. Bewijs eerst dat het leuk is.
+1. Voeg niets toe voordat het leuk is.
+1. Het concept is simpel genoeg om later dingen toe te voegen.
+1. Maak het eerst leuk, daarna mooi.
+1. Als het niet snel werkt, ga dan zo snel mogelijk iets anders proberen.
+1. Het mag ook gewoon met twee mensen op één pc.
+
+<h2> Verwerking </h2>
+
+1. We hebben een nieuw gameconcept bedacht, omdat we niet snel iets konden verzinnen om de game leuk te maken. Nu hebben we een nieuw concept waarbij we het spelverloop beter voor ogen hebben.
+1. Zodra we een speelbaar concept hebben, gaan we meteen mensen vragen om het te spelen en feedback te geven.
+1. In het nieuwe concept doen beide spelers hetzelfde en hebben ze meer vrijheid.
+1. Voordat we begonnen, hebben we helemaal uitgedacht wat er in de game moest komen, of we het zelf leuk zouden vinden, en of beide spelers iets moesten doen of slechts één.
+1. We hebben nu een simpel concept dat weinig tijd kost om leuk te maken en dat we snel kunnen testen om nog leuker te maken.
+1. We gaan actief feedback vragen aan alle user testers.
+1. Tijdens het bedenken van het concept hebben we nagedacht of we dit spel zelf zouden willen kopen. Toen iedereen dat vond, zijn we begonnen.
+1. De art houden we leuk en passend.
+1. We werken alles tegelijk uit. We maken eerst placeholders voordat we alles gaan uitwerken.
+1. We houden de art meer consistent door tijdens het maken meer te overleggen.
+1. We focussen nu op de belangrijkste art, de minder noodzakelijke doen we later.
+1. In het huidige concept is goede communicatie a must: als je iets fout doet, stort alles in en moet je opnieuw beginnen.
+1. Niet meer van toepassing.
+1. We werken nu eerst alle mechanics goed uit voordat we andere dingen toevoegen.
+1. We zetten hints in de game over welke controls je moet gebruiken.
+1. Niet meer van toepassing.
+1. Niet meer van toepassing.
+1. We zorgen ervoor dat mensen het eerst leuk vinden voordat we meer toevoegen.
+1. Als het eenmaal leuk is, voegen we meer toe.
+1. We hebben ons eerst gefocust op het leuk maken van het spel voordat we begonnen met ontwikkelen.
+1. We hebben een nieuwe game gemaakt omdat we niet snel genoeg iets leuks konden maken met het oude concept.
+1. We hebben het zo opgezet dat we het snel als local multiplayer kunnen spelen als online niet werkt.
 
 <h2> 📃 Retro spective sprint 1</h2>
 
 <h3>Wat doen we goed?</h3>
 
-- [ ] werken
-- [ ] feedback ontvangen en geven
+- [ ] we werken goed door.
+- [ ] we geven en verwerken feedback goed.
 
 <h3>wat kan beter</h3>
 
 1. de presentatie eerder maken en voorbereiden
-1. meer communicatie
-1. optijd komen
-1. game testen
-1. game concept
-1. style guide
+1. meer communicatie tussen dev en artists
+1. optijd komen.
+1. game laten testen door anderen.
+1. game concept beter uitwerken.
+1. style guide beter bij elkaar laten passen.
 
 <h3>Hoe gaan we het oplossen?</h3>
 
-1. 3 dagen van tenvoren beginnen en meteen afmaken.
-1. je mening uiten en blijven luisteren
-1. je best doen?
-1. block out en schetsen in de game om te testen en mensen laten testen
-1. makkelijk compact design
-1. meer communiceren tijdens het maken van de styleguide
+1. 3 dagen van tenvoren beginnen met de presentatie maken en meteen afmaken.
+1. je mening meer uiten en blijven luisteren als iemand aan het praten is
+1. je wekker eerder zetten zodat je meer tijd heb voor school begint om je klaar te maken
+1. block out en schetsen maken en in de game doen om te testen en mensen laten testen
+1. makkelijk compact design waar we allemaal blij mee zijn voordat we beginnen
+1. meer communiceren tijdens het maken van de styleguide> 
 
 | <h2> date:📆 </h2> | <h2> stand-up🧍  </h2>   | <h2> stand-down🪑  </h2> |
 |------------------|-----------------------|-----------------------|
@@ -60,4 +109,4 @@
 | <h3> 09-4-2025 </h3> | **Rutger:** touw <br>**Ruben:** pickup en multiplayer <br>**Renzo:** touw en functioneel ontwerp<br>**Ly:** moodboard en persona maken en verder met de crane <br>**Eleonora:** moodboard en persona en schetsen maken van de achter grond <br>**Floor:** gone but not forgotten🪦  | **Rutger:** snap system <br>**Ruben:** multiplayer sync aan elkaar <br>**Renzo:** notule en functioneel design gemaakt <br>**Ly:** environment block out schetsen voor environment <br>**Eleonora:** moodboard en style guide planning voor art <br>**Floor:** Gone but not forgotten 🪦  |
 | <h3> 10-4-2025 </h3> | **Rutger:** snappen van blokken <br>**Ruben:** multiplayer en snappen aan multiplayer toevoegen <br>**Renzo:** pauze menu maken <br>**Ly:** block out van environment <br>**Eleonora:** huisje design en 3D maken <br>**Floor:** - | **Rutger:** snappen van blokken <br>**Ruben:** multiplayer en snappen aan multiplayer toevoegen <br>**Renzo:** pauze menu maken <br>**Ly:** block out van environment <br>**Eleonora:** huisje design en 3D maken <br>**Floor:** - |
 | <h3> 14-4-2025 </h3> | **Rutger:** github opruimen en bijwerken en physics van de blokken <br>**Ruben:** lobby joinbaar maken en mergen <br>**Renzo:** github bijwerken <br>**Ly:** block out omgeving verder maken <br>**Eleonora:** Cookie house <br>**Floor:** UI maken | **Rutger:** github en physics <br>**Ruben:** probleem proberen op te lossen <br>**Renzo:** github upgedate <br>**Ly:** hijskraan uitgewerkt <br>**Eleonora:** Gingerbread house <br>**Floor:** UI buttons |
-| <h3> 10-4-2025 </h3> | **Rutger:** score <br>**Ruben:** verder aan multiplayer <br>**Renzo:** game design en documenteren <br>**Ly:** hijskraan verder uitwerken <br>**Eleonora:** 3D model van huisje maken <br>**Floor:** - | **Rutger:** - <br>**Ruben:** - <br>**Renzo:** - <br>**Ly:** - <br>**Eleonora:** - <br>**Floor:** - |
+| <h3> 15-4-2025 </h3> | **Rutger:** score <br>**Ruben:** verder aan multiplayer <br>**Renzo:** game design en documenteren <br>**Ly:** hijskraan verder uitwerken <br>**Eleonora:** 3D model van huisje maken <br>**Floor:** title screen en UI maken | **Rutger:** - <br>**Ruben:** - <br>**Renzo:** - <br>**Ly:** - <br>**Eleonora:** - <br>**Floor:** - |
