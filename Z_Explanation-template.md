@@ -1,6 +1,6 @@
 ## Spawning Manager explanation
 
-gif here of gameplay from spawner
+gif here of gameplay
 
 ## inspector explanation
 
