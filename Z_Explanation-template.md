@@ -1,4 +1,4 @@
-## Spawning Manager explanation
+## Explanation template
 
 gif here of gameplay
 
