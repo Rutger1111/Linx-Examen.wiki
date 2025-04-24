@@ -17,7 +17,7 @@ gif here of gameplay
 ### Prefabs
 
 
-![Screenshot 2025-04-24 132716](https://github.com/user-attachments/assets/1065cf52-9f48-4eec-98e8-0c3f662711b1)
+![Screenshot 2025-04-24 132923](https://github.com/user-attachments/assets/10ec2d02-8fc7-4214-a32c-f5669c93e298)
 
 
 ### UI
