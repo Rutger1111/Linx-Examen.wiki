@@ -1,6 +1,6 @@
 ## Multiplayer System
 
-[Project Repository](https://github.com/Rutger1111/Linx-Examen?tab=readme-ov-file)
+[Project Repository](https://github.com/Rutger1111/Linx-Examen/blob/main/Linx/Assets/_New%20Game/Scripts/MultiplayerSystem.cs)
 
 ### Hosting
 
