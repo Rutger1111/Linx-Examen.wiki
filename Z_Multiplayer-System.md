@@ -2,7 +2,15 @@
 
 [Project Repository](https://github.com/Rutger1111/Linx-Examen?tab=readme-ov-file)
 
-gif here of gameplay
+### Hosting
+
+![2025-05-0623-56-52-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/f3ce6fc2-04a2-4823-b44a-f38cac784e51)
+
+### Joining
+
+![ezgif com-video-to-gif-converter (2)](https://github.com/user-attachments/assets/8ab61a9a-59ae-4f1e-9daf-9ec481d16a8c)
+
+
 
 ## External tools
 
