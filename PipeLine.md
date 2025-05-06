@@ -24,7 +24,7 @@ The Code Convention can be found [here](https://github.com/Rutger1111/Linx-Exame
 The Git Convention can be found [here](https://github.com/Rutger1111/Linx-Examen/wiki/Git-flow).
 
 # Software
-An overview of all software used can be found [here]().
+An overview of all software used can be found [here](https://github.com/Rutger1111/Linx-Examen/wiki/SoftWare).
 
 # Communication
 We use Discord for our internal communication and sharing WIP screenshots/gifs.
