@@ -72,16 +72,27 @@ Sends a regular heartbeat to keep the host’s lobby alive. This runs only for t
 * Connects to the relay server and starts the client.
 * Transitions the UI from lobby selection to the in-game lobby screen.
 
+![Screenshot 2025-05-06 234310](https://github.com/user-attachments/assets/3717f3e5-417a-4c7e-aec3-38fdf2219432)
+
 ### PlayersJoined()
 
 * Refreshes the player list UI.
 * Shows a list of all currently connected players by their client ID.
+
+![Screenshot 2025-05-06 234351](https://github.com/user-attachments/assets/aa8dbb6b-6617-4d83-b419-58ddbf037653)
+
 
 ### Event Callbacks
 
 * OnEnable() and OnDisable() register and deregister player connection callbacks.
 * HandleClientConnected() and HandleClientDisconnected() update the player list UI when clients connect or disconnect.
 
+![Screenshot 2025-05-06 234408](https://github.com/user-attachments/assets/3a44b2dc-c0a9-458a-9add-be2a1ffc84c6)
+
 ### StartGame()
 
 * If the local player is the host/server, the scene is transitioned to the gameplay scene using Netcode's scene management.
+
+![Screenshot 2025-05-06 234433](https://github.com/user-attachments/assets/c156ef10-0069-4683-9220-27c928bb8741)
+
+
