@@ -44,9 +44,13 @@ The MultiplayerSystem script handles lobby creation, lobby listing, player joini
 
 Initializes Unity services and performs anonymous authentication when the game starts.
 
+![Screenshot 2025-05-06 234527](https://github.com/user-attachments/assets/4b0a687c-192f-49e8-a233-3c3d1c3462b8)
+
 ### HandleLobbyHeartBeat()
 
 Sends a regular heartbeat to keep the host’s lobby alive. This runs only for the host player and pings the server every 15 seconds.
+
+![Screenshot 2025-05-06 234554](https://github.com/user-attachments/assets/26c070ce-1e20-45c4-8984-cbb37d9c22c9)
 
 ### CreateLobby()
 
