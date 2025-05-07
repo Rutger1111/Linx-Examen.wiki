@@ -1,7 +1,5 @@
 <h1> 🔧RopeBuilder </h1>
 
-<h2> 📑Methods </h2>
-
 <h3> 🐍BuildRope </h3>
 
 <table>
