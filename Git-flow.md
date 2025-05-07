@@ -15,26 +15,10 @@ Never use capital letters in branch names.
 | test | Used when testing. This branch will not be merged |
 | art | Used when making art. This branch will be merged |
 
-## Pull requests
-
-Always choose the `develop` branch as the target branch.
-
-### Draft
-
-We use draft pull requests for when you want feedback on your work but the branch is not ready for merging.
-
-If you marked your pull request ready for review but you've changed your mind, please convert the pull request back to draft.
-
-### Ready
-
-When a pull request is ready for review and not on draft, it will be merged when possible.
-
-Note: When a pull request is merged the branch will be deleted, so create a new branch from develop if you want to continue working.
-
 ## Agreements
 
 List of agreements:
-* We work on seperate branches and make pull requests for every feature or fix.
+* We work on seperate branches.
 * The dev lead checks on all conventions in general and on script logic before it is merged.
 * The art lead checks if all art follows the styleguide before it is merged.
 * The art lead checks if all assets follow the asset naming convention before it is merged.
