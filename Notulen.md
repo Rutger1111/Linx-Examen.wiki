@@ -90,6 +90,55 @@
 1. makkelijk compact design waar we allemaal blij mee zijn voordat we beginnen
 1. meer communiceren tijdens het maken van de styleguide> 
 
+## Sprint 2
+
+<h2> 📓🖊️ Sprint Review 2 </h2>
+<h3> 📝 feedback </h3>
+
+1. geen win/lose condition.
+1. ziet niet hoe je er goed of slecht in kan zijn.
+1. voelt meer als een cozy building game.
+1. hoe kunnen we elkaar helpen
+1. meer vrijheid
+1. core experience is frustrerend
+1. 2de concept is misschien moeilijker om goed te maken
+1. play testen
+1. de game word niet beoordeeld dus ga verder met de game en niet opnieuw beginnen
+1. cubussen gebruiken inplaats van muren
+
+<h3> verwerking </h3>
+
+1. win condition is huisje maken & lose condition is, als je omstoot verlies je een leven. 
+1. je bent er goed in als je de muren goed plaats en slecht in als je de muren niet goed kan plaatsen.
+1. we maken levens waardoor je druk krijgt als het fout gaat.
+1. je moet communiceren om de blokken goed te kunnen plaatsen want je kan de blokken niet alleen plaatsen.
+1. we hebben te weinig tijd en willen meer focussen op de game afmaken en documentatie.
+1. we maken de input custommizable zodat de speler zelf de controls kan kiezen wat voor hun fijn is.
+1. wij hebben op de eerste dag van sprint 2 een mail gestuurd naar de opdracht gever met het concept idee en kregen daar positieve feedback over.
+1. wij gaan mensen vragen om te play testen en het filmen om hun feedback te verwerken.
+1. we gaan deze game afmaken zodat we de documentatie af kunnen maken
+1. we gaan de muren iets dikker maken zodat het meer op cubussen lijkt en na playtesten zullen we bepalen of die dikkere muren werken of we cubussen gaan gebruiken
+
+<h2> 📃 Retro spective sprint 2</h2>
+
+<h3>Wat doen we goed?</h3>
+
+- [ ] we werkten goed samen
+- [ ] de presentatie was optijd af
+- [ ] concepten waren eerst af voordat we verder gingen
+
+<h3>wat kan beter</h3>
+
+1. er waren te veel zieken
+1. er werd te veel op main branch gewerkt (Rutger 🤔)
+1. presentatie premissions geven.
+
+<h3>Hoe gaan we het oplossen?</h3>
+
+1. immuumsysteem verbeteren
+1. meer branche's aanmaken
+1. beter bereikbaar zijn tijdens ziek zijn
+
 | <h2> date:📆 </h2> | <h2> stand-up🧍  </h2>   | <h2> stand-down🪑  </h2> |
 |------------------|-----------------------|-----------------------|
 | <h3> 17-3-2025 </h3> | **Rutger:** brainstormen <br>**Ruben:** brainstormen <br>**Renzo:** brainstormen <br>**Ly:** brainstormen <br>**Eleonora:** brainstormen <br>**Floor:** brainstormen | **Rutger:** brainstormen <br>**Ruben:** brainstormen <br>**Renzo:** brainstormen <br>**Ly:** brainstormen <br>**Eleonora:** brainstormen <br>**Floor:** brainstormen |
@@ -115,3 +164,4 @@
 | <h3> 23-4-2025 </h3> | **Rutger:** Gone but not forgotten 🪦 (tandarts) <br>**Ruben:** powerpoint <br>**Renzo:** zorgen dat 1 per point kan oppakken <br>**Ly:** Gone but not forgotten 🪦 (ziek)  <br>**Eleonora:** Gone but not forgotten 🪦 (ziek) <br>**Floor:** Gone but not forgotten 🪦 (ziek) | **Rutger:** Gone but not forgotten 🪦 (tandarts) <br>**Ruben:** Gone but not forgotten 🪦 (ziek) <br>**Renzo:** made sure only 1 person can pick up at the same time <br>**Ly:** Gone but not forgotten 🪦 (ziek) <br>**Eleonora:** Gone but not forgotten 🪦 (ziek) <br>**Floor:** Gone but not forgotten 🪦 (ziek) |
 | <h3> 24-4-2025 </h3> | **Rutger:** presentatie en gameplay video <br>**Ruben:** voorbewreiden presentatie <br>**Renzo:** presentatie <br>**Ly:** Gone but not forgotten 🪦 (ziek)  <br>**Eleonora:** aan de presentatie werken <br>**Floor:** Gone but not forgotten 🪦 (ziek) | **Rutger:** bug fixes <br>**Ruben:** bug fixes en presantatie <br>**Renzo:** alles gemerged and bug fixes <br>**Ly:** Gone but not forgotten 🪦 (ziek) <br>**Eleonora:** presentatie gewerkt <br>**Floor:** Gone but not forgotten 🪦 (ziek) |
 | <h3> 06-5-2025 </h3> | **Rutger:** documentaties. <br>**Ruben:** documentatie <br>**Renzo:** documentatie <br>**Ly:** environment inkleuren <br>**Eleonora:** hijskraan inkleuren <br>**Floor:** splash screen | **Rutger:** documentaties. <br>**Ruben:** documentatie <br>**Renzo:** documentatie <br>**Ly:** environment ingekleurd <br>**Eleonora:** hijskraan ingekleurd <br>**Floor:** splash screen |
+| <h3> 07-5-2025 </h3> | **Rutger:** Documentatie en snap functie verbeteren. <br>**Ruben:** Rutgers fouten fixen. <br>**Renzo:** Documentatie. <br>**Ly:** Documentatie en de kleurtjes doen. <br>**Eleonora:** Gone but not forgotten 🪦 (ziek) <br>**Floor:** Gone but not forgotten 🪦 (ziek) |
