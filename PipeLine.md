@@ -33,10 +33,6 @@ We use Trello for project management.
 
 More information can be found [here](https://github.com/Rutger1111/Linx-Examen/wiki/Agile-Planning).
 
-# Assets
-* All assets in the project should follow this [Asset Naming Convention](https://github.com/Rutger1111/Linx-Examen/wiki/Asset-Naming-Convention). 
-* should be ordered according to this [Folder Structure](https://github.com/Rutger1111/Linx-Examen/wiki/Folder-Structure).
-
 # Textures
 
 
