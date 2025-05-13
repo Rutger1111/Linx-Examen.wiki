@@ -5,7 +5,6 @@
 - Scrum-Master: Renzo
 - Game-Designer: Renzo
 - Researcher: Ruben
-- Minion: Ruben
 
 # Language : 
 English
