@@ -1,3 +1,38 @@
+# Multiplayer
+
+## Design
+
+
+
+## Research
+
+We researched several multiplayer solutions, like Photon Multiplayer, FishNet, Mirror, and Netcode for GameObjects combined with Unity Multiplayer Services. After creating basic prototypes with each option, we decided to use Netcode for GameObjects. Based on our testing, it runs smoothly and is compatible with most Wi-Fi networks, making it the most reliable solution for our needs.
+
+## Why this way
+
+We chose this approach to make use of Unity’s free multiplayer services. Additionally, we looked for a solution that would work with our school’s Wi-Fi, allowing us to run the game without using mobile data. This way, others can play the game anytime without connectivity issues.
+
+### Multiplayer Script
+
+- Players should be able to host a game.
+- Players should be able to join an existing game.
+- Players should be able to view a list of available lobbies to join.
+- Players should be able to start the game independently.
+
+
+# PlayerSpawning
+
+## Design
+
+
+## Research
+
+
+## Why this way
+
+
+### PlayerSpawning Script
+
 # Fishes
 ## Design
 <img width="90%" height="90%" src="https://github.com/user-attachments/assets/00d039b5-c077-4f0c-a870-a9695f9570ae">
