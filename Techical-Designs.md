@@ -1,18 +1,18 @@
 # Third Person Camera
 
-[For More Infomation](https://github.com/Rutger1111/Linx-Examen/wiki/Z_Third-Person-Camera-System)
+[Technical Design Doc For Third-Person-Camera-System](https://github.com/Rutger1111/Linx-Examen/wiki/Z_Third-Person-Camera-System)
 
 # Player Spawning
 
-[For More Infomation](https://github.com/Rutger1111/Linx-Examen/wiki/Z_Player-Spawning)
+[Technical Design Doc For Player Spawning](https://github.com/Rutger1111/Linx-Examen/wiki/Z_Player-Spawning)
 
 # PickUp System
 
-[For More Infomation](https://github.com/Rutger1111/Linx-Examen/wiki/Z_PickUp-System)
+[Technical Design Doc For PickUp System](https://github.com/Rutger1111/Linx-Examen/wiki/Z_PickUp-System)
 
 # Multiplayer
 
-[For More Infomation](https://github.com/Rutger1111/Linx-Examen/wiki/Z_Multiplayer-System)
+[Technical Design Doc For Multiplayer System](https://github.com/Rutger1111/Linx-Examen/wiki/Z_Multiplayer-System)
 
 ## Design
 
@@ -62,6 +62,22 @@ Sends a regular heartbeat to keep the host’s lobby alive. This runs only for t
 #### StartGame()
 - If the local player is the host/server, the scene is transitioned to the gameplay scene using Netcode's scene management.
 
+
+# Dialogue System
+
+[Technical Design Doc For Dialogue System](https://github.com/Rutger1111/Linx-Examen/wiki/Z_Dialogue-System)
+
+# Fish Spawner
+
+[Technical Design Doc For Fish Spawner](https://github.com/Rutger1111/Linx-Examen/wiki/Z_Fish-Spawning-Manager)
+
+# MiniGame Menu
+
+[Technical Design Doc For MiniGame Menu](https://github.com/Rutger1111/Linx-Examen/wiki/Z_MiniGame-Menu)
+
+# Camera Follow
+
+[Technical Design Doc For Camera Follow](https://github.com/Rutger1111/Linx-Examen/wiki/Z_Camera-Follow-2D)
 
 # Fishes
 ## Design
