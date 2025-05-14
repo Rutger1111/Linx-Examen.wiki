@@ -1,3 +1,15 @@
+# Third Person Camera
+
+[For More Infomation](https://github.com/Rutger1111/Linx-Examen/wiki/Z_Third-Person-Camera-System)
+
+# Player Spawning
+
+[For More Infomation](https://github.com/Rutger1111/Linx-Examen/wiki/Z_Player-Spawning)
+
+# PickUp System
+
+[For More Infomation](https://github.com/Rutger1111/Linx-Examen/wiki/Z_PickUp-System)
+
 # Multiplayer
 
 [For More Infomation](https://github.com/Rutger1111/Linx-Examen/wiki/Z_Multiplayer-System)
