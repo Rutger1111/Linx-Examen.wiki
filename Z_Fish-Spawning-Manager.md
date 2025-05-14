@@ -1,4 +1,4 @@
-## Spawning Manager explanation
+## Fish Spawning Manager BreakDown
 
 The Spawning Manager is responsible for spawning enemies (fish) within a 2D vector space. It manages the number of fish that can be spawned per spawn position and ensures they remain within a designated area
 
