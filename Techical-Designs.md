@@ -51,20 +51,6 @@ Sends a regular heartbeat to keep the host’s lobby alive. This runs only for t
 - If the local player is the host/server, the scene is transitioned to the gameplay scene using Netcode's scene management.
 
 
-
-# PlayerSpawning
-
-## Design
-
-
-## Research
-
-
-## Why this way
-
-
-### PlayerSpawning Script
-
 # Fishes
 ## Design
 <img width="90%" height="90%" src="https://github.com/user-attachments/assets/00d039b5-c077-4f0c-a870-a9695f9570ae">
