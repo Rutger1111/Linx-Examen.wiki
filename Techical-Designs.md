@@ -2,7 +2,7 @@
 
 ## Design
 
-
+<img width="90%" height="90%" src="https://github.com/user-attachments/assets/f48e2688-7863-46c5-aaf3-f66dae7bc71f">
 
 ## Research
 
@@ -14,10 +14,40 @@ We chose this approach to make use of Unity’s free multiplayer services. Addit
 
 ### Multiplayer Script
 
-- Players should be able to host a game.
-- Players should be able to join an existing game.
-- Players should be able to view a list of available lobbies to join.
-- Players should be able to start the game independently.
+#### Start()
+Initializes Unity services and performs anonymous authentication when the game starts.
+
+#### HandleLobbyHeartBeat()
+Sends a regular heartbeat to keep the host’s lobby alive. This runs only for the host player and pings the server every 15 seconds.
+
+#### CreateLobby()
+- Creates a relay allocation for hosting a game.
+- Generates a join code for other players to connect.
+- Uses that join code to create a lobby via the Lobby Service.
+- Starts the host using NetworkManager.
+- Updates the UI to transition from lobby setup to game.
+
+#### ListLobbies()
+- Queries available lobbies from Unity’s Lobby Service.
+- Displays each lobby as a clickable button in the UI.
+
+#### joinlobby()
+- Joins a lobby using the selected lobby’s ID.
+- Retrieves the relay join code from the lobby data.
+- Connects to the relay server and starts the client.
+- Transitions the UI from lobby selection to the in-game lobby screen.
+
+#### PlayersJoined()
+- Refreshes the player list UI.
+- Shows a list of all currently connected players by their client ID.
+
+#### Event Callbacks
+- OnEnable() and OnDisable() register and deregister player connection callbacks.
+- HandleClientConnected() and HandleClientDisconnected() update the player list UI when clients connect or disconnect.
+
+#### StartGame()
+- If the local player is the host/server, the scene is transitioned to the gameplay scene using Netcode's scene management.
+
 
 
 # PlayerSpawning
