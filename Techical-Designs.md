@@ -1,5 +1,7 @@
 # Multiplayer
 
+[For More Infomation](https://github.com/Rutger1111/Linx-Examen/wiki/Z_Multiplayer-System)
+
 ## Design
 
 <img width="90%" height="90%" src="https://github.com/user-attachments/assets/f48e2688-7863-46c5-aaf3-f66dae7bc71f">
