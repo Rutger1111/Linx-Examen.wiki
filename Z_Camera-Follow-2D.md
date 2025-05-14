@@ -5,3 +5,18 @@
 ## What does it do
 
 ## Code Breakdown
+
+### Start()
+
+
+### Synced Camera Position()
+
+
+### Update()
+
+
+### Follow()
+
+
+
+### Center Camera
