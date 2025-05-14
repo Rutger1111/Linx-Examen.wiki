@@ -5,3 +5,5 @@
 ## What does it do
 
 ## Code Breakdown
+
+### MiniGames()
