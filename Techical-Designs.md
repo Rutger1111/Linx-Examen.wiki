@@ -14,55 +14,6 @@
 
 [Technical Design Doc For Multiplayer System](https://github.com/Rutger1111/Linx-Examen/wiki/Z_Multiplayer-System)
 
-## Design
-
-<img width="90%" height="90%" src="https://github.com/user-attachments/assets/f48e2688-7863-46c5-aaf3-f66dae7bc71f">
-
-## Research
-
-We researched several multiplayer solutions, like Photon Multiplayer, FishNet, Mirror, and Netcode for GameObjects combined with Unity Multiplayer Services. After creating basic prototypes with each option, we decided to use Netcode for GameObjects. Based on our testing, it runs smoothly and is compatible with most Wi-Fi networks, making it the most reliable solution for our needs.
-
-## Why this way
-
-We chose this approach to make use of Unity’s free multiplayer services. Additionally, we looked for a solution that would work with our school’s Wi-Fi, allowing us to run the game without using mobile data. This way, others can play the game anytime without connectivity issues.
-
-### Multiplayer Script
-
-#### Start()
-Initializes Unity services and performs anonymous authentication when the game starts.
-
-#### HandleLobbyHeartBeat()
-Sends a regular heartbeat to keep the host’s lobby alive. This runs only for the host player and pings the server every 15 seconds.
-
-#### CreateLobby()
-- Creates a relay allocation for hosting a game.
-- Generates a join code for other players to connect.
-- Uses that join code to create a lobby via the Lobby Service.
-- Starts the host using NetworkManager.
-- Updates the UI to transition from lobby setup to game.
-
-#### ListLobbies()
-- Queries available lobbies from Unity’s Lobby Service.
-- Displays each lobby as a clickable button in the UI.
-
-#### joinlobby()
-- Joins a lobby using the selected lobby’s ID.
-- Retrieves the relay join code from the lobby data.
-- Connects to the relay server and starts the client.
-- Transitions the UI from lobby selection to the in-game lobby screen.
-
-#### PlayersJoined()
-- Refreshes the player list UI.
-- Shows a list of all currently connected players by their client ID.
-
-#### Event Callbacks
-- OnEnable() and OnDisable() register and deregister player connection callbacks.
-- HandleClientConnected() and HandleClientDisconnected() update the player list UI when clients connect or disconnect.
-
-#### StartGame()
-- If the local player is the host/server, the scene is transitioned to the gameplay scene using Netcode's scene management.
-
-
 # Dialogue System
 
 [Technical Design Doc For Dialogue System](https://github.com/Rutger1111/Linx-Examen/wiki/Z_Dialogue-System)
