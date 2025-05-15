@@ -37,3 +37,8 @@ The settings for the chances for each state and the required distance for allure
 ![behaviour](https://github.com/user-attachments/assets/29ded0c6-e3a4-45b1-989e-613c2feef41e) <br>
 
 ## code explanation
+The fish system exists out of 11 scripts, out off which are commands, fishes, fish baseclass and enum for states.
+
+### Fish base class
+
+
