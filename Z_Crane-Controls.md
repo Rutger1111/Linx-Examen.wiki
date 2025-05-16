@@ -1,6 +1,32 @@
 <h1> 🕹️Crane Controls </h1>
 
+<h3> we dont use all the methods that have been made, because people didn't like the complicated and realistic controls.
+
 <h2> 📑Methods </h2>
+
+<h3> 🦀Grab() </h3>
+
+<table>
+
+<td width="33%" align="left">
+
+- **grab():** This method makes the crane arm go down while holding down left mouse button after releasing left mouse button the crane arm goes back up.
+
+</td>
+
+<td width="33%" align="left">
+
+<img align="right" width="100%" height="100%" src="https://github.com/user-attachments/assets/5ee2d692-6cf4-4e6b-ba19-89af830c917e">
+
+</td>
+
+<td width="33%" align="left">
+
+<img align="right" width="100%" height="100%" src="https://github.com/user-attachments/assets/fb9e3671-1fbb-4bc8-b669-14e725a0328a">
+
+</td>
+</table>
+
 
 <h3> 🚗Driving </h3>
 
