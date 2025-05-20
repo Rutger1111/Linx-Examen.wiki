@@ -1,34 +1,70 @@
-# Third Person Camera
-
-[Technical Design Doc For Third-Person-Camera-System](https://github.com/Rutger1111/Linx-Examen/wiki/Z_Third-Person-Camera-System)
-
-# Player Spawning
-
-[Technical Design Doc For Player Spawning](https://github.com/Rutger1111/Linx-Examen/wiki/Z_Player-Spawning)
-
-# PickUp System
-
-[Technical Design Doc For PickUp System](https://github.com/Rutger1111/Linx-Examen/wiki/Z_PickUp-System)
-
 # Multiplayer
 
-[Technical Design Doc For Multiplayer System](https://github.com/Rutger1111/Linx-Examen/wiki/Z_Multiplayer-System)
+## Design
 
-# Dialogue System
+<img width="90%" height="90%" src="https://github.com/user-attachments/assets/f48e2688-7863-46c5-aaf3-f66dae7bc71f">
 
-[Technical Design Doc For Dialogue System](https://github.com/Rutger1111/Linx-Examen/wiki/Z_Dialogue-System)
+## Research
 
-# Fish Spawner
+We researched several multiplayer solutions, like Photon Multiplayer, FishNet, Mirror, and Netcode for GameObjects combined with Unity Multiplayer Services. After creating basic prototypes with each option, we decided to use Netcode for GameObjects. Based on our testing, it runs smoothly and is compatible with most Wi-Fi networks, making it the most reliable solution for our needs.
 
-[Technical Design Doc For Fish Spawner](https://github.com/Rutger1111/Linx-Examen/wiki/Z_Fish-Spawning-Manager)
+## Why this way
 
-# MiniGame Menu
+We chose this approach to make use of Unity’s free multiplayer services. Additionally, we looked for a solution that would work with our school’s Wi-Fi, allowing us to run the game without using mobile data. This way, others can play the game anytime without connectivity issues.
 
-[Technical Design Doc For MiniGame Menu](https://github.com/Rutger1111/Linx-Examen/wiki/Z_MiniGame-Menu)
+## External tools
 
-# Camera Follow
+For the multiplayer functionality, we use Unity Multiplayer Cloud Services, which include:
 
-[Technical Design Doc For Camera Follow](https://github.com/Rutger1111/Linx-Examen/wiki/Z_Camera-Follow-2D)
+* NetCode For GameObjects
+* Unity Lobby
+* Unity Relay
+
+## Start()
+Initializes Unity Services + Anonymous Auth
+
+## HandleLobbyHeartBeat()
+Keeps lobby alive every 15 seconds (host-only)
+
+## CreateLobby()
+
+* Create Relay allocation
+
+* Generate join code
+
+* Create lobby via LobbyService
+
+* Start Host
+
+* Update UI
+
+## ListLobbies()
+
+* Query LobbyService
+
+* Display lobbies as buttons
+
+## JoinLobby()
+
+* Use lobby ID to retrieve join code
+
+* Join via Relay
+
+* Start Client
+
+* Transition UI
+
+## PlayersJoined()
+
+* Refresh lobby UI player list
+
+* Uses connected client IDs
+
+## StartGame()
+
+* Host transitions all players to gameplay scene
+
+* Uses Netcode's scene management
 
 # Fishes
 ## Design
