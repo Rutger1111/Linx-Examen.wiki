@@ -172,3 +172,49 @@ public class FPredator : Fish
     }
 }
 ```
+
+And the system is allso made to be able to add commands eassily as the bite command:
+
+```public class Bite : ICommand
+{
+    private Fish _thisFish;
+
+    // This method is called to initiate the bite behavior for a given fish.
+    public override void Invoke(Fish fish)
+    {
+        _thisFish = fish;
+        MoveToBait(fish.speed, fish.bait);
+    }
+
+    // Moves the fish towards the bait at a specified speed and handles orientation and interaction with the bait.
+    private void MoveToBait(float speed, GameObject bait)
+    {
+        // Get the position of the bait.
+        Vector3 position = bait.transform.position;
+
+        // Move the fish towards the bait using linear interpolation based on speed and time.
+        transform.position = Vector3.MoveTowards(transform.position, position, speed * Time.deltaTime);
+
+        // Calculate the direction vector and the angle between the fish and the bait.
+        Vector3 diff = position - transform.position;
+        float angle = Mathf.Atan2(diff.y, diff.x);
+        angle *= Mathf.Rad2Deg;
+
+        // Flip the sprite vertically based on the angle (left or right facing).
+        if (angle >= -90 && angle <= 90) {
+            GetComponent<SpriteRenderer>().flipY = false;
+        }
+        else {
+            GetComponent<SpriteRenderer>().flipY = true;
+        }
+
+        // Rotate the fish to face the bait.
+        transform.rotation = Quaternion.Euler(0, 0, angle);
+
+        // If the fish is close enough to the bait, trigger the bait's catch behavior.
+        if (Vector3.Distance(transform.position, position) < 0.1f) {
+            bait.GetComponent<Catch>().Invoke(_thisFish);
+        }
+    }
+}
+```
