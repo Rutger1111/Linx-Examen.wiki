@@ -176,7 +176,8 @@ public class FPredator : Fish
 
 And the system is allso made to be able to add commands eassily as the bite command:
 
-```public class Bite : ICommand
+```
+public class Bite : ICommand
 {
     private Fish _thisFish;
 
@@ -218,4 +219,3 @@ And the system is allso made to be able to add commands eassily as the bite comm
         }
     }
 }
-```
