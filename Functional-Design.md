@@ -1,17 +1,17 @@
-<h1> 🎮 Cookie construction – Functional Design Document </h1>
+<h1> 🎮 Candycrane – Functional Design Document </h1>
 <h2> 📝 Game Overview</h2>
 
 <img align="right" width="27%" height="27%" src="https://github.com/user-attachments/assets/4fb76dbf-1327-4393-be7e-7dc0bcb3518b">
 
-**Title:** Cookie construction <br>
+**Title:** Candycrane <br>
 **Genre:** Cooperative Puzzle / Physics Simulation <br>
 **Players:** 2 (local or online multiplayer) <br>
 **Platform:** PC <br>
 **Objective:** Work together to construct a gingerbread house using cranes. 
 <h2> 🕹️ Core Gameplay Loop</h2>
 
-1. Each player controls their crane to pick up and place building blocks.
-1. Two players must be on the same object.
+1. Each player controls their crane to pick up and place building blocks together.
+1. Two players must grab the same object on different points.
 1. Players must communicate to avoid collisions or unstable placements.
 1. If the house is completed successfully, the level is won.
 1. Timer to see how fast you build the house.
@@ -26,12 +26,13 @@ Each player controls a crane with these features:
 
 - **Movement:**
 
-    - WA for driving forward and backwards
-    - AD for rotating left and right
+    - W/A for driving forward and backwards
+    - A/D for rotating left and right
 
 - **Crane Arm Control:**
 
     - Lower the arm with left mouse button
+    - release the mouse button to lift the arm back up
 
 <img align="right" width="18%" height="18%" src="https://github.com/user-attachments/assets/3bb2a0bf-a747-4ed0-bb8d-c55fc88000ff">
 
@@ -55,7 +56,6 @@ Each player controls a crane with these features:
 
 - Transparent overlay shows the correct final structure.
 - Blocks must be placed close enough (within a tolerance) to the outlined position.
-- Feedback: Glow or sound when a block is placed correctly or wrong
 
 <h2> ⚙️ Game Mechanics</h2>
 
@@ -63,7 +63,6 @@ Each player controls a crane with these features:
 
 - Unity Physics Engine (e.g., Rigidbody, Colliders)
 - All blocks respond to gravity and collisions
-- Collision detection between crane and blocks
 
 <h3> ⏱️ Timer </h3>
 
@@ -74,8 +73,8 @@ Each player controls a crane with these features:
 - made of cookies
 - UI text is frosting
 - crunch sounds if clicked
-- Blueprint overlay (toggle on/off)
-- Crane controls hint (on screen)
+- Blueprint overlay
+- Crane controls
 - Restart / Quit / play buttons
 
 <h2> 🎨 Art & Sound (work in progress)</h2>
@@ -83,7 +82,6 @@ Each player controls a crane with these features:
 - Gingerbread-themed blocks (candy canes, icing, chocolate roofs)
 - Stylized cranes (gingerbread + candy themed)
 - Jolly, festive background music
-- Comical crash and success sounds
 
 
 <h1 align="center">old game</h1>
