@@ -1,6 +1,7 @@
-## Spawning Manager explanation
+## Z_Fish System Explanation
 
-gif here off gameplay
+![ezgif com-crop(1)](https://github.com/user-attachments/assets/4a026ab5-6f43-4617-8145-5b279bcf6863)
+
 
 ## inspector explanation
 
