@@ -37,8 +37,134 @@ The settings for the chances for each state and the required distance for allure
 ![behaviour](https://github.com/user-attachments/assets/29ded0c6-e3a4-45b1-989e-613c2feef41e) <br>
 
 ## code explanation
-The fish system exists out of 11 scripts, out off which are commands, fishes, fish baseclass and enum for states.
+The fish system exists out of 11 scripts, some are commands, fishes, fish baseclass and enum for states.
 
 ### Fish base class
+the fish base class is a abstract class which contains the basics for a fish
+
+` 
+        /// Called when the fish is initialized. Finds the bait and sets the initial state.
+
+        protected void Start()
+        {
+            bait = GameObject.Find("Hook");
+            state = EStates.Roaming;
+        }
 
 
+        /// Called every frame. Handles the timer countdown and invokes behavior based on current state.
+
+        protected void Update()
+        {
+            // Countdown timer and check for state transition when time is up
+            if (_timer - Time.deltaTime <= 0){
+                _timer = 1;
+                CheckState();
+            }
+            else{
+                _timer -= Time.deltaTime;
+            }
+
+            // Invoke the command associated with the current state
+            switch(state){
+                case (EStates.Roaming):
+                    roamingCommand.Invoke(this);
+                    break;
+                case (EStates.Allured):
+                    alluredCommand.Invoke(this);
+                    break;
+                case (EStates.Hunting):
+                    huntingCommand.Invoke(this);
+                    break;
+                case (EStates.Caught):
+                    caught.Invoke(this);
+                    break;
+                case (EStates.Biting):
+                    biteCommand.Invoke(this);
+                    break;
+            }            
+        }
+
+
+        /// Determines if the fish should transition to a different state based on current conditions and random chance.
+
+        public virtual void CheckState()
+        {
+            // If bait is close and fish is roaming, possibly become allured
+            if (Vector3.Distance(transform.position, bait.transform.position) < alluredDistance && state == EStates.Roaming){
+                bool rolled = P_Roll(alluredChance);
+                state = rolled == true ? EStates.Allured : EStates.Roaming;
+                
+                if (state == EStates.Allured){
+                    return;
+                }
+            }
+
+            // If already allured, possibly go back to roaming, or start biting
+            if(state == EStates.Allured){
+                state = P_Roll(roamingChance) == true ? EStates.Roaming : EStates.Allured;
+                if (state == EStates.Allured){
+                    state = P_Roll(biteChance) == true ? EStates.Biting : EStates.Allured;
+                }
+                return;
+            }
+
+            // If biting, possibly go back to roaming
+            if(state == EStates.Biting){
+                state = P_Roll(roamingChance) == true ? EStates.Roaming : EStates.Biting;
+            }
+        }
+
+
+        /// Performs a percentage roll (0-100) to determine chance-based outcomes.
+        /// Returns true if roll is within the given percentage.
+
+        protected bool P_Roll(int percentageChance){
+            return Random.Range(0, 100) <= percentageChance;
+        }
+`
+
+it's made so that you can easily make another type of fish, like i did with the predator fish which can kill you:
+
+`
+public class FPredator : Fish
+    {
+        /// Called when the object is initialized.
+        /// Uses new to override and call the base Fish.Start().
+        new void Start()
+        {
+            base.Start();
+        }
+
+        /// Called once per frame.
+        /// Uses `new` to override and call the base Fish.Update().
+
+        new void Update()
+        {
+            base.Update(); 
+        }
+
+        /// <summary>
+        /// Custom state logic for predator fish.
+        /// If close enough to bait while roaming, has a chance to enter Hunting state.
+        /// While hunting, has a chance to continue hunting or return to roaming.
+
+        public override void CheckState()
+        {
+            // If bait is nearby and fish is roaming, maybe start hunting
+            if (Vector3.Distance(transform.position, bait.transform.position) < alluredDistance && state == EStates.Roaming)
+            {
+                state = P_Roll(25) == true ? EStates.Hunting : EStates.Roaming;
+                if (state == EStates.Hunting)
+                {
+                    return;
+                }
+            }
+
+            // If already hunting, possibly keep hunting or return to roaming
+            if (state == EStates.Hunting)
+            {
+                state = P_Roll(75) == true ? EStates.Hunting : EStates.Roaming;
+            }
+        }
+    }`
