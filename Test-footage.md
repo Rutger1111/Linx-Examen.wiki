@@ -80,10 +80,10 @@
 <br>
 <br>
 <br>
-<br>
-<br>
 
 <div align="left">
+
+<h3> Kaj </h3>
 
 - vind niet de controls perse ingewikkeld.
 - de linker muisknop & rechtermuisknop gebruiken voor omhoog & omlaag is lekker intuative.
@@ -93,6 +93,9 @@
 - art style is leuk maar 3D ziet er "oke" uit. Er kan meer texture en shaders in.
 - was nodig om samen te werken en daar komt veel van de enjoyment vandaan.
 - zou het spel spelen als ik niks te doen heb.
+
+<h3> Kira </h3>
+
 - game was een beetje glitchy.
 - leuke game met orginele gamplay.
 - controls ergens neerzetten
