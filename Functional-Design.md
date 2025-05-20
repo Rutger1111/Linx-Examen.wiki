@@ -7,14 +7,14 @@
 **Genre:** Cooperative Puzzle / Physics Simulation <br>
 **Players:** 2 (local or online multiplayer) <br>
 **Platform:** PC <br>
-**Objective:** Work together to construct a gingerbread house using cranes. Be careful—physics apply, and even the smallest bump can ruin the entire structure!
-
+**Objective:** Work together to construct a gingerbread house using cranes. 
 <h2> 🕹️ Core Gameplay Loop</h2>
 
 1. Each player controls their crane to pick up and place building blocks.
+1. Two players must be on the same object.
 1. Players must communicate to avoid collisions or unstable placements.
 1. If the house is completed successfully, the level is won.
-1. If key pieces fall or the structure collapses, players must retry.
+1. Timer to see how fast you build the house.
 
 <h2> 🧱 Game Elements</h2>
 
@@ -26,23 +26,22 @@ Each player controls a crane with these features:
 
 - **Movement:**
 
-    - WASD for driving
-    - when turning only the wheels turn, you can only drive forward and backwards. It works the same as real caterpillar tracks.
+    - WA for driving forward and backwards
+    - AD for rotating left and right
 
 - **Crane Arm Control:**
 
-    - Rotate Arm: Left/Right Arrows
-    - Raise/Lower Arm: Up/Down Arrows
+    - Lower the arm with left mouse button
 
 <img align="right" width="18%" height="18%" src="https://github.com/user-attachments/assets/3bb2a0bf-a747-4ed0-bb8d-c55fc88000ff">
 
 <h3> 🏗️ Building Blocks</h3>
 
-- Types: Walls, Roofs, Chimneys, Windows, Doors
+- Types: Walls and Roofs
 - All pieces are physics-enabled (rigid bodies)
 - Shapes and sizes vary (adding difficulty)
 - blueprint outline helps guide correct placement
-- Snapping system snaps the building blocks to other building blocks that are already standing and to the ground
+- Snapping system snaps the building blocks to the blueprint building blocks that are already standing and to the ground
 
 <h3> 🧲 Crane Magnet</h3> 
 
@@ -64,14 +63,12 @@ Each player controls a crane with these features:
 
 - Unity Physics Engine (e.g., Rigidbody, Colliders)
 - All blocks respond to gravity and collisions
-- Bumps or misalignments can cause collapses
 - Collision detection between crane and blocks
 
-<h3> 🔄 Retry / Reset</h3>
+<h3> ⏱️ Timer </h3>
 
-- 3 lives everytime something falls you lose 1 live
-- 3 chances and everytime something falls the humans get slightly more awake. (als er genoeg tijd is)
-
+- Increasing timer
+- See at the end how fast you build the house
 <h2> 📊 UI / HUD</h2>
 
 - made of cookies
