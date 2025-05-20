@@ -126,45 +126,49 @@ the fish base class is a abstract class which contains the basics for a fish
 
 it's made so that you can easily make another type of fish, like i did with the predator fish which can kill you:
 
-`
+```csharp
 public class FPredator : Fish
+{
+    /// <summary>
+    /// Called when the object is initialized.
+    /// Uses new to override and call the base Fish.Start().
+    /// </summary>
+    new void Start()
     {
-        /// Called when the object is initialized.
-        /// Uses new to override and call the base Fish.Start().
-        new void Start()
+        base.Start();
+    }
+
+    /// <summary>
+    /// Called once per frame.
+    /// Uses `new` to override and call the base Fish.Update().
+    /// </summary>
+    new void Update()
+    {
+        base.Update(); 
+    }
+
+    /// <summary>
+    /// Custom state logic for predator fish.
+    /// If close enough to bait while roaming, has a chance to enter Hunting state.
+    /// While hunting, has a chance to continue hunting or return to roaming.
+    /// </summary>
+    public override void CheckState()
+    {
+        // If bait is nearby and fish is roaming, maybe start hunting
+        if (Vector3.Distance(transform.position, bait.transform.position) < alluredDistance && state == EStates.Roaming)
         {
-            base.Start();
-        }
-
-        /// Called once per frame.
-        /// Uses `new` to override and call the base Fish.Update().
-
-        new void Update()
-        {
-            base.Update(); 
-        }
-
-        /// <summary>
-        /// Custom state logic for predator fish.
-        /// If close enough to bait while roaming, has a chance to enter Hunting state.
-        /// While hunting, has a chance to continue hunting or return to roaming.
-
-        public override void CheckState()
-        {
-            // If bait is nearby and fish is roaming, maybe start hunting
-            if (Vector3.Distance(transform.position, bait.transform.position) < alluredDistance && state == EStates.Roaming)
-            {
-                state = P_Roll(25) == true ? EStates.Hunting : EStates.Roaming;
-                if (state == EStates.Hunting)
-                {
-                    return;
-                }
-            }
-
-            // If already hunting, possibly keep hunting or return to roaming
+            state = P_Roll(25) == true ? EStates.Hunting : EStates.Roaming;
             if (state == EStates.Hunting)
             {
-                state = P_Roll(75) == true ? EStates.Hunting : EStates.Roaming;
+                return;
             }
         }
-    }`
+
+        // If already hunting, possibly keep hunting or return to roaming
+        if (state == EStates.Hunting)
+        {
+            state = P_Roll(75) == true ? EStates.Hunting : EStates.Roaming;
+        }
+    }
+}
+```
