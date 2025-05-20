@@ -10,26 +10,6 @@
 
 ![ezgif com-video-to-gif-converter (2)](https://github.com/user-attachments/assets/8ab61a9a-59ae-4f1e-9daf-9ec481d16a8c)
 
-## Design
-
-<img width="90%" height="90%" src="https://github.com/user-attachments/assets/f48e2688-7863-46c5-aaf3-f66dae7bc71f">
-
-## Research
-
-We researched several multiplayer solutions, like Photon Multiplayer, FishNet, Mirror, and Netcode for GameObjects combined with Unity Multiplayer Services. After creating basic prototypes with each option, we decided to use Netcode for GameObjects. Based on our testing, it runs smoothly and is compatible with most Wi-Fi networks, making it the most reliable solution for our needs.
-
-## Why this way
-
-We chose this approach to make use of Unity’s free multiplayer services. Additionally, we looked for a solution that would work with our school’s Wi-Fi, allowing us to run the game without using mobile data. This way, others can play the game anytime without connectivity issues.
-
-## External tools
-
-For the multiplayer functionality, we use Unity Multiplayer Cloud Services, which include:
-
-* NetCode For GameObjects
-* Unity Lobby
-* Unity Relay
-
 ## Inspector Overview
 
 ### Scenes
