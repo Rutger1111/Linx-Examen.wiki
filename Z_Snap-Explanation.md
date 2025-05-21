@@ -1,5 +1,7 @@
 # Snap
+## Inspector
 
+## Script
 The script is made with inheriting the ICommand interface in order to make it easy to call from other scripts
 ```csharp
 // Unity/Netcode + Custom Snap System for building placement
