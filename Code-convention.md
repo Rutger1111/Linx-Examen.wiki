@@ -1,32 +1,37 @@
-### **Line length**
-Code lines are not allowed to exceed **120 characters** so that code wil always be readable on most screen sizes. 
+# 🧠 Code Conventions
 
------
+These code conventions ensure clean, consistent, and maintainable code across all team members using **JetBrains Rider** in Unity projects.
+
+---
+
+### **Line Length**
+Code lines must not exceed **120 characters** to maintain readability across different screen sizes.
+
+---
 
 ### **File Names**
+All **file** and **folder** names use **UpperCamelCase**.
 
-Every **file** and **folder** name is written in UpperCamelCase.
-
------
+---
 
 ### **Bracket Placement**
+Braces are placed on a **new line**.
 
-**Brackets** are placed on a new line and **not** on the same line.
-
-```cs
+```csharp
 public class ExampleScript
 {
 
 }
 ```
 
-------
+---
 
 ### **Namespaces**
+- Namespace names use **UpperCamelCase**.
+- Must match the folder structure.
+- Each class must be inside a namespace.
 
-The namespace name is written in UpperCamelCase and is based on the folder name the script is placed in.
-Every class needs to be inside of a namespace.
-```cs
+```csharp
 namespace ExampleNamespace
 {
     public class ExampleScript : MonoBehaviour
@@ -35,23 +40,25 @@ namespace ExampleNamespace
     }
 }
 ```
-When importing namespaces from the project that are self defined seperate them from integrated namespaces with whitespace.
-```cs
+
+- Separate system and custom namespaces with a blank line:
+
+```csharp
 using System.Collections;
 using UnityEngine;
 
-using ProefExamen.Framework.Utils;
-using ProefExamen.Framework.Gameplay.LaneSystem
+using Project.Framework.Utils;
+using Project.Gameplay.LaneSystem;
 ```
 
-------
+---
 
 ### **Classes**
+- Class names use **UpperCamelCase**.
+- Every class must include a `<summary>`.
+- Use `[RequireComponent]` when calling `GetComponent<>()` on `this`.
 
-The Class name is written in UpperCamelCase and also require a summary.
-
-If the function GetComponent is used to get a component from this gameObject you use RequireComponent above the class.
-```cs
+```csharp
 /// <summary>
 /// Class description.
 /// </summary>
@@ -65,236 +72,135 @@ public class ExampleScript : MonoBehaviour
 }
 ```
 
-------
+---
 
 ### **Functions**
+- Use **UpperCamelCase**.
+- Every function must have a `<summary>`, including parameters and return values.
 
-The Function name is written in UpperCamelCase.
-Every function, public or private, needs to have a summary including the parameters and returns.
-```cs
+```csharp
 /// <summary>
 /// Function description.
 /// </summary>
-/// <param name="parameter">Parameter value to pass.</param>
-/// <returns>What the function return.</returns>
-public string ExampleFunction(string parameter) 
+/// <param name="parameter">Parameter value.</param>
+/// <returns>Return value.</returns>
+public string ExampleFunction(string parameter)
 {
-    string newString = $"test {paramter}";
-    return newString;    
+    return $"Test {parameter}";
 }
 ```
 
-When there is only 1 line inside of an function you can use a lambda expresion.
-```cs
+- Use expression-bodied members for one-liners:
+
+```csharp
 public void ExampleFunction() => SecondExampleFunction();
 ```
 
-------
+---
 
 ### **Variables**
 
-**Serialized variables** are made using the `SerializeField` attribute on a variable, when declaring a variable as `SerializeField` it is always put on same line as the targeted value.
-```cs
-[SerializeField] private int _exampleAmount = 10;
-```
+#### Naming Rules
 
-As a general rule of thumb almost all variables are private and when access is needed use a `SerializeField` or a Getter & Setter.
+| Type          | Format                  | Example                        |
+|---------------|--------------------------|--------------------------------|
+| Private       | `_lowerCamelCase`        | `_myVariable`                  |
+| Serialized    | `[SerializeField]` + private | `[SerializeField] private int _count = 10;` |
+| Public        | `lowerCamelCase`         | `public Object myVariable;`    |
+| Readonly      | `lowerCamelCase`         | `public readonly int myValue;` |
+| Constant      | `UPPER_SNAKE_CASE`       | `public const int MAX_COUNT = 100;` |
+| Internal      | `i_lowerCamelCase`       | `internal int i_index;`        |
+| Protected     | `p_lowerCamelCase`       | `protected float p_speed;`     |
+| Temporary     | `lowerCamelCase`         | `int tempValue = 1;`           |
+| Temporary Const | `UPPER_SNAKE_CASE`     | `const int TEMP_VALUE = 10;`   |
 
-**Private variable** names always start with an '_' (Even when serialized) after which it is written in lowerCamelCase.
-```cs
-private Object _variableExample;
-
-[SerializeField] 
-private Object _secondVariableExample;
-```
-
-**Public variable** names are written in lowerCamelCase.
-```cs
-public Object variableExample;
-```
-
-**Readonly variable** names are written the same as public variables so in lowerCamelCase.
-```cs
-public readonly Object variableExample;
-```
-
-**Constant variable** names are written in FULL_CAPITALS.
-```cs
-public const int EXAMPLE_CONSTANT_VALUE;
-```
-
-**Internal variable** names always start with 'i_' after which it is written in lowerCamelCase. And are never serializable in the inspector.
-```cs
-internal int i_variableExample;
-```
-
-**Protected variable** names always start with 'p_' after which it is written in lowerCamelCase. And are never serializable in the inspector. 
-```cs
-protected int p_variableExample;
-```
-
-**Temporary variables** inside of an function always need to be written out and are written in lowerCamelCase.
-```cs
-private void ExampleFunction()
-{
-    float temporaryFloat = 1f;
-    int temporaryInt = 1; 
-}
-```
-
-**Temporary constants** inside of an function always need to be written out and are written in FULL_CAPITALS.
-```cs
-private void ExampleFunction()
-{
-    const float TEMPORARY_FLOAT = 1f;
-    const int TEMPORARY_INT = 1; 
-}
-```
-
-**Lists** are written the same as public or private variables. The new() keyword is only used if the datatype is declared in the same line.
-```cs
+#### Lists
+```csharp
 private List<GameObject> _exampleList = new();
 ```
 
-**Property** names are written in UpperCamelCase. And always need to have a summary.
-```cs
+#### Properties
+```csharp
 /// <summary>
 /// Property description.
 /// </summary>
-public int ExampleInteger
+public int ExampleInt
 {
-    get => _exampleInterger;
-    set 
-    {
-        if (value < 0)
-            _exampleInterger = 0;
-    }
+    get => _exampleInt;
+    set => _exampleInt = value < 0 ? 0 : value;
 }
 ```
 
-------
+---
 
-### **If statements**
-
-When there is only one line after an `if` statement it needs to be tabbed under the `if` statement and doesn't need brackets and same with the `else`.
-```cs
-if (_exampleBoolean)
-    ExampleFunction();
+### **If Statements**
+```csharp
+if (_flag)
+    DoSomething();
 else
-    SeccondExampleFunction();
+    DoSomethingElse();
 
-if (!_exampleBoolean)
-    ThirdExampleFunction();
-```
-
-If either the `if` or the `else` in the statement contains multiple lines both the `if` and the `else` need brackets.
-```cs
-if (_exampleBoolean)
+if (_flag)
 {
-    ExampleFunction();
+    DoSomething();
 }
 else
 {
-    SeccondExampleFunction();
-    ThirdExampleFunction();
+    DoSomethingElse();
+    LogAction();
 }
 ```
 
-------
+---
 
-### **For loops**
+### **For Loops**
 
-**For** loops are written using the same rules as `if` statements, When there is only 1 line inside of it it can be written without brackets.
+```csharp
+for (int i = 0; i < _items.Count; i++)
+    ProcessItem(_items[i]);
 
-```cs
-for (int i = 0; i < _exampleList.Count; i++)
-    ExampleFunction(_exampleList[i]);
+foreach (var item in _items)
+    ProcessItem(item);
 
-for (int i = 0; i < _exampleList.Count; i++)
+foreach (var item in _items)
 {
-    ExampleFunction(_exampleList[i]);
-    SecondExampleFunction(_exampleList[i]);
+    ProcessItem(item);
+    LogItem(item);
 }
 ```
 
-**For Each** are written using the same rules as `for` loops.
-
-```cs
-foreach(GameObject gameObject in ExampleList)
-    ExampleFunction(gameObject);
-
-foreach(GameObject gameObject in ExampleList)
-{
-    ExampleFunction(gameObject);
-    SecondExampleFunction(gameObject);
-}
-```
-
-------
+---
 
 ### **Events**
 
-The **Action** name is written in UpperCamerCase if it is public and will almost always start with 'On'.
-**Unity Events** are written the same way as a `Action`.
-Both events need to have a summary.
-**Actions** are preferred over **Unity Events**.
-```cs
+```csharp
 /// <summary>
-/// Event description.
+/// Called when something happens.
 /// </summary>
-public Action OnExampleEvent; 
+public Action OnSomethingHappened;
 
 /// <summary>
-/// Event description. Parameter description.
+/// Called when an amount changes.
 /// </summary>
-public UnityEvent<int> OnSecondExampleEvent;
+public UnityEvent<int> OnAmountChanged;
 ```
 
-------
+---
 
-### **Summary**
+### **Summary Comments**
 
-Summaries always start with a capital letter and end with a period and give a short description. If a function has parameters and/or a return they will also need to be included in the summary.
-
-Summaries always need to be added to every class, public variable, public Action, and public properties.
-
-```cs
+```csharp
 /// <summary>
-/// This class is giving an example about summaries.
+/// Summary line.
 /// </summary>
-public class ExampleClass : MonoBehaviour
-{
-    /// <summary>
-    /// This is an example summary for an action.
-    /// </summary>
-    public Action OnExample;
-    
-    /// <summary>
-    /// This is an example summary for an variable.
-    /// </summary>
-    public float ExampleFloat;
-    
-    /// <summary>
-    /// This is an example summary for properties.
-    /// </summary>
-    public int ExampleInt { get; set; }
-    
-    /// <summary>
-    /// This is an example summary for a function.
-    /// </summary>
-    /// <param name="parameter">This is the parameter the function uses.</param>
-    /// <returns>This is what the function returns.</returns>
-    public int ExampleFunction(int parameter) => parameter + 1;
-}
+public class Example { }
 ```
 
-------
+---
 
 ### **Structs**
 
-The struct name is written in UpperCamelCase and everything inside the struct follows the usual code conventions.
-Structs also require a summary.
-```cs
+```csharp
 /// <summary>
 /// Struct description.
 /// </summary>
@@ -305,19 +211,17 @@ public struct ExampleStruct
 }
 ```
 
-------
+---
 
 ### **Enums**
 
-Enums are written in UpperCamelCase.
-Enums also require a summary.
-```cs
+```csharp
 /// <summary>
 /// Enum description.
 /// </summary>
 public enum ExampleEnum
 {
-    FirstConstant,
-    SecondConstant
+    FirstValue,
+    SecondValue
 }
 ```
