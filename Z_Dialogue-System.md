@@ -10,7 +10,9 @@ it writes letter for letter you can give it a speed for how fast every letter is
 ## Code Breakdown
 
 ### Start()
-
+` 
+      
+`
 
 ### Update()
 
