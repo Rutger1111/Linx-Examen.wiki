@@ -20,51 +20,123 @@ For the multiplayer functionality, we use Unity Multiplayer Cloud Services, whic
 * Unity Lobby
 * Unity Relay
 
-## Start()
+## Multiplayer Script
+
+The player should be given two options: Host a Lobby or Join a Game.
+
+**Hosting a Lobby:**
+When a player chooses to host, a lobby is created using Unity Lobby, and a join code is generated. This join code can be shared with another player to 
+allow them to join. The host has two controls:
+
+* Start Game – to begin the game when both players are present.
+
+* Destroy Lobby – to close the lobby manually.
+
+**Joining a Game:**
+
+When a player selects this option, they can enter the host’s join code to connect. Unity Relay is used to handle the actual network connection between the players once the game starts.
+
+**Lobby Management:**
+
+The system checks the number of players in the lobby every second to determine if both players are present (maximum of 2 players per lobby).
+
+A heartbeat is sent periodically to keep the lobby alive. Unity Lobby requires a heartbeat at least once every 10 seconds; otherwise, the lobby will no longer be visible to other players.
+
+### Start()
+
 Initializes Unity Services + Anonymous Auth
 
-## HandleLobbyHeartBeat()
+### HandleLobbyHeartBeat()
+
 Keeps lobby alive every 15 seconds (host-only)
 
-## CreateLobby()
+### CreateLobby()
 
-* Create Relay allocation
+Create Relay allocation
 
-* Generate join code
+Generate join code
 
-* Create lobby via LobbyService
+Create lobby via LobbyService
 
-* Start Host
+Start Host
 
-* Update UI
+Update UI
 
-## ListLobbies()
+### ListLobbies()
 
-* Query LobbyService
+Query LobbyService
 
-* Display lobbies as buttons
+Display lobbies as buttons
 
-## JoinLobby()
+### JoinLobby()
 
-* Use lobby ID to retrieve join code
+Use lobby ID to retrieve join code
 
-* Join via Relay
+Join via Relay
 
-* Start Client
+Start Client
 
-* Transition UI
+Transition UI
 
-## PlayersJoined()
+### PlayersJoined()
 
-* Refresh lobby UI player list
+Refresh lobby UI player list
 
-* Uses connected client IDs
+Uses connected client IDs
 
-## StartGame()
+### StartGame()
 
-* Host transitions all players to gameplay scene
+Host transitions all players to gameplay scene
 
-* Uses Netcode's scene management
+Uses Netcode's scene management
+
+### Start()
+
+Initializes Unity Services + Anonymous Auth
+
+### HandleLobbyHeartBeat()
+
+Keeps lobby alive every 15 seconds (host-only)
+
+### CreateLobby()
+
+Create Relay allocation
+
+Generate join code
+
+Create lobby via LobbyService
+
+Start Host
+
+Update UI
+
+### ListLobbies()
+
+Query LobbyService
+
+Display lobbies as buttons
+
+### JoinLobby()
+
+Use lobby ID to retrieve join code
+
+Join via Relay
+
+Start Client
+
+Transition UI
+
+### PlayersJoined()
+
+Refresh lobby UI player list
+
+Uses connected client IDs
+
+### StartGame()
+
+Host transitions all players to gameplay scene
+
+Uses Netcode's scene management
 
 # Fishes
 ## Design
