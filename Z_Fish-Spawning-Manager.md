@@ -6,7 +6,7 @@ The Spawning Manager is responsible for spawning enemies (fish) within a 2D vect
 
 ## Code Link
 
-[Here](https://github.com/Rutger1111/Linx-Examen/blob/main/Linx/Assets/_project/Scripts/FishSpawner/FishSpawnerManager.cs)
+[Here](https://github.com/Rutger1111/Linx-Examen/blob/main/Linx/Assets/OldGame/Script/FishSpawnerManager.cs)
 
 ## Inspector Breakdown
 
