@@ -7,3 +7,5 @@ Welcome to the Linx-Examen wiki!
 - [Git flow](https://github.com/Rutger1111/Linx-Examen/wiki/Git-flow)
 - [Notulen](https://github.com/Rutger1111/Linx-Examen/wiki/Notulen)
 - [Test footage](https://github.com/Rutger1111/Linx-Examen/wiki/Test-footage)
+- [Function sheet](https://github.com/Rutger1111/Linx-Examen/wiki/Function-sheet)
+
