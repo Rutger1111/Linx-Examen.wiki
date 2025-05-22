@@ -42,101 +42,57 @@ The system checks the number of players in the lobby every second to determine i
 
 A heartbeat is sent periodically to keep the lobby alive. Unity Lobby requires a heartbeat at least once every 10 seconds; otherwise, the lobby will no longer be visible to other players.
 
-### Start()
+**Host leaving**
 
-Initializes Unity Services + Anonymous Auth
-
-### HandleLobbyHeartBeat()
-
-Keeps lobby alive every 15 seconds (host-only)
-
-### CreateLobby()
-
-Create Relay allocation
-
-Generate join code
-
-Create lobby via LobbyService
-
-Start Host
-
-Update UI
-
-### ListLobbies()
-
-Query LobbyService
-
-Display lobbies as buttons
-
-### JoinLobby()
-
-Use lobby ID to retrieve join code
-
-Join via Relay
-
-Start Client
-
-Transition UI
-
-### PlayersJoined()
-
-Refresh lobby UI player list
-
-Uses connected client IDs
-
-### StartGame()
-
-Host transitions all players to gameplay scene
-
-Uses Netcode's scene management
+If the host leaves the lobby, the lobby is destroyed and the client is removed automatically.
 
 ### Start()
 
-Initializes Unity Services + Anonymous Auth
+* Initializes Unity Services + Anonymous Auth
 
 ### HandleLobbyHeartBeat()
 
-Keeps lobby alive every 15 seconds (host-only)
+* Keeps lobby alive every 15 seconds (host-only)
 
 ### CreateLobby()
 
-Create Relay allocation
+* Create Relay allocation
 
-Generate join code
+* Generate join code
 
-Create lobby via LobbyService
+* Create lobby via LobbyService
 
-Start Host
+* Start Host
 
-Update UI
+* Update UI
 
 ### ListLobbies()
 
-Query LobbyService
+* Query LobbyService
 
-Display lobbies as buttons
+* Display lobbies as buttons
 
 ### JoinLobby()
 
-Use lobby ID to retrieve join code
+* Use lobby ID to retrieve join code
 
-Join via Relay
+* Join via Relay
 
-Start Client
+* Start Client
 
-Transition UI
+* Transition UI
 
 ### PlayersJoined()
 
-Refresh lobby UI player list
+* Refresh lobby UI player list
 
-Uses connected client IDs
+* Uses connected client IDs
 
 ### StartGame()
 
-Host transitions all players to gameplay scene
+* Host transitions all players to gameplay scene
 
-Uses Netcode's scene management
+* Uses Netcode's scene management
 
 # Fishes
 ## Design
