@@ -46,6 +46,14 @@ A heartbeat is sent periodically to keep the lobby alive. Unity Lobby requires a
 
 If the host leaves the lobby, the lobby is destroyed and the client is removed automatically.
 
+### Hosting
+
+![2025-05-0623-56-52-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/f3ce6fc2-04a2-4823-b44a-f38cac784e51)
+
+### Joining
+
+![ezgif com-video-to-gif-converter (2)](https://github.com/user-attachments/assets/8ab61a9a-59ae-4f1e-9daf-9ec481d16a8c)
+
 ### Start()
 
 * Initializes Unity Services + Anonymous Auth
