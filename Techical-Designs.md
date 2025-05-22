@@ -20,7 +20,26 @@
 
 </td>
 </table>
+<table>
 
+<td width="33%" align="left">
+
+- **JoinLobby():** JoinLobby allows players to join lobbies that have fewer than two players.
+
+</td>
+
+<td width="33%" align="left">
+
+<img align="right" width="100%" height="100%" src="https://github.com/user-attachments/assets/3717f3e5-417a-4c7e-aec3-38fdf2219432">
+
+</td>
+
+<td width="33%" align="left">
+
+![2025-05-0623-56-52-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/8ab61a9a-59ae-4f1e-9daf-9ec481d16a8c)
+
+</td>
+</table>
 
 
 # Multiplayer
