@@ -7,7 +7,8 @@ this script prevents a bug that causes the building block to stick to one hoockp
 - ![image](https://github.com/user-attachments/assets/913ee349-cffb-405a-83b5-db37cbe58823)
 ## script
 - this piece of script is responcible for the calculations for the middle point, and make the object rotate with the objects
-`    void LateUpdate()
+`    
+void LateUpdate()
     {
             if (_hookPoint1 != null && _hookPoint2 != null)
             {
