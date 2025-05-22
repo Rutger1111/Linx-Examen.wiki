@@ -1,4 +1,35 @@
-## Multiplayer
+## Developers
+Rutger van de laar (Lead Developer)
+- Snapping [code]()
+  
+Renzo Reemer (game Designer)
+- Crane movement [code](https://github.com/Rutger1111/Linx-Examen/blob/main/Linx/Assets/_New%20Game/Scripts/Movements.cs) [Code BreakDown](https://github.com/Rutger1111/Linx-Examen/wiki/Z_Crane-Controls)
+- Rope [Visual sheet]()
+
+Ruben Kossen
+- Multiplayer  [Code](https://github.com/Rutger1111/Linx-Examen/blob/main/Linx/Assets/_New%20Game/Scripts/MultiplayerSystem.cs), [Code BreakDown](https://github.com/Rutger1111/Linx-Examen/wiki/Z_Multiplayer-System)
+- Third-Person Camera [Code](https://github.com/Rutger1111/Linx-Examen/tree/main/Linx/Assets/_New%20Game/Scripts/Camera), [Code BreakDown](https://github.com/Rutger1111/Linx-Examen/wiki/Z_Third-Person-Camera-System)
+- Player Spawner [Code](https://github.com/Rutger1111/Linx-Examen/blob/main/Linx/Assets/_New%20Game/Scripts/SpawnManager.cs), [Code BreakDown](https://github.com/Rutger1111/Linx-Examen/wiki/Z_Player-Spawning)
+- Pick Up [Code](https://github.com/Rutger1111/Linx-Examen/blob/main/Linx/Assets/_New%20Game/Scripts/PickUp.cs), [Code BreakDown](https://github.com/Rutger1111/Linx-Examen/wiki/Z_PickUp-System)
+  
+
+## Old Game Scripts
+Rutger van de laar (Lead Developer)
+- Fish AI [code]()
+  
+Renzo Reemer (game Designer)
+- Reeling [Funcional design](https://github.com/Rutger1111/Linx-Examen/wiki/Functional-Design#fisher)[Technical design](https://github.com/Rutger1111/Linx-Examen/wiki/Techical-Designs#Reeling)
+- Movement [Functional design](https://github.com/Rutger1111/Linx-Examen/wiki/Functional-Design#bait)[Technical design](https://github.com/Rutger1111/Linx-Examen/wiki/Techical-Designs#swimming)
+
+
+Ruben Kossen
+- Fish Spawner  [Code](https://github.com/Rutger1111/Linx-Examen/blob/main/Linx/Assets/OldGame/Script/FishSpawnerManager.cs), [Code BreakDown](https://github.com/Rutger1111/Linx-Examen/wiki/Z_Fish-Spawning-Manager)
+
+
+
+
+
+# Multiplayer
 
 <table>
 
@@ -41,8 +72,6 @@
 </td>
 </table>
 
-
-# Multiplayer
 
 ## Design
 
