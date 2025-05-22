@@ -166,6 +166,9 @@ If the host leaves the lobby, the lobby is destroyed and the client is removed a
 
 * Uses Netcode's scene management
 
+
+## Third Person Camera
+
 <table>
 
 <td width="33%" align="left">
@@ -226,12 +229,13 @@ If the host leaves the lobby, the lobby is destroyed and the client is removed a
 - In MoveToWaypoint function it moves to the waypoint and gets the right rotation so it doesn't swim upside down.
 ### Allured
 - In MoveToBait function it moves to the Bait's position and gets the right rotation so it doesn't swim upside down.
+## InitializeSpawning
 
 <table>
 
 <td width="33%" align="left">
 
-**CreateLobby():** Manages the spawning process throughout the game.
+**InitializeSpawning():** Manages the spawning process throughout the game.
 
 * Spawns fish at the start.
 * Continuously checks the spawn area size before spawning new fish.
