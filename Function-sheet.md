@@ -63,6 +63,70 @@
   </tr>
 </table>
 
+## Player Spawning
+
+<table>
+  <tr>
+    <td width="33%" align="center">
+      <h3>Update()</h3>
+      <img src="https://github.com/user-attachments/assets/75ebd23e-52c3-423b-8bf9-7b3631309b04" width="100%">
+      <p>This method checks if the server is in the "Multiplayer" scene and ensures that players are spawned based on the number of players connected to the lobby.</p>
+    </td>
+    <td width="33%" align="center">
+      <h3>SpawnPlayer()</h3>
+      <img src="https://github.com/user-attachments/assets/639017f3-b8ed-4868-9eb7-f43e347cf303" width="100%">
+      <p>This method handles the spawning of a new player in the game.</p>
+    </td>
+    <td width="33%" align="center">
+      <h3>OnNetworkSpawn()</h3>
+      <img src="https://github.com/user-attachments/assets/3f96d048-4d6b-44fa-8a6d-04f2d445079b" width="100%">
+      <p>This method is responsible for cleaning up when a player leaves the lobby or is despawned.</p>
+    </td>
+  </tr>
+</table>
+
+## PickUp System
+
+<table>
+  <tr>
+    <td width="33%" align="center">
+      <h3>Update()</h3>
+      <img src="https://github.com/user-attachments/assets/e9650df5-96da-4b00-83f7-1a8f482c613f" width="100%">
+      <p>This method checks if local player owns that object if they do, they can press E to pickup objects.</p>
+    </td>
+    <td width="33%" align="center">
+      <h3>TryPickUp()</h3>
+      <img src="https://github.com/user-attachments/assets/f2100038-d5b4-424f-b2ed-5009701b3062" width="100%">
+      <p>This method looks if there is a objects currently within range that is able to pickup.</p>
+    </td>
+    <td width="33%" align="center">
+      <h3>UpdateJointLogic()</h3>
+      <img src="https://github.com/user-attachments/assets/6e8980d7-297f-4d65-bd6d-6b5f93ba90c1" width="100%">
+      <p>This method updates the joints to move towards pickt up objects.</p>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="33%" align="center">
+      <h3>FindNearbyObjects()</h3>
+      <img src="https://github.com/user-attachments/assets/106bcfd9-b12a-492b-af03-a987549f15b2" width="100%">
+      <p>This method looks for objects within range and put them in a list of pickupable objects.</p>
+    </td>
+    <td width="33%" align="center">
+      <h3>RequestPickUpServerRpc()</h3>
+      <img src="https://github.com/user-attachments/assets/696281ab-d0a0-45c0-aeff-91d8fa945781" width="100%">
+      <p>This method runs infomation to all other players that a object has been pickup.</p>
+    </td>
+    <td width="33%" align="center">
+      <h3>RequestDropServerRpc()</h3>
+      <img src="https://github.com/user-attachments/assets/d8ed9f62-c17d-4d36-9a97-c8b0db6a50a7" width="100%">
+      <p>This method runs infomation to all other players that a objects has been dropped.</p>
+    </td>
+  </tr>
+</table>
+
 ## Crane Control
 
 <table>
