@@ -15,7 +15,7 @@
 ### Enum
 - ICommand [Here](https://github.com/Rutger1111/Linx-Examen/tree/main/Linx/Assets/_project/Scripts/FishSystem/Enums)
 ## Z_Fish System Explanation
-
+- this system is responsible for the fishes their behavior, it makes them able to hunt the bait, swim and be allured.
 ![ezgif com-crop(1)](https://github.com/user-attachments/assets/4a026ab5-6f43-4617-8145-5b279bcf6863)
 
 
