@@ -14,61 +14,11 @@ Snapping mechanic, is responsible for placing the object in the right place and 
 
 ## Script
 The script is made with inheriting the ICommand interface in order to make it easy to call from other scripts
-```csharp
-// Unity/Netcode + Custom Snap System for building placement
-using System;
-using System.Collections.Generic;
-using FishSystem;
-using NUnit.Framework;
-using Unity.Mathematics;
-using Unity.VisualScripting;
-using UnityEngine;
-using UnityEngine.SceneManagement;
-using UnityEngine.UIElements;
-using Unity.Netcode;
-
-public class Snap : ICommand
-{
-    // Public and serialized fields related to snap behavior
-    public bool _isBuildingBlock = true;
-    public int placed;
-    public int isPickedUp;
-    [SerializeField] private bool isWallRoof = false;
-    public GameObject UIplace;
-    private Vector3 _pos;
-    private Quaternion _rot;
-    private Vector3 _hookPos1;
-    private Quaternion _hookRot1;
-    private Vector3 _hookPos2;
-    private Quaternion _hookRot2;
-    public List<SnapPosition> _snapPosition = new List<SnapPosition>();
-    public GameObject _hookObject1;
-    public GameObject _hookObject2;
-    
-    private bool isInValidTrigger = false;
-    private bool isplaced = false;
-    public Vector3 colposition;
-    public Quaternion colRotation;
-    public int snapId;
-
-    public GameObject invisableWall;
-    public GameObject decoratedWall;
-
-    // Initializes rotation/position values, enables physics, and disables the UI placement prompt
-    void Start()
-    {
-        _rot = transform.rotation;
-        _pos = transform.position;
-        _hookPos1 = _hookObject1.transform.position;
-        _hookRot1 = _hookObject1.transform.rotation;
-        _hookPos2 = _hookObject2.transform.position;
-        _hookRot2 = _hookObject2.transform.rotation;
-        
-        GetComponent<Rigidbody>().isKinematic = false;
-        UIplace.SetActive(false);
-    }
-
-    // Handles snapping logic, UI prompts, user input (F key), and win condition
+### Update
+- checks if its able to snap to an object, if it is it will than check for the input of an f key.
+- after all that it will snap to the rotation and position of the corresponding wall where it needs to snap to.
+- if the object is able to snap, it will show UI with the text "press f to place"
+```
     private void Update()
     {
         // Check if any valid snap positions are in range
@@ -119,7 +69,11 @@ public class Snap : ICommand
             NetworkManager.Singleton.SceneManager.LoadScene("Won", LoadSceneMode.Single);
         }
     }
-
+```
+### OnTriggerstay
+- if its in the object of the blueprint house(the house where the player places all the objects) it checks whether the object has the right tag.
+- if it does, it will add it to the list of snap positions for the script to know when it is placeable.
+```
     // When inside a trigger collider with the "BuildPosition" tag, register the snap point
     void OnTriggerStay(Collider other)
     {
@@ -133,33 +87,15 @@ public class Snap : ICommand
             }
         }
     }
-
+```
+### OnTriggerExit
+- if it exits the blueprint house, it will clear snap positions and disables the "press f to place" UI.
+```
     // When exiting a snap zone, clear the snap list and hide UI
     void OnTriggerExit(Collider other)
     {
         _snapPosition.Clear();
         UIplace.SetActive(false);
-    }
-
-    // Not implemented ICommand interface method (used for fish-related interaction)
-    public override void Invoke(Fish fish)
-    {
-        throw new System.NotImplementedException();
-    }
-
-    // Places the building block if picked up; disables hooks and finalizes placement
-    public void Invoke()
-    {
-        if (isPickedUp > 0)
-        {
-            isplaced = true;
-
-            // Hide snap helper visuals
-            _hookObject1.SetActive(false);
-            _hookObject2.SetActive(false);
-
-            Debug.Log("Snap placement invoked");
-        }
     }
 }
 ```
