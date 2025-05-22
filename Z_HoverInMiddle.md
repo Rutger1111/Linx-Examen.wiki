@@ -1,11 +1,10 @@
 # Hover in middle explanation
 this script prevents a bug that causes the building block to stick to one hoockpoint.
-![image](https://github.com/user-attachments/assets/913ee349-cffb-405a-83b5-db37cbe58823)
+
 
 ## inspector!
 - Hookpoint1 and hookpoint2 are Gameobject variables used to decide the the middle point of the two hookpoints(the grabbable objects to move the buildingblock).
-
-- [image](https://github.com/user-attachments/assets/a671073f-9fe7-44b9-b1a9-9d588f95d7f8)
+![image](https://github.com/user-attachments/assets/913ee349-cffb-405a-83b5-db37cbe58823)
 ## script
 - this piece of script is responcible for the calculations for the middle point, and make the object rotate with the objects
 `    void LateUpdate()
