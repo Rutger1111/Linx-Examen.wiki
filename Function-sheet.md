@@ -26,7 +26,7 @@
     <td width="33%" align="center">
       <h3>ListLobbies()</h3>
       <img src="https://github.com/user-attachments/assets/d30dec03-9b44-47de-871a-ba18ac9cb6a3" width="100%">
-      <p>This method </p>
+      <p>This method lists all available lobbies.</p>
     </td>
     <td width="33%" align="center">
       <h3>joinlobby()</h3>
@@ -37,6 +37,28 @@
       <h3>PlayersJoined()</h3>
       <img src="https://github.com/user-attachments/assets/aa8dbb6b-6617-4d83-b419-58ddbf037653" width="100%">
       <p>This method actives ui to show other players have joined the lobby.</p>
+    </td>
+  </tr>
+</table>
+
+## Third Person Camera
+
+<table>
+  <tr>
+    <td width="33%" align="center">
+      <h3>Update()</h3>
+      <img src="https://github.com/user-attachments/assets/47b34d95-9eb7-40a3-a10d-3655cdc238b5" width="100%">
+      <p>This method makes it so that the camera can follow to player.</p>
+    </td>
+    <td width="33%" align="center">
+      <h3>rotationFollow()</h3>
+      <img src="https://github.com/user-attachments/assets/31a1be0e-9b42-4e87-9432-a15f543be811" width="100%">
+      <p>This method allows players to join lobby's.</p>
+    </td>
+    <td width="33%" align="center">
+      <h3>OnNetworkSpawn()</h3>
+      <img src="https://github.com/user-attachments/assets/f23a9508-947f-47dc-8843-7a4f6d945a9a" width="100%">
+      <p>This method runs only at the start of the game and enables the camera for your player.</p>
     </td>
   </tr>
 </table>
