@@ -1,16 +1,16 @@
 # Snap
 Snapping mechanic, is responsible for placing the object in the right place and rotation. So that the house looks good and isnt shambled in the end product while playing.
 ## Inspector
-checks if it is a wallroof, to place it in a other way.
-![iswallroof](https://github.com/user-attachments/assets/f19e0a7f-0db4-40ec-88da-74b9969fceb9)
-The id for snapping, in order to snap to the right place.
-![snapId](https://github.com/user-attachments/assets/e2f1c89e-d5b9-44e9-8cee-0738a40c8528)
-(made by ruben)
-![walls](https://github.com/user-attachments/assets/83569cb3-6651-49d0-8735-6b82da463192)
-to check if the block is placed, if it isnt it will snap the wall
-![block placed](https://github.com/user-attachments/assets/109197fc-5722-4c01-a5d1-79436f01b9d2)
-the objects you can pick up, used for making them dissappear when placed
-![Hookpoints](https://github.com/user-attachments/assets/2be24b23-1db4-4c44-a2c4-9aea5491ebe2)
+- checks if it is a wallroof, to place it in a other way.
+- ![iswallroof](https://github.com/user-attachments/assets/f19e0a7f-0db4-40ec-88da-74b9969fceb9)
+- The id for snapping, in order to snap to the right place.
+- ![snapId](https://github.com/user-attachments/assets/e2f1c89e-d5b9-44e9-8cee-0738a40c8528)
+- (made by ruben)
+- ![walls](https://github.com/user-attachments/assets/83569cb3-6651-49d0-8735-6b82da463192)
+- to check if the block is placed, if it isnt it will snap the wall
+- ![block placed](https://github.com/user-attachments/assets/109197fc-5722-4c01-a5d1-79436f01b9d2)
+- the objects you can pick up, used for making them dissappear when placed
+- ![Hookpoints](https://github.com/user-attachments/assets/2be24b23-1db4-4c44-a2c4-9aea5491ebe2)
 
 ## Script
 The script is made with inheriting the ICommand interface in order to make it easy to call from other scripts
