@@ -1,5 +1,46 @@
 # Function Sheet
 
+## Multiplayer System
+
+<table>
+  <tr>
+    <td width="33%" align="center">
+      <h3>Start()</h3>
+      <img src="https://github.com/user-attachments/assets/4b0a687c-192f-49e8-a233-3c3d1c3462b8" width="100%">
+      <p>This method Initializes Unity services and performs anonymous authentication when the game starts.</p>
+    </td>
+    <td width="33%" align="center">
+      <h3>HandleLobbyHeartBeat()</h3>
+      <img src="https://github.com/user-attachments/assets/26c070ce-1e20-45c4-8984-cbb37d9c22c9" width="100%">
+      <p>This method Sends a regular heartbeat to keep the host’s lobby alive. This runs only for the host player and pings the server every 15 seconds</p>
+    </td>
+    <td width="33%" align="center">
+      <h3>CreateLobby()</h3>
+      <img src="https://github.com/user-attachments/assets/9d2d8d6e-d940-4f5e-ad05-23ba27ecd51f" width="100%">
+      <p>This method creates a lobby so other players can join there lobby.</p>
+    </td>
+  </tr>
+</table>
+<table>
+  <tr>
+    <td width="33%" align="center">
+      <h3>ListLobbies()</h3>
+      <img src="https://github.com/user-attachments/assets/d30dec03-9b44-47de-871a-ba18ac9cb6a3" width="100%">
+      <p>This method </p>
+    </td>
+    <td width="33%" align="center">
+      <h3>joinlobby()</h3>
+      <img src="https://github.com/user-attachments/assets/3717f3e5-417a-4c7e-aec3-38fdf2219432" width="100%">
+      <p>This method allows players to join lobby's.</p>
+    </td>
+    <td width="33%" align="center">
+      <h3>PlayersJoined()</h3>
+      <img src="https://github.com/user-attachments/assets/aa8dbb6b-6617-4d83-b419-58ddbf037653" width="100%">
+      <p>This method actives ui to show other players have joined the lobby.</p>
+    </td>
+  </tr>
+</table>
+
 ## Crane Control
 
 <table>
