@@ -127,6 +127,28 @@
   </tr>
 </table>
 
+## Fish Spawn Manager
+
+<table>
+  <tr>
+    <td width="33%" align="center">
+      <h3>SpawnHandle()</h3>
+      <img src="https://github.com/user-attachments/assets/046b03f8-f481-43b3-bcac-2aeabb65f008" width="100%">
+      <p>This method Handles fish spawning and removal. When a fish is caught, it is removed from the list, allowing a new fish to spawn.</p>
+    </td>
+    <td width="33%" align="center">
+      <h3>StartSpawnHandle()</h3>
+      <img src="https://github.com/user-attachments/assets/5cd050db-79fd-4221-9aab-bb0b98fb2652" width="100%">
+      <p>This method Spawns all fish at the beginning of the game.</p>
+    </td>
+    <td width="33%" align="center">
+      <h3>InitializeSpawning()</h3>
+      <img src="https://github.com/user-attachments/assets/8d4c48ea-f376-4c8d-b036-7ad70ccb2853" width="100%">
+      <p>This method Manages the spawning process throughout the game. Like Spawning new fishes or spawn the fishes under a designated parent</p>
+    </td>
+  </tr>
+</table>
+
 ## Crane Control
 
 <table>
