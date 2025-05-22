@@ -208,6 +208,32 @@ If the host leaves the lobby, the lobby is destroyed and the client is removed a
 - In MoveToWaypoint function it moves to the waypoint and gets the right rotation so it doesn't swim upside down.
 ### Allured
 - In MoveToBait function it moves to the Bait's position and gets the right rotation so it doesn't swim upside down.
+
+<table>
+
+<td width="33%" align="left">
+
+**CreateLobby():** Manages the spawning process throughout the game.
+
+* Spawns fish at the start.
+* Continuously checks the spawn area size before spawning new fish.
+* Adds spawned fish to the scene hierarchy under the designated parent.
+
+</td>
+
+<td width="33%" align="left">
+
+<img align="right" width="100%" height="100%" src="https://github.com/user-attachments/assets/8d4c48ea-f376-4c8d-b036-7ad70ccb2853">
+
+</td>
+
+<td width="33%" align="left">
+
+![2025-05-0623-56-52-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/8b2fb94e-27f6-4871-8101-dc0b63f24f55)
+
+</td>
+</table>
+
 # Reeling
 <img width="90%" height="90%" src="https://github.com/user-attachments/assets/8f4125b6-c907-467e-8611-f6a68f00d2a4">
 
