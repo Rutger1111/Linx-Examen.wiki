@@ -37,11 +37,14 @@ The settings for the chances for each state and the required distance for allure
 
 ![behaviour](https://github.com/user-attachments/assets/29ded0c6-e3a4-45b1-989e-613c2feef41e) <br>
 
-## code explanation
+### code explanation
 The fish system exists out of 11 scripts, some are commands, fishes, fish baseclass and enum for states.
 
 ### Fish base class
 the fish base class is a abstract class which contains the basics for a fish
+## Code Link
+
+[Here](https://github.com/Rutger1111/Linx-Examen/blob/main/Linx/Assets/_project/Scripts/FishSystem/Fish.cs)
 
 ` 
         /// Called when the fish is initialized. Finds the bait and sets the initial state.
@@ -126,6 +129,9 @@ the fish base class is a abstract class which contains the basics for a fish
 `
 
 it's made so that you can easily make another type of fish, like i did with the predator fish which can kill you:
+### Code Link
+
+[Here](https://github.com/Rutger1111/Linx-Examen/blob/main/Linx/Assets/_project/Scripts/FishSystem/Fishes/FPredator.cs)
 
 ```csharp
 public class FPredator : Fish
@@ -175,7 +181,9 @@ public class FPredator : Fish
 ```
 
 And the system is allso made to be able to add commands eassily as the bite command:
+### Code Link
 
+[Here](https://github.com/Rutger1111/Linx-Examen/blob/main/Linx/Assets/_project/Scripts/FishSystem/Commands/Bite.cs)
 ```
 public class Bite : ICommand
 {
