@@ -1,3 +1,19 @@
+## Code links
+### Fish base Class
+- Fish [Here](https://github.com/Rutger1111/Linx-Examen/blob/main/Linx/Assets/_project/Scripts/FishSystem/Fish.cs)
+### Fish classes
+- FPrey [Here](https://github.com/Rutger1111/Linx-Examen/blob/main/Linx/Assets/_project/Scripts/FishSystem/Fishes/FPrey.cs)
+- FPredator [Here](https://github.com/Rutger1111/Linx-Examen/blob/main/Linx/Assets/_project/Scripts/FishSystem/Fish.cs)
+### Commands
+- Bite [Here](https://github.com/Rutger1111/Linx-Examen/blob/main/Linx/Assets/_project/Scripts/FishSystem/Commands/Bite.cs)
+- Allured [Here](https://github.com/Rutger1111/Linx-Examen/blob/main/Linx/Assets/_project/Scripts/FishSystem/Commands/Allured.cs)
+- Caught [Here](https://github.com/Rutger1111/Linx-Examen/blob/main/Linx/Assets/_project/Scripts/FishSystem/Commands/Caught.cs)
+- Hunting [Here](https://github.com/Rutger1111/Linx-Examen/blob/main/Linx/Assets/_project/Scripts/FishSystem/Commands/Hunting.cs)
+- Roaming [Here](https://github.com/Rutger1111/Linx-Examen/blob/main/Linx/Assets/_project/Scripts/FishSystem/Commands/Roaming.cs)
+### Interface
+- ICommand [Here](https://github.com/Rutger1111/Linx-Examen/blob/main/Linx/Assets/_project/Scripts/FishSystem/Interfaces/ICommand.cs)
+### Enum
+- ICommand [Here](https://github.com/Rutger1111/Linx-Examen/tree/main/Linx/Assets/_project/Scripts/FishSystem/Enums)
 ## Z_Fish System Explanation
 
 ![ezgif com-crop(1)](https://github.com/user-attachments/assets/4a026ab5-6f43-4617-8145-5b279bcf6863)
