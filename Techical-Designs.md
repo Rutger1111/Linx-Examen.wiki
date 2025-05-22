@@ -5,11 +5,11 @@ Rutger van de laar (Lead Developer)
 - Fish AI [code]()
   
 Renzo Reemer (game Designer)
-- Crane movement [code](https://github.com/Rutger1111/Linx-Examen/blob/main/Linx/Assets/_New%20Game/Scripts/Movements.cs) [Code BreakDown](https://github.com/Rutger1111/Linx-Examen/wiki/Z_Crane-Controls)
+- Crane movement [code](https://github.com/Rutger1111/Linx-Examen/blob/main/Linx/Assets/_New%20Game/Scripts/Movements.cs), [Code BreakDown](https://github.com/Rutger1111/Linx-Examen/wiki/Z_Crane-Controls)
 - Rope [Visual sheet]()
 
-- Reeling [Funcional design](https://github.com/Rutger1111/Linx-Examen/wiki/Functional-Design#fisher)[Technical design](https://github.com/Rutger1111/Linx-Examen/wiki/Techical-Designs#Reeling)
-- Movement [Functional design](https://github.com/Rutger1111/Linx-Examen/wiki/Functional-Design#bait)[Technical design](https://github.com/Rutger1111/Linx-Examen/wiki/Techical-Designs#swimming)
+- Reeling [Funcional design](https://github.com/Rutger1111/Linx-Examen/wiki/Functional-Design#fisher), [Technical design](https://github.com/Rutger1111/Linx-Examen/wiki/Techical-Designs#Reeling)
+- Movement [Functional design](https://github.com/Rutger1111/Linx-Examen/wiki/Functional-Design#bait),  [Technical design](https://github.com/Rutger1111/Linx-Examen/wiki/Techical-Designs#swimming)
 
 Ruben Kossen
 - Multiplayer  [Code](https://github.com/Rutger1111/Linx-Examen/blob/main/Linx/Assets/_New%20Game/Scripts/MultiplayerSystem.cs), [Code BreakDown](https://github.com/Rutger1111/Linx-Examen/wiki/Z_Multiplayer-System)
