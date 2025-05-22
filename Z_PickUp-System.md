@@ -4,6 +4,9 @@
 
 This system allows players to pick up and drop nearby physics objects over the network using Unity Netcode. Ownership is transferred to allow local manipulation, and objects are visually attached to a pickup point using joints.
 
+![2025-05-2212-28-07-ezgif com-video-to-gif-converter (2)](https://github.com/user-attachments/assets/7cabaf05-1991-4c90-b63e-d7c5d5a47ce6)
+
+
 ## Usage
 
 Objects are picked up using a ConfigurableJoint, which connects the object to a specified pickup position on the player. Ownership and state are synchronized using Netcode.
