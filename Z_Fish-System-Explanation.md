@@ -3,7 +3,7 @@
 - Fish [Here](https://github.com/Rutger1111/Linx-Examen/blob/main/Linx/Assets/_project/Scripts/FishSystem/Fish.cs)
 ### Fish classes
 - FPrey [Here](https://github.com/Rutger1111/Linx-Examen/blob/main/Linx/Assets/_project/Scripts/FishSystem/Fishes/FPrey.cs)
-- FPredator [Here](https://github.com/Rutger1111/Linx-Examen/blob/main/Linx/Assets/_project/Scripts/FishSystem/Fish.cs)
+- FPredator [Here](https://github.com/Rutger1111/Linx-Examen/blob/main/Linx/Assets/_project/Scripts/FishSystem/Fishes/FPredator.cs)
 ### Commands
 - Bite [Here](https://github.com/Rutger1111/Linx-Examen/blob/main/Linx/Assets/_project/Scripts/FishSystem/Commands/Bite.cs)
 - Allured [Here](https://github.com/Rutger1111/Linx-Examen/blob/main/Linx/Assets/_project/Scripts/FishSystem/Commands/Allured.cs)
