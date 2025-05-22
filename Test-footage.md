@@ -1,4 +1,5 @@
-<h1>🎮 Playtest Report – Leonita & Amy</h1>
+<h1>🎮 Playtest Report </h1>
+<h1>🧪 Playtest 1 – Leonita & Amy</h1>
 
 <h2>🎥 Videos</h2>
 <ul>
@@ -157,4 +158,45 @@
   <li>Blocks now disappear when placed correctly.</li>
   <li>You now have to both press "F" to place the blocks.</li>
   <li>Instruction screen added with control info.</li>
+</ul>
+
+<h1>🧪 Playtest 6 – annoa & quirien </h1>
+
+<h2>🎥 Video</h2>
+<ul>
+  <li><a href="https://youtu.be/k3L_LAw9PMo?si=vnpqFLhItYaM2lgG">Play Video</a></li>
+</ul>
+
+<h2>📸 Screenshots</h2>
+<div style="display: flex; gap: 10px;">
+  <img width="25%" src="https://github.com/user-attachments/assets/503ebd0d-8d35-44f4-839f-1c00d9fd3581">
+  <img width="25%" src="https://github.com/user-attachments/assets/d2e8e4b3-63e5-47f4-ac41-eeb83016c8a5">
+</div>
+
+<h3>🗣 Annoa's Feedback</h3>
+<ul>
+  <li>Controls were simple.</li>
+  <li>It was fun to play.</li>
+  <li>It was chaotic to play.</li>
+  <li>Instructions were clear.</li>
+  <li>Art fits well together.</li>
+  <li>It was neccesarie to work together.</li>
+  <li>Would play it again if there were more levels</li>
+  <li>would play with friends</li>
+</ul>
+
+<h3>🗣 quiriens Feedback</h3>
+<ul>
+  <li>Game was a bit glitchy.</li>
+  <li>Original gameplay and fun concept.</li>
+  <li>Controls should be visible somewhere.</li>
+  <li>Consistent art style — well done!</li>
+  <li>Wouldn’t play in free time due to short play-time.</li>
+</ul>
+
+<h2>✏️ Changes Implemented</h2>
+<ul>
+  <li>Controls are now shown clearly in-game.</li>
+  <li>Due to early setbacks, we couldn’t polish art as much as intended.</li>
+  <li>We are now focusing on syncing everything properly to reduce glitches.</li>
 </ul>
