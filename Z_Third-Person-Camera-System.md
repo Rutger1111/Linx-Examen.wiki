@@ -4,6 +4,10 @@
 
 This system ensures each local player has a functioning third-person camera that follows and rotates around their character in a multiplayer environment.
 
+### Camera
+
+![2025-05-2210-05-14-ezgif com-video-to-gif-converter (4)](https://github.com/user-attachments/assets/ea85e1cb-2d12-4f43-b2a5-f7c4bb9a65f3)
+
 ## Camera Overview
 
 We use two main scripts for the third-person camera functionality:
