@@ -166,6 +166,33 @@ If the host leaves the lobby, the lobby is destroyed and the client is removed a
 
 * Uses Netcode's scene management
 
+<table>
+
+<td width="33%" align="left">
+
+- **RotationFollow():** 
+
+* Calculates a rotated position around the player.
+* Adjusts camera position based on rotation, distance, and offset.
+* Always looks at the player.
+
+</td>
+
+<td width="33%" align="left">
+
+<img align="right" width="100%" height="100%" src="https://github.com/user-attachments/assets/31a1be0e-9b42-4e87-9432-a15f543be811">
+
+</td>
+
+<td width="33%" align="left">
+
+![2025-05-2210-05-14-ezgif com-video-to-gif-converter (4)](https://github.com/user-attachments/assets/da63d91c-b701-4658-bc17-17542b3d3c0f)
+
+
+</td>
+</table>
+
+
 # Fishes
 ## Design
 <img width="90%" height="90%" src="https://github.com/user-attachments/assets/00d039b5-c077-4f0c-a870-a9695f9570ae">
