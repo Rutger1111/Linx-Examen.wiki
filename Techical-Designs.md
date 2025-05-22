@@ -1,3 +1,28 @@
+## Multiplayer
+
+<table>
+
+<td width="33%" align="left">
+
+- **CreateLobby():** When the "Create Lobby" button is clicked, a lobby is created and the player who creates it becomes the host. If the host leaves, the lobby is automatically destroyed.
+
+</td>
+
+<td width="33%" align="left">
+
+<img align="right" width="100%" height="100%" src="https://github.com/user-attachments/assets/9d2d8d6e-d940-4f5e-ad05-23ba27ecd51f">
+
+</td>
+
+<td width="33%" align="left">
+
+![2025-05-0623-56-52-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/f3ce6fc2-04a2-4823-b44a-f38cac784e51)
+
+</td>
+</table>
+
+
+
 # Multiplayer
 
 ## Design
