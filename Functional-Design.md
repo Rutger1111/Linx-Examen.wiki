@@ -1,220 +1,151 @@
-<h1> 🎮 Candycrane – Functional Design Document </h1>
-<h2> 📝 Game Overview</h2>
+<h1>🍬 Candycrane – Functional Design Document</h1>
 
-<img align="right" width="27%" height="27%" src="https://github.com/user-attachments/assets/4fb76dbf-1327-4393-be7e-7dc0bcb3518b">
+<h2>📝 Game Overview</h2>
+<img align="right" width="28%" src="https://github.com/user-attachments/assets/438217c5-7bb5-49cd-af12-e7c456169db2">
+<img align="right" width="25%" src="https://github.com/user-attachments/assets/4fb76dbf-1327-4393-be7e-7dc0bcb3518b">
 
-**Title:** Candycrane <br>
-**Genre:** Cooperative Puzzle / Physics Simulation <br>
-**Players:** 2 (local or online multiplayer) <br>
-**Platform:** PC <br>
-**Objective:** Work together to construct a gingerbread house using cranes. 
-<h2> 🕹️ Core Gameplay Loop</h2>
+<ul>
+  <li><strong>Title:</strong> Candycrane</li>
+  <li><strong>Genre:</strong> Cooperative Puzzle / Physics Simulation</li>
+  <li><strong>Players:</strong> 2 (online multiplayer)</li>
+  <li><strong>Platform:</strong> PC</li>
+  <li><strong>Objective:</strong> Collaborate to build a gingerbread house using candy-themed cranes.</li>
+</ul>
 
-1. Each player controls their crane to pick up and place building blocks together.
-1. Two players must grab the same object on different points.
-1. Players must communicate to avoid collisions or unstable placements.
-1. If the house is completed successfully, the level is won.
-1. Timer to see how fast you build the house.
+<h2>🕹️ Core Gameplay Loop</h2>
+<ol>
+  <li>Each player controls their crane to pick up and place blocks together.</li>
+  <li>Both players must grab the same block from different sides.</li>
+  <li>Successfully build the house to complete the level.</li>
+  <li>A timer tracks how fast the house is built.</li>
+</ol>
 
-<h2> 🧱 Game Elements</h2>
+<h2>🧱 Game Elements</h2>
 
-<img align="right" width="18%" height="18%" src="https://github.com/user-attachments/assets/db2399ce-68e4-42aa-88a3-6eb677d52709">
+<h3>🎮 Player Cranes</h3>
+<img align="right" width="25%" src="https://github.com/user-attachments/assets/91d84b60-ae45-4893-8b97-4aa69a699373">
 
-<h3> 🎮 Player Cranes</h3>
+<ul>
+  <li><strong>Movement:</strong> W/S to drive, A/D to rotate</li>
+  <li><strong>Crane Arm:</strong> Hold left mouse button to lower the arm, release to raise</li>
+</ul>
 
-Each player controls a crane with these features:
+<h3>🏗️ Building Blocks</h3>
 
-- **Movement:**
+<ul>
+  <li>Types: Walls, Roofs</li>
+  <li>All blocks have physics (rigidbodies)</li>
+  <li>Different shapes and sizes for difficulty</li>
+  <li>Blueprint outlines help guide placement</li>
+  <li>Blocks snap into place if close to the correct location</li>
+</ul>
 
-    - W/A for driving forward and backwards
-    - A/D for rotating left and right
+<img align="right" width="25%" src="https://github.com/user-attachments/assets/5c0baae5-b0b9-4d0e-9a1f-b7c91f16fa2a">
 
-- **Crane Arm Control:**
+<h3>🧲 Crane Magnet</h3>
+<ul>
+  <li>Can lift one block at a time</li>
+  <li>Attaches to magnetic points on blocks</li>
+  <li>Use <strong>E</strong> to pick up and drop blocks</li>
+</ul>
 
-    - Lower the arm with left mouse button
-    - release the mouse button to lift the arm back up
+<img align="right" width="15%" src="https://github.com/user-attachments/assets/b605cc43-cdd5-4b77-b119-e273e03af0dc">
 
-<img align="right" width="18%" height="18%" src="https://github.com/user-attachments/assets/3bb2a0bf-a747-4ed0-bb8d-c55fc88000ff">
+<h3>📐 Blueprint System</h3>
 
-<h3> 🏗️ Building Blocks</h3>
+<ul>
+  <li>Transparent outline shows the goal structure</li>
+  <li>Blocks must be placed within a small margin to register as correct</li>
+</ul>
 
-- Types: Walls and Roofs
-- All pieces are physics-enabled (rigid bodies)
-- Shapes and sizes vary (adding difficulty)
-- blueprint outline helps guide correct placement
-- Snapping system snaps the building blocks to the blueprint building blocks that are already standing and to the ground
+<h2>⚙️ Game Mechanics</h2>
 
-<h3> 🧲 Crane Magnet</h3> 
+<h3>🧩 Physics</h3>
+<ul>
+  <li>Uses Unity’s physics system (rigidbodies, colliders)</li>
+  <li>All objects react to gravity and collisions</li>
+</ul>
 
-- Can only lift one piece at a time
-- Magnet attaches to designated magnetable points on blocks
-- Manual release: E
+<h3>⏱️ Timer</h3>
+<ul>
+  <li>Tracks how long the level takes</li>
+  <li>Displayed at the end of the level</li>
+</ul>
 
-<h2> 📐 Blueprint System</h2>
+<h2>📊 UI / HUD</h2>
 
-<img align="right" width="10%" height="10%" src="https://github.com/user-attachments/assets/6c2c387f-89e4-40ea-b5c4-a3f676605968">
+<ul>
+  <li>Gingerbread/cookie themed UI</li>
+  <li>Frosting-styled text</li>
+  <li>Crunch sound effects when clicking</li>
+  <li>Blueprint overlay visible during gameplay</li>
+  <li>Controls help screen</li>
+  <li>Buttons: Restart, Quit, Play</li>
+</ul>
 
-- Transparent overlay shows the correct final structure.
-- Blocks must be placed close enough (within a tolerance) to the outlined position.
+<h2>🎨 Art & Sound (WIP)</h2>
 
-<h2> ⚙️ Game Mechanics</h2>
+<ul>
+  <li>Gingerbread blocks (candy canes, icing, chocolate roofs)</li>
+  <li>Stylized candy-themed cranes</li>
+  <li>Festive, joyful background music</li>
+</ul>
 
-<h3> 🧩 Physics</h3>
+<hr>
 
-- Unity Physics Engine (e.g., Rigidbody, Colliders)
-- All blocks respond to gravity and collisions
+<h1 align="center">🗃️ Archived Project: Pirate Bait</h1>
 
-<h3> ⏱️ Timer </h3>
+<h2>🎣 Game Concept</h2>
+<img align="right" width="25%" src="https://github.com/user-attachments/assets/4c1d0b92-72c1-4c05-95be-8cd577d9faa8">
 
-- Increasing timer
-- See at the end how fast you build the house
-<h2> 📊 UI / HUD</h2>
+<p>
+Pirate Bait was a 2-player fishing game where players cooperated to catch fish while avoiding underwater dangers. One player handled vertical bait movement, the other controlled left/right movement. A DDR-style minigame appeared when catching fish, requiring cooperation to succeed.
+</p>
 
-- made of cookies
-- UI text is frosting
-- crunch sounds if clicked
-- Blueprint overlay
-- Crane controls
-- Restart / Quit / play buttons
+<h3>🌀 Gameplay Loop</h3>
+<ul>
+  <li>Join lobby → start game → fish together</li>
+  <li>Survive 5 minutes → sell caught fish</li>
+  <li>Buy upgrades between rounds</li>
+</ul>
 
-<h2> 🎨 Art & Sound (work in progress)</h2>
+<h3>🎮 Player Roles</h3>
+<ul>
+  <li><strong>Player 1:</strong> Controls vertical movement, sees radar, shoo birds</li>
+  <li><strong>Player 2:</strong> Controls horizontal movement, catches fish</li>
+</ul>
 
-- Gingerbread-themed blocks (candy canes, icing, chocolate roofs)
-- Stylized cranes (gingerbread + candy themed)
-- Jolly, festive background music
+<h3>🐟 Fish Types</h3>
+<ul>
+  <li><strong>Predator:</strong> Can kill players</li>
+  <li><strong>Scavenger:</strong> Attracted to dead bait</li>
+  <li><strong>Prey:</strong> Regular fish with neutral behavior</li>
+</ul>
 
+<h3>⚠️ Dangers</h3>
+<ul>
+  <li>Player 2 can die from predators or oxygen depletion</li>
+  <li>Predators can chase and kill players</li>
+</ul>
 
-<h1 align="center">old game</h1>
+<h3>🛠️ Upgrades</h3>
+<ul>
+  <li>Oxygen tanks (drown slower)</li>
+  <li>Flashlights (see further)</li>
+  <li>Fish torpedoes (auto-send fish to surface)</li>
+</ul>
 
-# Pirate bait
-<img align="right" width="25%" height="25%" src="https://github.com/user-attachments/assets/4c1d0b92-72c1-4c05-95be-8cd577d9faa8">
+<h3>📘 Fish Index</h3>
+<ul>
+  <li>Aquarium shows caught fish</li>
+  <li>Click to view details</li>
+</ul>
 
-<P>Pirate bait, a game about two pirates that are fishing with their lives. <br> It is a  two player game about fishing, in the game you have communicate with each other in order to catch your fish. </P> 
-<P> Player 1 has to navigate the bait up and down in order to get closer to a fish or it's habitat. <br> Player 2 can navigate left and right to get closer to the fish. In order to catch the fish, the two players have to navigate close enough to the fish and catch it!</P>
-<P>After catching the fish with your hands, you get a mini-game as a skill-check. Again, you have to help each other to win/survive the minigame. Failing the mini-game causes to to lose your fish, so do your best and catch it together. <br> But succeed, and you get rewarded with your fish.</P>
-<P>After Catching that juicy fish, you have to bring it back to the surface. Or attach the fish to a torpedo to stay in the water and collect more.<br><br> After the game you can sell all of your fish and buy new upgrades for better exploration and catching experience.</p>
+<h3>🎨 Concept Art</h3>
+<!-- Consider converting these into a collapsible gallery using <details> for organization -->
+<img width="30%" src="https://github.com/user-attachments/assets/d049d193-a176-4872-b3c7-2069ebfc6706">
+<img width="30%" src="https://github.com/user-attachments/assets/6a62e5fe-0115-46c5-8c1a-dddfe2afd624">
+<img width="30%" src="https://github.com/user-attachments/assets/23f46aa8-fc6c-4217-a8f1-17d5e354ca17">
 
-## Game loop
-- Players gather in the lobby.
-- When the game is started they find themselves on the ocean with the lobby owners gear.
-- The game will take 5 minutes.
-- After each game the collected fish will be sold.
-- After each game you can upgrade your gear
-## Fisher
-<img align="right" width="15%" height="15%" src="https://github.com/user-attachments/assets/548cf68b-be80-4b36-98e0-56d37da79bd3">
-
-<P>Player 1 stands on the boat and controls the up and down movement.<br> Player 1 also has a radar to fish that player 2 doesn't see</P>
-
-### Fishing line
-- The fishing line can go a certain dept.
-- The fishing line's decent will slow the the deeper it goes.
-- The fishing line can be upgraded in order to go deeper.
-- The fishing line's max length is 332 meters long.
-### Birds (extra)
-- Sea birds periodically come to distract player 1.
-- Player 1 has to shoo them away.
-
-## Fishes
-<img align="right" width="35%" height="35%" src="https://github.com/user-attachments/assets/86efa886-67dd-4b8d-8825-c425efccc99e">
-
-### Types
-- Predator: a fish that can hunt the player. 
-- Scavenger: a fish that gets attracted by dead bait.
-- Prey: normal fish that sometimes goes to the player. 
-### Fish behaviour 
-- All fish types avoid the bait
-- If any fish type gets close to player, it has a chance to bite. 
-- If any fish type  gets caught by the player, the player has to fulfill a DDR skillcheck, if the player fails the fish will be released.
-### Predator hunt
-- If the predator is close enough, it has a chance to hunt the player.  
-- During the hunt, the predator fish will move towards the player.
-- If the predator touches the player, the player "dies".
-
-## Bait
-<img align="right" width="22%" height="22%" src="https://github.com/user-attachments/assets/875249e3-8a41-4238-b3e8-74a23d993d29">
-<P>Player 2 is in the water, can move Left and right and only Player 2 can catch fishes.</P>
-
-### Bait death
-<P>
-If the player has died during a predator hunt, a cut scene will happen that fishers pulls up an empty rope. "probably dreaming it"
-After the cut scene, the player will be dropped on boat and the game continues. 
-</P>
-
-### Dangers
-- Player 2 to can be Killed by a predator fish.
-- Player 2 has oxygen bar, if the bar is empty the player dies
-## Islands
-### Map
-- You can open a map via the main menu.
-- When opened, you can choose where to go to. you can choose between a shop, the game or the lobby.
-### Shop
-### Lobby
-### Game
-## DDR minigame
-- When you catch a fish, you get a DDR mini game skill check. if you fail, you lose the fish.
-## Fish index
-<img align="right" width="23%" height="23%" src="https://github.com/user-attachments/assets/3592dddb-43e8-4978-ae34-da6640bb97b6">
-
-- fish swim in an aquarium on your choosing screen.
-- When clicked on aquarium, you go to the fish index.
-- in the fish index you can find the fishes that have been found
-- you can see all the info about the fishes
-
-## Upgrades
-<img align="right" width="45%" height="45%" src="https://github.com/user-attachments/assets/ef57db23-839a-4cd1-9803-9591689e01b4">
-
-### Oxygen tank
-- Oxygen tank so that you drown slower
-### Flash light
-- flashlight gives more sight, so that you can see farther and more fish
-- see [concept art](https://github.com/Rutger1111/Linx-Examen/wiki/Functional-Design#flash-light-1)
-### Fish torpedo's
-- Can buy torpedo's in the shop
-- When used the torpedo counter goes down
-- When you catch a fish, an option will appear for torpedo
-- When attached to fish, fish will go to the boat.
-- Torpedo's can be attached to any fish
-- Should be made as funny as possible
-# Art concept
-## Animations
-### Fishers animations
-#### hangler
-- struggling pulling fish hangler
-- pulling fish hangler
-- Loosing hangler
-- idle fish hangler
-#### dwarf
-- swimming slow
-- swimming fast
-- fish strangling
-- idle
-## Fish
-### Fish design
-#### Designs
-<img width="30%" height="45%" src="https://github.com/user-attachments/assets/d049d193-a176-4872-b3c7-2069ebfc6706">
-<img width="30%" height="20%" src="https://github.com/user-attachments/assets/6a62e5fe-0115-46c5-8c1a-dddfe2afd624">
-<img width="30%" height="20%" src="https://github.com/user-attachments/assets/23f46aa8-fc6c-4217-a8f1-17d5e354ca17">
-
-#### Choice
-We had three style designs made for the fishes, we chose the first design (see above).
-The Reason
-## Upgrades
-### Flash light
-<img src = "https://github.com/user-attachments/assets/8571fe8a-57f1-403c-8b84-02abefdef15c" width = "45%" height = "45%">
-<img src = "https://github.com/user-attachments/assets/c85e02dd-26e4-459b-b720-0e718086d6ba" width = "45%" height = "45%">
-
-## Fish index
-<img src = "https://github.com/user-attachments/assets/d3849033-d3c3-4238-8c92-3dc7ff356b86" width = "45%" height = "45%">
-
-## StyleBoard
-<img src = "https://github.com/user-attachments/assets/df0c0fc4-4b2a-4657-92a7-30ed77efae09" width = "90%" height = "90%">
-
-
-## MoodBoards 
-### Character design
-<img src = "https://github.com/user-attachments/assets/ac07de4d-64df-45f8-8e49-074142f30905" width = "45%" height = "45%">
-<img src = "https://github.com/user-attachments/assets/22b1179f-aedc-4bef-bc8c-fbbf3e670ecb" width = "45%" height = "45%">
-
-
-### BackGround moodboard
-<img src = "https://github.com/user-attachments/assets/eb7cc5cc-fe8a-4e9b-8146-480b1eac141d" width = "90%" height = "90%">
+<h3>🧠 Reason for Archiving</h3>
+<p>The project was discontinued to focus on a stronger core gameplay concept: Candycrane.</p>
