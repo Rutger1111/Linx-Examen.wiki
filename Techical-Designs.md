@@ -1,7 +1,7 @@
 ## Developers
 Rutger van de laar (Lead Developer)
 - Snapping [code](https://github.com/Rutger1111/Linx-Examen/blob/main/Linx/Assets/_New%20Game/Scripts/Snapping/Snap.cs)
-
+- HoverInMiddle[code](https://github.com/Rutger1111/Linx-Examen/blob/main/Linx/Assets/_New%20Game/Scripts/HoverInMiddle/HoverInMiddle.cs)
 - Fish AI [code](https://github.com/Rutger1111/Linx-Examen/wiki/Z_Fish-System-Explanation)
   
 Renzo Reemer (game Designer)
