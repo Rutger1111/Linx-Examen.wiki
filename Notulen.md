@@ -220,29 +220,20 @@
 <h2> 📓🖊️ Sprint Review 3 </h2>
 <h3> 📝 feedback </h3>
 
-1. geen win/lose condition.
-1. ziet niet hoe je er goed of slecht in kan zijn.
-1. voelt meer als een cozy building game.
-1. hoe kunnen we elkaar helpen
-1. meer vrijheid
-1. core experience is frustrerend
-1. 2de concept is misschien moeilijker om goed te maken
-1. play testen
-1. de game word niet beoordeeld dus ga verder met de game en niet opnieuw beginnen
-1. cubussen gebruiken inplaats van muren
+1. Art was mooi.
+1. ziet er mooi uit.
+1. keuken was goed gekozen.
+1. het geeft een warm gevoel.
+1. physics werken niet helemaal.
+1. vond het een leuk spel.
+1. samen werken was wat minder
+1. hij vond het te simple
+1. lijkt meer op een demo
+1. het is makkelijk om het thema te veranderen, dus veel variatie.
 
 <h3> verwerking </h3>
 
-1. win condition is huisje maken & lose condition is, als je omstoot verlies je een leven. 
-1. je bent er goed in als je de muren goed plaats en slecht in als je de muren niet goed kan plaatsen.
-1. we maken levens waardoor je druk krijgt als het fout gaat.
-1. je moet communiceren om de blokken goed te kunnen plaatsen want je kan de blokken niet alleen plaatsen.
-1. we hebben te weinig tijd en willen meer focussen op de game afmaken en documentatie.
-1. we maken de input custommizable zodat de speler zelf de controls kan kiezen wat voor hun fijn is.
-1. wij hebben op de eerste dag van sprint 2 een mail gestuurd naar de opdracht gever met het concept idee en kregen daar positieve feedback over.
-1. wij gaan mensen vragen om te play testen en het filmen om hun feedback te verwerken.
-1. we gaan deze game afmaken zodat we de documentatie af kunnen maken
-1. we gaan de muren iets dikker maken zodat het meer op cubussen lijkt en na playtesten zullen we bepalen of die dikkere muren werken of we cubussen gaan gebruiken
+1. we zijn klaar dus geen verwerking.
 
 <h2> 📃 Retro spective sprint 3</h2>
 
