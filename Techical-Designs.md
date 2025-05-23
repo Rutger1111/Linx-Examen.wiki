@@ -196,7 +196,8 @@ If the host leaves the lobby, the lobby is destroyed and the client is removed a
 </table>
 
 
-# Fishes
+# Fish system
+the fish system is responsible for making the fish alive, it uses inheritence to easily make a new fish and make it to your liking using new commands or states.
 ## Design
 <img width="90%" height="90%" src="https://github.com/user-attachments/assets/00d039b5-c077-4f0c-a870-a9695f9570ae">
 
