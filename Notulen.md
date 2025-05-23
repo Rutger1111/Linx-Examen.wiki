@@ -1,5 +1,29 @@
 # STANDUP / SPRINTS
 ## sprint 1
+
+<h2> Sprint refinment </h2>
+
+- u.s.1: als user 1 wil ik de lijn naar boven en beneden kunnen doen zodat ik user 2 weer boven water kan halen
+- u.s.2: als user 2 wil ik de haak naar rechts en links kunnen slepen om vissen te vangen zodat ik naar de vissen to kan zwemmen
+- u.s.3: als users wil ik vissen die rond zwemmen zodat ik die kan vangen
+- u.s.4: als user 2 wil ik vissen kunnen vangen met mijn handen zodat ik de vis terug naar de boot kan brengen
+- u.s.5: als user 1 wil ik op een boot kunnen staan zodat ik op zee kan vissen
+- u.s.6: als user wil ik een mooie environment zodat het spel niet snel saai word en het leuk is om naar te kijken
+- u.s.7: als user 1 wil ik mijn vishengels kunnen upgraden zodat user 2 dieper kan duiken
+- u.s.8: als users wil ik mijn boot kunnen upgraden zodat we zwaardere en grotere vissen kan vangen en verder de zee op kan varen
+- u.s.9: als user 2 wil ik een scuba gear kunnen krijgen zodat ik langer onder water kan blijven
+- u.s.10: als user 2 wil ik niet dieper dan 332 m kunnen duiken zodat ik niet implodeer
+- u.s.11: als user wil ik geld krijgen door de vissen te verkopen zodat ik upgrades kan kopen
+- u.s.12: als developer wil ik een animation system zodat ik makkelijk animaties kan aanroepen vanuit andere scripts
+- u.s.13: Als Artist wil ik  designs maken zodat we alle art makkelijk kunnen uitwerken.
+- u.s.14: als user wil ik multiplayer zodat ik met mijn vrienden kan samenspelen
+- u.s.15: als user wil ik een camera systeem zodat het fijner is om naar het spel te kijken
+- u.s.16: als user wil ik een fish index zodat ik terug kan kijken naar de vissen die ik gevangen heb.
+- u.s.17: als user wil ik terug kunnen zien alle vissen die ik in total kan vangen
+- u.s.18: als user wil ik upgrades kunnen kopen
+- u.s19: als user wil ik een mini-game krijgen als skill-check zodat ik moet samenwerken om de vis definitief te vangen
+- u.s.20: als user 1 wil ik een sonar radar zodat ik kan zien waar de vissen zwemmen voor speler 2
+
 ### dev
 - game loop af met minimaal 1 minigame.
 - Zwemmen af
@@ -13,6 +37,9 @@
 - fish index book
 - fatigue bar
 - play save en pijltjes
+
+<h2> Presentation </h2>
+<a href="https://www.canva.com/design/DAGjku6kaCY/-uKaVYGv8wmj3ddO72jTcw/edit">Sprint 1 presentation</a>
 
 <h2> 📓🖊️ Sprint Review 1 </h2>
 <h3> Feedback </h3>
@@ -92,6 +119,31 @@
 
 ## Sprint 2
 
+<h2> Sprint refinment </h2>
+
+- us.1: als speler wil ik bouwblokken hebben met physics zodat ik kan bouwen
+- us.2: als speler wil ik een crane hebben waarmee ik blokken kan oppakken en verplaatsen zodat ik kan bouwen
+- us.3: als speler wil ik een mooie omgeving hebben zodat het niet saai is om naar te kijken
+- us.4: als speler wil ik alles goed kunnen zien
+- us.5 als speler wil ik dat de bouwblokken snappen naar hun plek
+
+### dev
+- game loop done.
+- Crane working.
+- Working rope.
+- walls that you can pick up.
+- snapping proto-type done.
+- 1 build.
+- sprint presentation.
+### art
+- Crane block-out.
+- Environment block-out.
+- UI layout.
+- House block-out.
+
+<h2> Presentation </h2>
+<a href="https://www.canva.com/design/DAGjku6kaCY/-uKaVYGv8wmj3ddO72jTcw/edit">Sprint 2 presentation</a>
+
 <h2> 📓🖊️ Sprint Review 2 </h2>
 <h3> 📝 feedback </h3>
 
@@ -139,7 +191,80 @@
 1. meer branche's aanmaken
 1. beter bereikbaar zijn tijdens ziek zijn
 
-| <h2> date:📆 </h2> | <h2> stand-up🧍  </h2>   | <h2> stand-down🪑  </h2> |
+## Sprint 3
+
+<h2> Sprint refinment </h2>
+
+- us.6: als user wil ik een mooi UI hebben zodat het spel duidelijker word en makkelijker te spelen is
+- us.7: als user wil ik geluid in de game zodat de game meer meeslepend is.
+- buglist
+- FeedBack list
+- optimalisatie list
+
+### dev
+- fully functioning crane with incorporated feedback.
+- snapping system working as intended.
+- walls float correctly.
+- 1 build.
+- sprint presentation.
+### art
+- Crane final.
+- Environment final.
+- UI layout final.
+- House final.
+- post processing.
+
+<h2> Presentation </h2>
+<a href="https://www.canva.com/design/DAGoEChdLgE/Lxt-Bp06g7TAtUlOHcNZBQ/edit">Sprint 3 presentation</a>
+
+<h2> 📓🖊️ Sprint Review 3 </h2>
+<h3> 📝 feedback </h3>
+
+1. geen win/lose condition.
+1. ziet niet hoe je er goed of slecht in kan zijn.
+1. voelt meer als een cozy building game.
+1. hoe kunnen we elkaar helpen
+1. meer vrijheid
+1. core experience is frustrerend
+1. 2de concept is misschien moeilijker om goed te maken
+1. play testen
+1. de game word niet beoordeeld dus ga verder met de game en niet opnieuw beginnen
+1. cubussen gebruiken inplaats van muren
+
+<h3> verwerking </h3>
+
+1. win condition is huisje maken & lose condition is, als je omstoot verlies je een leven. 
+1. je bent er goed in als je de muren goed plaats en slecht in als je de muren niet goed kan plaatsen.
+1. we maken levens waardoor je druk krijgt als het fout gaat.
+1. je moet communiceren om de blokken goed te kunnen plaatsen want je kan de blokken niet alleen plaatsen.
+1. we hebben te weinig tijd en willen meer focussen op de game afmaken en documentatie.
+1. we maken de input custommizable zodat de speler zelf de controls kan kiezen wat voor hun fijn is.
+1. wij hebben op de eerste dag van sprint 2 een mail gestuurd naar de opdracht gever met het concept idee en kregen daar positieve feedback over.
+1. wij gaan mensen vragen om te play testen en het filmen om hun feedback te verwerken.
+1. we gaan deze game afmaken zodat we de documentatie af kunnen maken
+1. we gaan de muren iets dikker maken zodat het meer op cubussen lijkt en na playtesten zullen we bepalen of die dikkere muren werken of we cubussen gaan gebruiken
+
+<h2> 📃 Retro spective sprint 3</h2>
+
+<h3>Wat doen we goed?</h3>
+
+- [ ] we werkten goed samen
+- [ ] de presentatie was optijd af
+- [ ] concepten waren eerst af voordat we verder gingen
+
+<h3>wat kan beter</h3>
+
+1. er waren te veel zieken
+1. er werd te veel op main branch gewerkt (Rutger 🤔)
+1. presentatie premissions geven.
+
+<h3>Hoe gaan we het oplossen?</h3>
+
+1. immuumsysteem verbeteren
+1. meer branche's aanmaken
+1. beter bereikbaar zijn tijdens ziek zijn
+
+| <h2> date:📆 </h2> | <h2> stand-up🧍</h2>   | <h2> stand-down🪑</h2> |
 |------------------|-----------------------|-----------------------|
 | <h3> 17-3-2025 </h3> | **Rutger:** brainstormen <br>**Ruben:** brainstormen <br>**Renzo:** brainstormen <br>**Ly:** brainstormen <br>**Eleonora:** brainstormen <br>**Floor:** brainstormen | **Rutger:** brainstormen <br>**Ruben:** brainstormen <br>**Renzo:** brainstormen <br>**Ly:** brainstormen <br>**Eleonora:** brainstormen <br>**Floor:** brainstormen |
 | <h3> 18-3-2025 </h3> | **Rutger:** brainstormen <br>**Ruben:** brainstormen <br>**Renzo:** brainstormen <br>**Ly:** brainstormen <br>**Eleonora:** brainstormen <br>**Floor:** brainstormen | **Rutger:** brainstormen <br>**Ruben:** brainstormen <br>**Renzo:** brainstormen <br>**Ly:** brainstormen <br>**Eleonora:** brainstormen <br>**Floor:** brainstormen |
