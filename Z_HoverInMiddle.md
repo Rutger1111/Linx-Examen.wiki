@@ -1,7 +1,7 @@
 # Hover in middle explanation
 this script prevents a bug that causes the building block to stick to one hoockpoint.
-
-
+## Code
+- HoverInMiddle[code](https://github.com/Rutger1111/Linx-Examen/blob/main/Linx/Assets/_New%20Game/Scripts/HoverInMiddle/HoverInMiddle.cs)
 ## inspector!
 - Hookpoint1 and hookpoint2 are Gameobject variables used to decide the the middle point of the two hookpoints(the grabbable objects to move the buildingblock).
 - ![image](https://github.com/user-attachments/assets/913ee349-cffb-405a-83b5-db37cbe58823)
