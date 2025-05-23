@@ -116,4 +116,3 @@ And the system is allso made to be able to add commands eassily as the bite comm
     </td>
   </tr>
 </table>
-![biteCommand](https://github.com/user-attachments/assets/af7c2a0b-fd7b-4a81-b689-2aa43d8d1168)
