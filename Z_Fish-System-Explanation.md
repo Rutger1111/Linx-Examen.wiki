@@ -59,187 +59,61 @@ The fish system exists out of 11 scripts, some are commands, fishes, fish basecl
 ### Fish base class
 the fish base class is a abstract class which contains the basics for a fish
 ## Code Link
-
+### CheckState()
 [Here](https://github.com/Rutger1111/Linx-Examen/blob/main/Linx/Assets/_project/Scripts/FishSystem/Fish.cs)
+### CheckState()
+<table>
+  <tr>
+    <td width="33%" align="left">
+      - <strong>Checkstate()</strong>: Checks and rolls, in order to change the fish its state
+    </td>
+    <td width="33%" align="left">
+      <img width="100%" src="https://github.com/user-attachments/assets/fed19ba9-9988-4987-b089-5de5a88b7053">
+    </td>
+    <td width="33%" align="left">
+      <img width="100%" src="https://github.com/user-attachments/assets/9fda2493-0895-4a9c-b40d-6b23ecada08b">
+    </td>
+  </tr>
+</table>
 
-` 
-        /// Called when the fish is initialized. Finds the bait and sets the initial state.
+### Predator
 
-        protected void Start()
-        {
-            bait = GameObject.Find("Hook");
-            state = EStates.Roaming;
-        }
-
-
-        /// Called every frame. Handles the timer countdown and invokes behavior based on current state.
-
-        protected void Update()
-        {
-            // Countdown timer and check for state transition when time is up
-            if (_timer - Time.deltaTime <= 0){
-                _timer = 1;
-                CheckState();
-            }
-            else{
-                _timer -= Time.deltaTime;
-            }
-
-            // Invoke the command associated with the current state
-            switch(state){
-                case (EStates.Roaming):
-                    roamingCommand.Invoke(this);
-                    break;
-                case (EStates.Allured):
-                    alluredCommand.Invoke(this);
-                    break;
-                case (EStates.Hunting):
-                    huntingCommand.Invoke(this);
-                    break;
-                case (EStates.Caught):
-                    caught.Invoke(this);
-                    break;
-                case (EStates.Biting):
-                    biteCommand.Invoke(this);
-                    break;
-            }            
-        }
-
-
-        /// Determines if the fish should transition to a different state based on current conditions and random chance.
-
-        public virtual void CheckState()
-        {
-            // If bait is close and fish is roaming, possibly become allured
-            if (Vector3.Distance(transform.position, bait.transform.position) < alluredDistance && state == EStates.Roaming){
-                bool rolled = P_Roll(alluredChance);
-                state = rolled == true ? EStates.Allured : EStates.Roaming;
-                
-                if (state == EStates.Allured){
-                    return;
-                }
-            }
-
-            // If already allured, possibly go back to roaming, or start biting
-            if(state == EStates.Allured){
-                state = P_Roll(roamingChance) == true ? EStates.Roaming : EStates.Allured;
-                if (state == EStates.Allured){
-                    state = P_Roll(biteChance) == true ? EStates.Biting : EStates.Allured;
-                }
-                return;
-            }
-
-            // If biting, possibly go back to roaming
-            if(state == EStates.Biting){
-                state = P_Roll(roamingChance) == true ? EStates.Roaming : EStates.Biting;
-            }
-        }
-
-
-        /// Performs a percentage roll (0-100) to determine chance-based outcomes.
-        /// Returns true if roll is within the given percentage.
-
-        protected bool P_Roll(int percentageChance){
-            return Random.Range(0, 100) <= percentageChance;
-        }
-`
 
 it's made so that you can easily make another type of fish, like i did with the predator fish which can kill you:
 ### Code Link
 
 [Here](https://github.com/Rutger1111/Linx-Examen/blob/main/Linx/Assets/_project/Scripts/FishSystem/Fishes/FPredator.cs)
-
-```csharp
-public class FPredator : Fish
-{
-    /// <summary>
-    /// Called when the object is initialized.
-    /// Uses new to override and call the base Fish.Start().
-    /// </summary>
-    new void Start()
-    {
-        base.Start();
-    }
-
-    /// <summary>
-    /// Called once per frame.
-    /// Uses `new` to override and call the base Fish.Update().
-    /// </summary>
-    new void Update()
-    {
-        base.Update(); 
-    }
-
-    /// <summary>
-    /// Custom state logic for predator fish.
-    /// If close enough to bait while roaming, has a chance to enter Hunting state.
-    /// While hunting, has a chance to continue hunting or return to roaming.
-    /// </summary>
-    public override void CheckState()
-    {
-        // If bait is nearby and fish is roaming, maybe start hunting
-        if (Vector3.Distance(transform.position, bait.transform.position) < alluredDistance && state == EStates.Roaming)
-        {
-            state = P_Roll(25) == true ? EStates.Hunting : EStates.Roaming;
-            if (state == EStates.Hunting)
-            {
-                return;
-            }
-        }
-
-        // If already hunting, possibly keep hunting or return to roaming
-        if (state == EStates.Hunting)
-        {
-            state = P_Roll(75) == true ? EStates.Hunting : EStates.Roaming;
-        }
-    }
-}
-```
+<table>
+  <tr>
+    <td width="33%" align="left">
+      - <strong>Start()</strong>: Calls the Start() from the inherited Fish script, thus reusing what was made in fish.cs
+      - <strong>Update()</strong>: Calls the Update() from the inherited Fish script, thus reusing what was made in fish.cs
+      - <strong>Override CheckState()</strong>: overrides the inherited checkstate to alter how the fish behaves
+    </td>
+    <td width="33%" align="left">
+      <img width="100%" src="https://github.com/user-attachments/assets/a73e7373-f1b1-40b6-86a7-08fb9ad5db55">
+    </td>
+    <td width="33%" align="left">
+      <img width="100%" src="https://github.com/user-attachments/assets/a616b857-1073-4f7a-af09-7ec855ef53a2">
+    </td>
+  </tr>
+</table>
 
 And the system is allso made to be able to add commands eassily as the bite command:
 ### Code Link
 
 [Here](https://github.com/Rutger1111/Linx-Examen/blob/main/Linx/Assets/_project/Scripts/FishSystem/Commands/Bite.cs)
-```
-public class Bite : ICommand
-{
-    private Fish _thisFish;
-
-    // This method is called to initiate the bite behavior for a given fish.
-    public override void Invoke(Fish fish)
-    {
-        _thisFish = fish;
-        MoveToBait(fish.speed, fish.bait);
-    }
-
-    // Moves the fish towards the bait at a specified speed and handles orientation and interaction with the bait.
-    private void MoveToBait(float speed, GameObject bait)
-    {
-        // Get the position of the bait.
-        Vector3 position = bait.transform.position;
-
-        // Move the fish towards the bait using linear interpolation based on speed and time.
-        transform.position = Vector3.MoveTowards(transform.position, position, speed * Time.deltaTime);
-
-        // Calculate the direction vector and the angle between the fish and the bait.
-        Vector3 diff = position - transform.position;
-        float angle = Mathf.Atan2(diff.y, diff.x);
-        angle *= Mathf.Rad2Deg;
-
-        // Flip the sprite vertically based on the angle (left or right facing).
-        if (angle >= -90 && angle <= 90) {
-            GetComponent<SpriteRenderer>().flipY = false;
-        }
-        else {
-            GetComponent<SpriteRenderer>().flipY = true;
-        }
-
-        // Rotate the fish to face the bait.
-        transform.rotation = Quaternion.Euler(0, 0, angle);
-
-        // If the fish is close enough to the bait, trigger the bait's catch behavior.
-        if (Vector3.Distance(transform.position, position) < 0.1f) {
-            bait.GetComponent<Catch>().Invoke(_thisFish);
-        }
-    }
-}
+<table>
+  <tr>
+    <td width="33%" align="left">
+      - <strong>grab()</strong>: Lowers the crane arm while holding down the left mouse button. Releasing the button lifts the arm back up.
+    </td>
+    <td width="33%" align="left">
+      <img width="100%" src="https://github.com/user-attachments/assets/af7c2a0b-fd7b-4a81-b689-2aa43d8d1168">
+    </td>
+    <td width="33%" align="left">
+      <img width="100%" src="https://github.com/user-attachments/assets/a616b857-1073-4f7a-af09-7ec855ef53a2">
+    </td>
+  </tr>
+</table>
+![biteCommand](https://github.com/user-attachments/assets/af7c2a0b-fd7b-4a81-b689-2aa43d8d1168)
