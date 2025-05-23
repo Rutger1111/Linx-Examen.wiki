@@ -248,21 +248,28 @@
 
 <h3>Wat doen we goed?</h3>
 
-- [ ] we werkten goed samen
-- [ ] de presentatie was optijd af
-- [ ] concepten waren eerst af voordat we verder gingen
+- [ ] we werkte in aparte branches
+- [ ] we hebben de game af
+- [ ] documentatie is af
+- [ ] communicatie
+- [ ] playtesten
+- [ ] aanwezigheid
 
 <h3>wat kan beter</h3>
 
-1. er waren te veel zieken
-1. er werd te veel op main branch gewerkt (Rutger 🤔)
-1. presentatie premissions geven.
+1. te laat komen
+1. stress
+1. edwins advies te moeilijk opgevat.
+1. te weinig pull requests
+1. eerder playtesten
 
 <h3>Hoe gaan we het oplossen?</h3>
 
-1. immuumsysteem verbeteren
-1. meer branche's aanmaken
-1. beter bereikbaar zijn tijdens ziek zijn
+1. Zorg voor een slaap ritme
+1. afkoelen en destressen
+1. meer playtesten
+1. voor mergen pull request maken
+1. zorgen dat we meteen testen als we een speelbaar game hebben
 
 | <h2> date:📆 </h2> | <h2> stand-up🧍</h2>   | <h2> stand-down🪑</h2> |
 |------------------|-----------------------|-----------------------|
